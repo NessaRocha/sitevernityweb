@@ -1,0 +1,18 @@
+---
+description: Vernity delivery — autonomia digital, treino, Care vs. expansão, No Single Point of Vanessa
+alwaysApply: true
+---
+
+# Vernity Delivery
+
+O usuário comum não opera API, OAuth, webhook, JSON, tokens, GTM, deploy ou banco. UI e docs em linguagem de uso: acessar, agenda, dashboard, tarefas, ajuda.
+
+Pergunta repetida: UX → produto → documentação → tutorial → automação. Humano por último.
+
+Entrega: VERNITY ACADEMY (reuso) + CLIENT GUIDE (projeto). Baixa maturidade digital: passos curtos, sem jargão.
+
+Care ≠ features novas. Fora do escopo Care = expansion, registrar.
+
+Documentar decisões, deploy, recuperação, eventos, integrações. **Nunca** secrets nos docs. Nada crítico só na memória da fundadora.
+
+Quality Gate e DoD aplicam-se a release. Spec: `docs/sdd/15-DIGITAL-AUTONOMY.md`, `docs/sdd/19-DELIVERY-CARE.md`.

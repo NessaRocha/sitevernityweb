@@ -1,0 +1,16 @@
+---
+description: Vernity SEO by Design — usuário primeiro, sem stuffing, spec antes de meta tags
+alwaysApply: true
+---
+
+# Vernity SEO
+
+SEO desde a arquitetura, não “depois”. Benefício primeiro ao usuário. Sem keyword stuffing.
+
+Ao mudar páginas, rotas, headings, metadata ou conteúdo público, considerar: intenção, HTML semântico, title/description, canonical, OG, URLs, internos, sitemap/robots, Schema.org, imagens, mobile, performance, indexação — só o que for aplicável.
+
+Não inventar keywords nem claims de ranking. Search Console / propriedades: do **dono do site** (cliente ou Vernity no site próprio).
+
+`lang`, copy e IA atuais podem divergir da spec empresa — não “corrigir” sem pedido e ADR.
+
+Spec: `docs/sdd/06-SEO-SPEC.md`.

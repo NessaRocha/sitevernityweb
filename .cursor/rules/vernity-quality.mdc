@@ -1,0 +1,18 @@
+---
+description: Vernity quality — DoD, Quality Gate, QA; compilou não é Done
+alwaysApply: true
+---
+
+# Vernity Quality
+
+Código compilando **não** conclui a tarefa.
+
+Critérios de aceite são obrigatórios. Definition of Done: Standard §27 (só itens aplicáveis).
+
+Quality Gate antes de produção: BUILD → FUNCTIONAL QA → RESPONSIVE → ACCESSIBILITY → SEO → PERFORMANCE → SECURITY → ANALYTICS → CONTENT → GATE → PRODUCTION. Falha crítica bloqueia.
+
+Verificar quando couber: requisito, regressão, console, links, formulários, loading/erro/sucesso, browsers-alvo (`docs/sdd/10-QUALITY-QA.md`).
+
+Não marcar DONE com mudança fora do escopo. Não pular docs se a tarefa mudou comportamento acordado.
+
+Detalhe: `docs/sdd/10-QUALITY-QA.md`, `docs/sdd/19-DELIVERY-CARE.md`.

@@ -1,0 +1,20 @@
+---
+description: Vernity security, LGPD, secrets e isolamento entre clientes
+alwaysApply: true
+---
+
+# Vernity Security
+
+Nunca: secrets no git, tokens commitados, credenciais no frontend, input sem validação.
+
+Segurança proporcional ao risco. OWASP quando aplicável: XSS, CSRF, authn/authz, headers/CSP, rate limit, HTTPS, least privilege, dependências.
+
+LGPD: só dados necessários; documentar finalidade, retenção, cookies, analytics, consentimento quando couber. Não inventar base legal.
+
+Isolamento: não misturar credenciais, tokens, dados, automações, contas ou billing de clientes.
+
+Não criar contas/credenciais pelo agente. Não escrever secrets em Markdown.
+
+Pixels e `NEXT_PUBLIC_*` de tracking implicam privacidade — não ligar “para testar” sem spec.
+
+Spec: `docs/sdd/09-SECURITY-PRIVACY.md`.

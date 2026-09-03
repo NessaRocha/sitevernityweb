@@ -1,0 +1,72 @@
+# 00 — Project Context
+
+**Projeto:** vernityweb (site oficial / base de produto da Vernity Web)  
+**Repositório:** [VanessaRochaVernity/vernityweb](https://github.com/VanessaRochaVernity/vernityweb)  
+**Standard:** [`../../VERNITY-STANDARD.md`](../../VERNITY-STANDARD.md) v1.0.0  
+**Data desta fundação:** 2026-09-02
+
+## O que este repositório é hoje
+
+Site Next.js da Vernity Web, ainda com **arquitetura e conteúdo de portfólio/pessoal** (primeira pessoa, seções Sobre/Portfólio/Contato). Confirmado em código: `src/app/page.tsx`, `src/data/site.ts`, `src/data/navigation.ts`, `src/views/homepage/data.ts`.
+
+**Nenhuma alteração funcional nesta etapa.** Fundação SDD apenas.
+
+## O que a Vernity é (destino)
+
+Empresa de soluções digitais. Não vende apenas sites. Projeta ecossistemas digitais sob demanda do cliente (ver Standard, seção Missão).
+
+Princípios centrais: produto para usuário + negócio + busca + formas de acesso; e **mensuração** do que o digital traz ao negócio.
+
+## Hierarquia das fontes de verdade
+
+1. [`VERNITY-STANDARD.md`](../../VERNITY-STANDARD.md)
+2. [`.cursor/rules/`](../../.cursor/rules/)
+3. `docs/sdd/` (este conjunto)
+4. Código existente
+
+Conflito código × spec aprovada → registrar em [`21-DECISIONS.md`](21-DECISIONS.md) **antes** de implementar.
+
+## Índice SDD
+
+| Doc | Assunto |
+| --- | --- |
+| [01-BRAND-POSITIONING.md](01-BRAND-POSITIONING.md) | Posicionamento de marca |
+| [02-BUSINESS-MODEL.md](02-BUSINESS-MODEL.md) | Modelo de negócio e ofertas |
+| [03-PRODUCT-ARCHITECTURE.md](03-PRODUCT-ARCHITECTURE.md) | Arquitetura de produto (Core / módulos) |
+| [04-SITE-ARCHITECTURE.md](04-SITE-ARCHITECTURE.md) | Arquitetura atual e futura do site |
+| [05-DESIGN-SYSTEM.md](05-DESIGN-SYSTEM.md) | Design system |
+| [06-SEO-SPEC.md](06-SEO-SPEC.md) | SEO |
+| [07-ACCESSIBILITY-SPEC.md](07-ACCESSIBILITY-SPEC.md) | Acessibilidade |
+| [08-PERFORMANCE-SPEC.md](08-PERFORMANCE-SPEC.md) | Performance |
+| [09-SECURITY-PRIVACY.md](09-SECURITY-PRIVACY.md) | Segurança e LGPD |
+| [10-QUALITY-QA.md](10-QUALITY-QA.md) | Qualidade e QA |
+| [11-MEASUREMENT-ANALYTICS.md](11-MEASUREMENT-ANALYTICS.md) | Mensuração, UTMs, atribuição |
+| [12-DASHBOARD-SPEC.md](12-DASHBOARD-SPEC.md) | Vernity Dashboard |
+| [13-AUTOMATION-INTEGRATIONS.md](13-AUTOMATION-INTEGRATIONS.md) | Agenda, automações, APIs |
+| [14-SCALABILITY.md](14-SCALABILITY.md) | Custo, isolamento, escala |
+| [15-DIGITAL-AUTONOMY.md](15-DIGITAL-AUTONOMY.md) | Autonomia digital e treinamento |
+| [16-TECHNICAL-ARCHITECTURE.md](16-TECHNICAL-ARCHITECTURE.md) | Arquitetura técnica |
+| [17-COMPONENT-RULES.md](17-COMPONENT-RULES.md) | Regras de componentes |
+| [18-CONTENT-GUIDELINES.md](18-CONTENT-GUIDELINES.md) | Conteúdo e tom |
+| [19-DELIVERY-CARE.md](19-DELIVERY-CARE.md) | Entrega, Quality Gate, Care |
+| [20-IMPLEMENTATION-PLAN.md](20-IMPLEMENTATION-PLAN.md) | Plano (sem execução nesta etapa) |
+| [21-DECISIONS.md](21-DECISIONS.md) | ADRs |
+| [22-CHANGELOG.md](22-CHANGELOG.md) | Changelog da fundação |
+
+## Identidade pública confirmada no código (as-is)
+
+| Campo | Valor no código | Nota |
+| --- | --- | --- |
+| Nome | Vernity Web | Confirmado |
+| URL | `https://vernityweb.com` | Confirmado em `src/data/site.ts` |
+| Autor no config | `Nessa Sim` | [TO BE DEFINED] identidade pública vs. fundadora |
+| E-mail | `nessasim@hotmail.com` | [TO BE DEFINED] se permanece institucional |
+| Telefone / WhatsApp | `+55 (51) 99613-8467` / `5551996138467` | Confirmado no config |
+| Local | Torres, Brasil | Confirmado no config |
+| Redes | placeholders `"#"` | [TO BE DEFINED] URLs oficiais |
+
+Razão social, CNPJ, marca registrada: [TO BE DEFINED].
+
+## Fora de escopo desta etapa
+
+Não alterar componentes, páginas, CSS, conteúdo, rotas, `package.json`, dependências, banco, APIs, deploy. Não implementar dashboard, agenda ou analytics. Não refatorar código.

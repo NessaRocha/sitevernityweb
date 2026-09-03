@@ -1,0 +1,29 @@
+---
+description: Vernity core — hierarquia SDD, fluxo obrigatório do agente, escopo e conflitos
+alwaysApply: true
+---
+
+# Vernity Core
+
+Fonte 1: `VERNITY-STANDARD.md`. Fonte 2: estas regras. Fonte 3: `docs/sdd/`. Fonte 4: código.
+
+Antes de **qualquer** feature futura:
+
+1. Ler o Standard.
+2. Ler as `vernity-*.mdc` relevantes.
+3. Ler o SDD aplicável (`docs/sdd/`).
+4. Requisito + critérios de aceite.
+5. Listar arquivos que pretende alterar.
+6. Impacto: negócio, custo, SEO, a11y, segurança, mensuração, autonomia.
+7. Só o escopo. Sem refatoração não pedida. Sem dependência sem justificativa. Sem mudança global silenciosa.
+8. Testar o que for aplicável.
+9. Atualizar docs relevantes.
+10. Conflito spec aprovada × código: **parar** e registrar ADR em `docs/sdd/21-DECISIONS.md` antes de implementar.
+
+Não criar credenciais. Não inventar secrets. Não hardcodar o piso Presence (R$ 4.500) no site sem aprovação (ADR-014).
+
+Esta fundação **não** autoriza alterar o site só porque o Standard existe. Implementação = pedido explícito + spec.
+
+Em dúvida de produto: “qual problema, para quem, resultado, como mede, é necessário?”
+
+Regras `.cursor/rules/` **sem** prefixo `vernity-` são legado. Se contradisserem o Standard (ex.: nunca rodar comandos), prevalece o Standard + `vernity-*.mdc` até ADR sobre as regras antigas.

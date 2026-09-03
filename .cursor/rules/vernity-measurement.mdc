@@ -1,0 +1,18 @@
+---
+description: Vernity measurement — eventos, UTMs, atribuição sem ROI inventado
+alwaysApply: true
+---
+
+# Vernity Measurement
+
+Nenhuma feature de produto sem: objetivo de negócio, conversão principal/secundária, eventos aplicáveis, KPIs, origem/UTMs, método de coleta, encaixe no dashboard, limites de atribuição.
+
+Não implementar o catálogo inteiro de eventos. Só o que o projeto usa. Nomes de referência: `docs/sdd/11-MEASUREMENT-ANALYTICS.md`.
+
+Atribuição: Level 1 digital / Level 2 lead / Level 3 revenue. **Proibido** inferir receita ou ROI sem evidência Level 3.
+
+UTMs: `utm_source`, `utm_medium`, `utm_campaign`, `utm_content`. Fontes em minúsculas (`instagram`, `google`, …). Sem espaços.
+
+Dashboard: linguagem de negócio; módulos CORE vs OPTIONAL; não bater em todas as APIs a cada load (`docs/sdd/12-DASHBOARD-SPEC.md`). Não construir dashboard nesta fundação.
+
+Contas GA4/GTM/ads: ownership do cliente quando for projeto de cliente.

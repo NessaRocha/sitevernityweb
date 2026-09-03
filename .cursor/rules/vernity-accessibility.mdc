@@ -1,0 +1,16 @@
+---
+description: Vernity accessibility — requisito WCAG, HTML semântico, ARIA só complementar
+alwaysApply: true
+---
+
+# Vernity Accessibility
+
+Acessibilidade é requisito de entrega, não extra.
+
+HTML semântico primeiro. ARIA **não** substitui estrutura nativa.
+
+Obrigatório considerar: teclado, foco visível, contraste, labels, alt, erros de formulário, nomes acessíveis, reduced motion, toque, leitores de tela, zoom, responsivo, não só cor.
+
+Não prometer ADA, processo jurídico ou “100% WCAG” sem evidência e nível-alvo definido (`docs/sdd/07-ACCESSIBILITY-SPEC.md`). Nível WCAG contratual: [TO BE DEFINED] / [RESEARCH REQUIRED] na entrega.
+
+Não alterar o template a11y ou copy ADA legado sem pedido explícito.

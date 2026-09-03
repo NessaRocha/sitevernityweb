@@ -1,0 +1,20 @@
+---
+description: Vernity cost, Direct API First, ownership do cliente, sem lock-in
+alwaysApply: true
+---
+
+# Vernity Cost & Scalability
+
+Antes de serviço externo: custo, free tier, uso comercial, limites, overage, auto-charge, escala, **quem paga**, **quem é dono**, lock-in, alternativa.
+
+Não subsidiar em silêncio WhatsApp/Meta, APIs, domínio, hosting, banco, storage, compute, IA.
+
+Direct API First. Sem intermediário (Twilio, n8n, CRM all-in-one, etc.) sem justificativa no SDD/ADR. Ferramenta ≠ produto obrigatório.
+
+Infra e contas do **cliente** sempre que possível. Isolar clientes.
+
+Não escolher stack paga “padrão da Vernity” sem documentar. Recorrência não é prender o cliente (ADR-010).
+
+WhatsApp: nunca prometer mensagem grátis; billing Meta do cliente.
+
+Detalhe: `docs/sdd/14-SCALABILITY.md`, `docs/sdd/13-AUTOMATION-INTEGRATIONS.md`.
