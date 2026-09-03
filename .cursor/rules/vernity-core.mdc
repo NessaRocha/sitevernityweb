@@ -20,7 +20,9 @@ Antes de **qualquer** feature futura:
 9. Atualizar docs relevantes.
 10. Conflito spec aprovada × código: **parar** e registrar ADR em `docs/sdd/21-DECISIONS.md` antes de implementar.
 
-Não criar credenciais. Não inventar secrets. Não hardcodar o piso Presence (R$ 4.500) no site sem aprovação (ADR-014).
+Não criar credenciais. Não inventar secrets.
+
+Preço é **decisão comercial variável**, não regra técnica (ADR-020). Não tratar valor como constante do produto, não hardcodar preço no código e não publicar preço no site sem aprovação. Valores vigentes vivem apenas no SDD (`docs/sdd/products/PRODUCT-CATALOG.md`, ADR-014).
 
 Esta fundação **não** autoriza alterar o site só porque o Standard existe. Implementação = pedido explícito + spec.
 

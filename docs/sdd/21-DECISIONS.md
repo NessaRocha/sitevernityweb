@@ -196,7 +196,7 @@ Formato: Context · Decision · Reason · Consequences · Status.
 
 **Reason:** Scope & profitability; evitar preço público prematuro.
 
-**Consequences:** Propostas usam o piso com ressalva. Escopo incluso: [TO BE DEFINED]. Confirmado em 2026-09-03: **não publicar preços no site** nesta fase.
+**Consequences:** Propostas usam o piso com ressalva. Escopo incluso: [TO BE DEFINED]. Confirmado em 2026-09-03: **não publicar preços no site** nesta fase. O valor é registrado **apenas no SDD** (este ADR, [`02-BUSINESS-MODEL.md`](02-BUSINESS-MODEL.md), [`01-BRAND-POSITIONING.md`](01-BRAND-POSITIONING.md), [`18-CONTENT-GUIDELINES.md`](18-CONTENT-GUIDELINES.md), [`products/PRODUCT-CATALOG.md`](products/PRODUCT-CATALOG.md), [`products/solutions/presence.md`](products/solutions/presence.md)) e em `VERNITY-STANDARD.md` como referência comercial — **nunca** em `.cursor/rules/`, que contém apenas regra técnica permanente (ADR-020). Revisar o piso não deve exigir alterar regra de engenharia.
 
 **Status:** ACCEPTED
 
@@ -288,6 +288,8 @@ Regras que acompanham a decisão:
 
 **Reason:** Escopo fechado torna a entrega replicável, a margem previsível e o suporte limitado, permitindo crescer receita sem crescimento proporcional da carga operacional (Standard §26, §30). Manter Custom no catálogo preserva flexibilidade comercial sem contaminar os produtos padronizados.
 
-**Consequences:** Catálogo e 13 Product Specs criados em `docs/sdd/products/` com status ARCHITECTURE APPROVED e unit economics [TO BE DEFINED] — **nenhum produto passou pelo gate com dado real**. [`02-BUSINESS-MODEL.md`](02-BUSINESS-MODEL.md), [`03-PRODUCT-ARCHITECTURE.md`](03-PRODUCT-ARCHITECTURE.md), [`04-SITE-ARCHITECTURE.md`](04-SITE-ARCHITECTURE.md) e [`23-LEAD-CAPTURE.md`](23-LEAD-CAPTURE.md) passam a referenciar o catálogo. `23-LEAD-CAPTURE.md` prevê `productInterest` com identificadores estáveis, **sem implementação no formulário**. Preço, nomes comerciais finais e escopo fechado de cada produto continuam **HUMAN ACTION REQUIRED**. Inconsistência conhecida: `.cursor/rules/vernity-core.mdc` ainda cita o piso de R$ 4.500 — remoção do número das regras técnicas [TO BE DEFINED], fora do escopo desta etapa.
+**Consequences:** Catálogo e 13 Product Specs criados em `docs/sdd/products/` com status ARCHITECTURE APPROVED e unit economics [TO BE DEFINED] — **nenhum produto passou pelo gate com dado real**. [`02-BUSINESS-MODEL.md`](02-BUSINESS-MODEL.md), [`03-PRODUCT-ARCHITECTURE.md`](03-PRODUCT-ARCHITECTURE.md), [`04-SITE-ARCHITECTURE.md`](04-SITE-ARCHITECTURE.md) e [`23-LEAD-CAPTURE.md`](23-LEAD-CAPTURE.md) passam a referenciar o catálogo. `23-LEAD-CAPTURE.md` prevê `productInterest` com identificadores estáveis, **sem implementação no formulário**. Preço, nomes comerciais finais e escopo fechado de cada produto continuam **HUMAN ACTION REQUIRED**.
+
+**Correção de governança (2026-09-03, autorizada):** `.cursor/rules/vernity-core.mdc` citava o piso de R$ 4.500 como regra permanente. O valor foi removido da regra e substituído pelo princípio "preço é decisão comercial variável, não regra técnica". Nenhuma outra regra em `.cursor/rules/` cita valor. Referências em `docs/sdd/` e em `VERNITY-STANDARD.md` permanecem — ali o preço é registro comercial, não regra de engenharia.
 
 **Status:** ACCEPTED (2026-09-03)

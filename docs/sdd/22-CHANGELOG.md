@@ -1,5 +1,14 @@
 # 22 — Changelog
 
+## Version 1.2.1
+
+**Date:** 2026-09-03
+
+- Correção de governança autorizada: piso de R$ 4.500 removido de `.cursor/rules/vernity-core.mdc`, substituído pelo princípio "preço é decisão comercial variável, não regra técnica" (ADR-020)
+- [`21-DECISIONS.md`](21-DECISIONS.md): ADR-014 passa a delimitar onde o valor pode ser registrado; ADR-020 registra a correção aplicada
+- Referências de preço em `docs/sdd/` e `VERNITY-STANDARD.md` mantidas — ali é registro comercial, não regra de engenharia
+- **Somente governança e documentação.** Nenhuma alteração em `src/`, `public/`, configuração ou dependências
+
 ## Version 1.2.0
 
 **Date:** 2026-09-03
