@@ -40,6 +40,21 @@ IA futura deve:
 
 Ver [`06-SEO-SPEC.md`](06-SEO-SPEC.md) e [`18-CONTENT-GUIDELINES.md`](18-CONTENT-GUIDELINES.md).
 
+### Catálogo de produtos na IA futura (registro, não decisão)
+
+Com o catálogo aprovado (ADR-020), a arquitetura de informação futura deverá considerar:
+
+- **produtos de entrada** — Diagnóstico, SEO Start, Landing, Agenda, Agenda+, Automate;
+- **soluções** — Presence, Growth, Flow, Custom;
+- **recorrência** — Care, Growth recorrente, Flow Care;
+- **conversão** — conversão principal por página, não CTA genérico;
+- **diagnóstico** — porta de entrada de baixo atrito, com destino próprio;
+- **formulários de interesse** — identificação de qual produto interessa, via identificadores estáveis ([`23-LEAD-CAPTURE.md`](23-LEAD-CAPTURE.md)).
+
+**URLs finais, agrupamento de páginas e hierarquia: [TO BE DEFINED] na Etapa 04, junto com SEO.** Nenhuma página foi criada ou alterada aqui. Preço não entra no site nesta fase.
+
+Catálogo: [`products/PRODUCT-CATALOG.md`](products/PRODUCT-CATALOG.md).
+
 ## Conflito explícito
 
 Spec de posicionamento (empresa) **≠** copy e IA atuais (pessoa). Resolução = ADR de implementação futura, **não** mudança silenciosa.

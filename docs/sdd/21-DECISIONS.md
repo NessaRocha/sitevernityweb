@@ -269,3 +269,25 @@ Formato: Context · Decision · Reason · Consequences · Status.
 **Consequences:** Enquanto `export` permanecer, o formulário depende de função externa (Netlify) e pode estar quebrado em produção — **verificação humana necessária**. Ao remover, revisar `images.unoptimized`, o script `build:static`/`fix-paths` e o Quality Gate de release.
 
 **Status:** PROPOSED — aguarda aprovação humana
+
+---
+
+## ADR-020 — Productized Services Architecture
+
+**Context:** A oferta da Vernity estava descrita apenas como capacidades técnicas (sites, SEO, agenda, automações, dashboard) e uma única oferta com preço provisório (Presence, ADR-014). Sem catálogo, cada venda vira escopo novo: estimativa imprevisível, margem incerta, entrega não replicável e suporte sem fronteira. Vender "horas de desenvolvimento" contraria os pilares 01, 02 e 26 do Standard.
+
+**Decision:** A Vernity adota **arquitetura de serviços produtizados**: produtos de entrada com escopo fechado, soluções de maior escopo, serviços recorrentes e expansões — convivendo com **soluções customizadas** quando a necessidade não couber no padronizado. Cada produto tem Product Spec própria em `docs/sdd/products/`, derivada de [`products/PRODUCT-SPEC-TEMPLATE.md`](products/PRODUCT-SPEC-TEMPLATE.md), com escopo, fora de escopo, custos externos, mensuração, documentação, treinamento, fronteira de suporte e riscos.
+
+Regras que acompanham a decisão:
+
+- Nenhum produto entra no catálogo comercial sem passar pelo **Product Profitability Gate**.
+- Toda spec declara **External Costs** e **Client Ownership** (ADR-002, ADR-004).
+- Toda spec declara mensuração e nível de atribuição; ROI só com Level 3 (ADR-005).
+- **Preço é variável comercial**, não regra técnica: fica fora de `.cursor/rules` e não é publicado no site nesta fase.
+- O Product Ladder é lógica de evolução, **não** caminho obrigatório nem upsell automático.
+
+**Reason:** Escopo fechado torna a entrega replicável, a margem previsível e o suporte limitado, permitindo crescer receita sem crescimento proporcional da carga operacional (Standard §26, §30). Manter Custom no catálogo preserva flexibilidade comercial sem contaminar os produtos padronizados.
+
+**Consequences:** Catálogo e 13 Product Specs criados em `docs/sdd/products/` com status ARCHITECTURE APPROVED e unit economics [TO BE DEFINED] — **nenhum produto passou pelo gate com dado real**. [`02-BUSINESS-MODEL.md`](02-BUSINESS-MODEL.md), [`03-PRODUCT-ARCHITECTURE.md`](03-PRODUCT-ARCHITECTURE.md), [`04-SITE-ARCHITECTURE.md`](04-SITE-ARCHITECTURE.md) e [`23-LEAD-CAPTURE.md`](23-LEAD-CAPTURE.md) passam a referenciar o catálogo. `23-LEAD-CAPTURE.md` prevê `productInterest` com identificadores estáveis, **sem implementação no formulário**. Preço, nomes comerciais finais e escopo fechado de cada produto continuam **HUMAN ACTION REQUIRED**. Inconsistência conhecida: `.cursor/rules/vernity-core.mdc` ainda cita o piso de R$ 4.500 — remoção do número das regras técnicas [TO BE DEFINED], fora do escopo desta etapa.
+
+**Status:** ACCEPTED (2026-09-03)

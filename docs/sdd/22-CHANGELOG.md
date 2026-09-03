@@ -1,5 +1,16 @@
 # 22 — Changelog
 
+## Version 1.2.0
+
+**Date:** 2026-09-03
+
+- Arquitetura de produtos criada em [`products/`](products/): catálogo, template de spec e 13 Product Specs (6 entrada, 4 soluções, 3 recorrência)
+- ADR-020 (Productized Services Architecture) ACCEPTED
+- [`02-BUSINESS-MODEL.md`](02-BUSINESS-MODEL.md), [`03-PRODUCT-ARCHITECTURE.md`](03-PRODUCT-ARCHITECTURE.md), [`04-SITE-ARCHITECTURE.md`](04-SITE-ARCHITECTURE.md) e [`23-LEAD-CAPTURE.md`](23-LEAD-CAPTURE.md) passam a referenciar o catálogo
+- `productInterest` previsto no modelo de lead, com identificadores estáveis — **não implementado** no formulário
+- Preço não publicado; unit economics [TO BE DEFINED]
+- **Somente documentação SDD.** Nenhuma alteração em `src/`, `public/`, configuração ou dependências
+
 ## Version 1.1.0
 
 **Date:** 2026-09-03

@@ -1,6 +1,6 @@
 # 23 — Lead Capture Architecture
 
-**Standard:** pilares 01, 04, 09, 10, 14, 20. ADR-017 (direção), ADR-016 (Vercel), ADR-019 (output mode).  
+**Standard:** pilares 01, 04, 09, 10, 14, 20. ADR-017 (direção), ADR-016 (Vercel), ADR-019 (output mode), ADR-020 (produtos).  
 **Status:** especificação. **Nada implementado nesta etapa.**
 
 ## 1. Objetivo
@@ -35,7 +35,8 @@ Persistência **antes** da notificação: um e-mail que falha não pode perder o
 | `email` | string | sim | validado |
 | `phone` | string | não | formato BR [TO BE DEFINED] |
 | `company` | string | não | negócio do lead |
-| `serviceInterest` | enum/string | não | lista [TO BE DEFINED] |
+| `productInterest` | enum (id estável) | não | qual produto interessa — ver §3.1 |
+| `serviceInterest` | string livre | não | texto do usuário quando não houver produto correspondente; **não** substitui `productInterest` |
 | `message` | text | sim | |
 | `source` | string | sim | ex.: `website` |
 | `page` | string | sim | rota de origem |
@@ -49,6 +50,20 @@ Persistência **antes** da notificação: um e-mail que falha não pode perder o
 | `status` | enum | sim | `new` → [TO BE DEFINED] demais estados |
 
 Não coletar dado sem uso definido. IP e user agent: **só** se justificados como antifraude, com retenção curta declarada ([`09-SECURITY-PRIVACY.md`](09-SECURITY-PRIVACY.md)).
+
+### 3.1 `productInterest`
+
+Identifica qual produto do catálogo (ADR-020) motivou o contato, alimentando qualificação, dashboard e priorização comercial.
+
+**Regra:** gravar o **identificador estável**, nunca o rótulo comercial. Nome comercial muda; histórico de lead não pode quebrar por causa disso. Labels ficam em configuração, fora do banco e fora do endpoint.
+
+Valores previstos: `diagnostic` · `seo-start` · `landing` · `agenda` · `agenda-plus` · `automate` · `presence` · `growth` · `flow` · `custom` · `care` · `growth-recurring` · `flow-care` · `other`.
+
+Fonte da lista: [`products/PRODUCT-CATALOG.md`](products/PRODUCT-CATALOG.md) (seção "Convenção de identificadores"). Valor desconhecido chegando ao servidor é rejeitado ou normalizado para `other` — nunca gravado cru.
+
+Origem do valor: seleção explícita no formulário **ou** inferência pela página de origem, quando existir página por produto. Campo opcional: contato sem produto definido continua válido.
+
+**Não implementado.** O formulário atual não tem este campo; sua criação depende da Etapa 04 (arquitetura de informação) e da implementação da ADR-017.
 
 ## 4. Validação
 
@@ -105,7 +120,7 @@ O modelo de dados acima é o contrato. CRM futuro consome os mesmos campos. Nenh
 
 ## 15. Evolução para dashboard
 
-`source`, `utm*`, `createdAt` e `status` alimentam os módulos Acquisition e Conversion de [`12-DASHBOARD-SPEC.md`](12-DASHBOARD-SPEC.md). Atribuição fica em Level 2 (lead) até haver dado de venda — nunca inferir receita.
+`source`, `utm*`, `createdAt`, `status` e `productInterest` alimentam os módulos Acquisition e Conversion de [`12-DASHBOARD-SPEC.md`](12-DASHBOARD-SPEC.md) — `productInterest` é o que permite ler demanda por produto. Atribuição fica em Level 2 (lead) até haver dado de venda — nunca inferir receita.
 
 ## 16. Opções avaliadas (contexto real: Next 15 + Vercel + volume baixo)
 
@@ -150,7 +165,7 @@ Requer ADR-019 aprovada (remover `output: 'export'`).
 - Endereço comercial de destino dos leads (hoje o código legado usa e-mail pessoal).
 - Provedor de banco e provedor de e-mail (criar contas e chaves).
 - Manter ou aposentar Google Sheets e as functions Netlify.
-- Campos obrigatórios finais e lista de `serviceInterest`.
+- Campos obrigatórios finais; se `productInterest` é seleção explícita, inferência por página ou ambos; se `serviceInterest` livre continua existindo.
 - Texto de consentimento e política de privacidade.
 - Retenção e base legal.
 - Confirmar se o formulário funciona hoje em produção.

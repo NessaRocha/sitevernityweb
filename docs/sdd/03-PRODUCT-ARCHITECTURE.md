@@ -6,6 +6,8 @@
 
 Produto Vernity = **ecossistema modular**, não um site estático isolado.
 
+Este documento descreve a arquitetura **técnica** de produto (Core e módulos). A arquitetura **comercial** — catálogo, escopo fechado, recorrência e expansão — está em [`products/PRODUCT-CATALOG.md`](products/PRODUCT-CATALOG.md) (ADR-020). Os módulos abaixo são os blocos técnicos que os produtos do catálogo combinam.
+
 Caminho: evoluir para um **Vernity Starter** reutilizável (estrutura, SEO, analytics, dashboard, scheduling, QA, a11y, security, documentation), personalizado por cliente.
 
 ## Vernity Core (quando aplicável ao cliente)

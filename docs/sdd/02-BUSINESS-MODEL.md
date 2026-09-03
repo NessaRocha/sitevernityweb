@@ -18,21 +18,32 @@ Perguntas obrigatórias por funcionalidade ou módulo:
 
 Três camadas (sem valores além do piso provisório):
 
-1. **Implementation Revenue** — implantação (ex.: Vernity Presence).
-2. **Recurring Revenue** — Care / operação contínua (monitoring, maintenance, analytics, SEO, optimization, automation health, evolução técnica no escopo do Care).
-3. **Expansion Revenue** — módulos e funcionalidades fora do Care.
+1. **Implementation Revenue** — produtos de entrada e soluções de implantação (Diagnóstico, SEO Start, Landing, Agenda, Automate, Presence, Flow, Custom).
+2. **Recurring Revenue** — continuidade: Care, Growth recorrente, Flow Care.
+3. **Expansion Revenue** — novo escopo contratado por cliente existente (nova landing, novo módulo, nova integração, novo funil). **Não** se confunde com suporte.
 
 Recorrência **não** cria vendor lock-in. Client Ownership permanece (ADR-002, ADR-010).
 
 Preço e escopo do Care: [TO BE DEFINED]. Unit economics, margem e horas-alvo: [TO BE DEFINED].
 
-## Oferta confirmada (provisória)
+## Catálogo de produtos
+
+A Vernity adota **serviços produtizados** (ADR-020): escopo fechado, entrega replicável e fronteira de suporte explícita, com Custom para o que não couber no padronizado.
+
+Catálogo completo, Product Ladder, classificação de custos externos e Product Profitability Gate: [`products/PRODUCT-CATALOG.md`](products/PRODUCT-CATALOG.md). Cada produto tem spec própria derivada de [`products/PRODUCT-SPEC-TEMPLATE.md`](products/PRODUCT-SPEC-TEMPLATE.md).
+
+Este documento **não** duplica o catálogo.
+
+## Preço
+
+Preço é variável comercial, não regra técnica. Nenhum preço publicado no site nesta fase.
 
 | Oferta | Preço | Status |
 | --- | --- | --- |
-| Vernity Presence | implantação a partir de **R$ 4.500** | Referência comercial provisória. **Não hardcoded** no produto/site sem aprovação (ADR-014). |
+| Vernity Presence | implantação a partir de **R$ 4.500** | Piso provisório **interno**. **Não hardcoded** no produto/site sem aprovação (ADR-014). |
+| Demais produtos | — | [TO BE DEFINED] após validação de unit economics |
 
-Escopo exato incluso no Presence (páginas, SEO, dashboard, agenda, etc.): [TO BE DEFINED].
+Escopo exato incluso no Presence (páginas, SEO, dashboard, agenda, etc.): [TO BE DEFINED] — ver [`products/solutions/presence.md`](products/solutions/presence.md).
 
 ## Scope & profitability
 
