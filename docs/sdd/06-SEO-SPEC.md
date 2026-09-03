@@ -29,7 +29,14 @@ SEO by Design. Beneficia **primeiro** o usuário. Sem keyword stuffing.
 - `layout.tsx` `lang="en"` vs. conteúdo PT — **não corrigir agora**; registrar antes de mudar.
 - Keywords no config incluem tecnologias (React, Next.js, WordPress): revisar na futura copy empresarial sem stuffing. [TO BE DEFINED] conjunto de intenções da empresa.
 
-Sitemap, robots.txt, canonicals, OG image real (`config.seo.ogImage`): [TO BE ANALYZED]. Search Console / propriedade do domínio: [TO BE DEFINED] (Client Ownership: contas do dono do site).
+## Etapa 03 — o que foi resolvido
+
+- Canonical oficial `https://vernityweb.com.br` (ADR-015) aplicado em `metadataBase`, `alternates.canonical`, `robots.txt` e `sitemap.xml`.
+- `lang="pt-BR"`.
+- Schema.org: removidos certificações, avaliações e produto inexistentes; substituído por dados factuais.
+- Sitemap: removida rota inexistente `/faq`.
+
+Pendente: OG image real (`config.seo.ogImage` aponta para `/assets/images/og-image.jpg`, arquivo que **não existe** em `public/`), redirect `www` → apex, verificação no Search Console (**HUMAN ACTION REQUIRED**), revisão da `description` da homepage (lista longa de cidades, risco de keyword stuffing) e arquitetura de informação institucional.
 
 ## Projetos de cliente
 

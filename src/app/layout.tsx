@@ -24,9 +24,9 @@ export const metadata: Metadata = {
     default: "Vernity Web",
     template: "%s | Vernity Web"
   },
-  description: "Vernity Web oferece soluções digitais completas: desenvolvimento web profissional, landing pages com ADA compliance automático e otimização de conversão. Transforme sua presença digital hoje.",
+  description: "Vernity Web oferece soluções digitais: desenvolvimento de sites e landing pages, com atenção a acessibilidade, performance e SEO.",
   applicationName: "Vernity Web",
-  authors: [{ name: "Vernity Web", url: "https://**.com" }],
+  authors: [{ name: "Vernity Web", url: "https://vernityweb.com.br" }],
   creator: "Vernity Web",
   publisher: "Vernity Web",
   icons: {
@@ -49,7 +49,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="pt-BR">
       <head>
         {/* Critical images preload */}
         <link rel="preload" href="/assets/icons/vernety_logo.webp" as="image" type="image/webp" />
@@ -88,8 +88,11 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
         suppressHydrationWarning
       >
+        <a href="#conteudo" className="skip-link">
+          Pular para o conteúdo
+        </a>
         <Navigation />
-        <div className="pt-16">
+        <div id="conteudo" className="pt-16">
           {children}
         </div>
       </body>

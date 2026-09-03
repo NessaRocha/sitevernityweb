@@ -1,8 +1,8 @@
 export const siteConfig = {
   name: "Vernity Web",
   description: "Desenvolvimento que traduz sua marca em performance, elegância e resultados",
-  url: "https://vernityweb.com",
-  author: "Nessa Sim",
+  url: "https://vernityweb.com.br",
+  author: "Vernity Web",
   contact: {
     email: "nessasim@hotmail.com",
     phone: "+55 (51) 99613-8467",

@@ -11,8 +11,16 @@
 - Sem prometer atribuição Level 3, mensagens WhatsApp grátis, ou conformidade legal sem evidência.
 - Preço Presence (R$ 4.500) **não** vai ao site sem aprovação.
 
-## As-is (não alterar agora)
+## Tratado na Etapa 03
 
-Copy de portfólio / primeira pessoa em `src/data` e `homepage/data.ts`. Hero legado ADA em inglês. Autor `Nessa Sim`. `html lang="en"`.
+- Dados mortos da landing ADA em inglês (`homepage/data.ts`: `hero`, `features`, `cta`) removidos — não eram renderizados e carregavam estatística sem fonte e marca `**`.
+- Certificações e métricas inventadas retiradas do Schema.org.
+- `lang="pt-BR"`; autor institucional.
 
-Migração editorial: [TO BE DEFINED]. Claims de cases (Domma Electra, Cris Psicólogo) e URLs `"#"`: [TO BE ANALYZED] / [TO BE DEFINED] permissão e links reais.
+## Pendente (Information Architecture / conteúdo)
+
+Copy em primeira pessoa ("Sobre Mim", "Meu Portfólio", "Transformo ideias"), `src/data/sections.ts` duplicado e não usado, títulos duplicados na área de contato.
+
+**Decisão humana:** LinkedIn e GitHub **pessoais** no rodapé como links institucionais; e-mail pessoal como contato comercial; cases Domma Electra e Cristian Hendler dependem de conteúdo verdadeiro e autorização, com URLs reais no lugar de `"#"`. Nada disso foi alterado.
+
+Preços: **não publicar no site** nesta fase (ADR-014).

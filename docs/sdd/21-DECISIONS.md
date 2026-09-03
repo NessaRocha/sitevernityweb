@@ -1,6 +1,6 @@
 # 21 — Decisions (ADR)
 
-Status inicial de todos os itens abaixo: **ACCEPTED** (2026-09-02), salvo nota. Novas decisões entram aqui **antes** de implementação que conflite com o código.
+Status inicial dos itens ADR-001 a ADR-014: **ACCEPTED** (2026-09-02). ADR-015 em diante: ver status de cada um. Novas decisões entram aqui **antes** de implementação que conflite com o código.
 
 Formato: Context · Decision · Reason · Consequences · Status.
 
@@ -196,6 +196,76 @@ Formato: Context · Decision · Reason · Consequences · Status.
 
 **Reason:** Scope & profitability; evitar preço público prematuro.
 
-**Consequences:** Propostas usam o piso com ressalva. Escopo incluso: [TO BE DEFINED].
+**Consequences:** Propostas usam o piso com ressalva. Escopo incluso: [TO BE DEFINED]. Confirmado em 2026-09-03: **não publicar preços no site** nesta fase.
 
 **Status:** ACCEPTED
+
+---
+
+## ADR-015 — Domínio canônico oficial `https://vernityweb.com.br`
+
+**Context:** O repositório misturava `https://vernityweb.com` (`src/data/site.ts`, robots, sitemap), `https://vernityweb.com.br` (Open Graph da homepage) e o placeholder `https://**.com` (`src/app/seo.config.ts`). Isso quebra canonical, `metadataBase`, OG e Schema.org.
+
+**Decision:** O domínio canônico oficial é **`https://vernityweb.com.br`**. `www.vernityweb.com.br` é variante/redirect, nunca canonical concorrente. Toda referência interna (metadata, canonical, schema, sitemap, robots, OG) usa o canonical oficial.
+
+**Reason:** Um único canonical evita diluição de indexação e identidade inconsistente.
+
+**Consequences:** Referências internas corrigidas na Etapa 03. Configuração de redirect `www` → apex e verificação de propriedade no Search Console são **HUMAN ACTION REQUIRED** (fora do código). `noreply@vernityweb.com` nas functions legadas permanece [TO BE ANALYZED] porque depende do domínio verificado no provedor de e-mail.
+
+**Status:** ACCEPTED (2026-09-03)
+
+---
+
+## ADR-016 — Vercel como plataforma oficial de deploy
+
+**Context:** Coexistem `netlify.toml` (com `publish = ".next"` e plugin Next), `netlify/functions/contact.js`, uma pasta `api/` descrita como "API functions for Vercel" e `output: 'export'` no `next.config.ts`. O DNS de `www.vernityweb.com.br` foi confirmado externamente resolvendo via `vercel-dns`.
+
+**Decision:** **Vercel** é a plataforma oficial de deploy. Netlify passa a ser legado. Nenhuma dependência nova de Netlify entra no desenho arquitetural.
+
+**Reason:** DNS já aponta para Vercel; manter dois modelos de deploy duplica custo cognitivo, risco de divergência e superfície de falha.
+
+**Consequences:** Arquivos Netlify **não foram removidos nesta etapa** (ver [`16-TECHNICAL-ARCHITECTURE.md`](16-TECHNICAL-ARCHITECTURE.md)): `netlify/functions/contact.js` é hoje o único backend de formulário escrito, e remover antes da nova arquitetura de leads poderia derrubar o formulário caso ainda exista deploy Netlify ativo. Remoção fica condicionada à confirmação humana e à ADR-017. Nenhum DNS foi alterado.
+
+**Status:** ACCEPTED (2026-09-03)
+
+---
+
+## ADR-017 — Direção da arquitetura de captura de leads
+
+**Context:** Hoje o formulário envia `POST /api/contact`; existem duas implementações paralelas (`api/contact.js` e `netlify/functions/contact.js`) gravando em Google Sheets e notificando por SendGrid, e `src/lib/services/contact.ts` simula sucesso sem enviar nada. Com `output: 'export'` o Next não expõe rota de API própria.
+
+**Decision:** Direção aprovada (sem implementação nesta etapa): **um único endpoint server-side na Vercel**, com validação no servidor, geração de `id` e `createdAt`, captura de origem/UTM, consentimento explícito, **persistência estruturada** em banco portável e notificação por e-mail transacional. Sem CRM pago e sem infraestrutura complexa nesta fase.
+
+**Reason:** Atende Measurement by Design e evolução para dashboard/CRM sem lock-in, mantendo custo inicial baixo e propriedade dos dados.
+
+**Consequences:** Exige remover `output: 'export'` (ver ADR-019) e escolher provedores. Especificação completa, comparação de opções e pendências em [`23-LEAD-CAPTURE.md`](23-LEAD-CAPTURE.md). Contas, chaves e billing: **HUMAN ACTION REQUIRED** — nenhuma conta ou credencial foi criada.
+
+**Status:** ACCEPTED (direção) — implementação PENDING
+
+---
+
+## ADR-018 — Posicionamento institucional da marca no site
+
+**Context:** O site fala em primeira pessoa ("Sobre Mim", "Meu Portfólio", "Transformo ideias"), expõe LinkedIn e GitHub pessoais como links institucionais e carregava dados mortos de uma landing page de auditoria ADA em inglês.
+
+**Decision:** A marca pública é **Vernity Web** e o site comunica **empresa de soluções digitais**. Linguagem de currículo, candidatura a vagas, experiência profissional individual e portfólio pessoal saem do site. Cases exigem conteúdo verdadeiro e autorização.
+
+**Reason:** Coerência com o Standard e com a oferta de ecossistemas digitais.
+
+**Consequences:** Nesta etapa foram removidos apenas dados mortos e claims falsos; a reescrita de copy e a nova arquitetura de informação ficam para a etapa de Information Architecture / conteúdo. LinkedIn e GitHub pessoais no rodapé permanecem até decisão humana ([`18-CONTENT-GUIDELINES.md`](18-CONTENT-GUIDELINES.md)).
+
+**Status:** ACCEPTED (2026-09-03)
+
+---
+
+## ADR-019 — Modo de saída do Next.js (`output: 'export'`)
+
+**Context:** `next.config.ts` usa `output: 'export'` (site estático) e `images.unoptimized: true`. Não existe rota de API no Next; o formulário chama `/api/contact`, que só funciona se o host oferecer uma função externa equivalente. A direção de leads (ADR-017) exige código server-side, e a plataforma oficial é Vercel (ADR-016).
+
+**Decision proposta:** **REMOVE IN NEXT IMPLEMENTATION STEP** — retirar `output: 'export'` junto com a implementação da arquitetura de leads, não antes e não isoladamente.
+
+**Reason:** Export estático impede Route Handlers, validação server-side, persistência e notificação no mesmo deploy, além de desligar a otimização de imagens da Vercel. Remover agora, sem o endpoint novo, mudaria o artefato de build sem entregar valor e sem QA de deploy.
+
+**Consequences:** Enquanto `export` permanecer, o formulário depende de função externa (Netlify) e pode estar quebrado em produção — **verificação humana necessária**. Ao remover, revisar `images.unoptimized`, o script `build:static`/`fix-paths` e o Quality Gate de release.
+
+**Status:** PROPOSED — aguarda aprovação humana

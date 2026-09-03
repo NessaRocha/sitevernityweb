@@ -49,17 +49,17 @@ export default function Connect() {
         <Container>
         {/* Título Centralizado */}
         <div className="text-center mb-16">
-          <h1 
+          <h2 
             id="contact-heading"
             className="text-4xl md:text-5xl font-bold mb-4 text-white"
             style={{ fontSize: 'clamp(2rem, 5vw, 3rem)' }}
           >
             <span className="text-white">Entre em</span>{" "}
             <span className="text-red-500">Contato</span>
-          </h1>
-          <h2 className="text-xl md:text-2xl text-gray-200 font-medium">
-            Vamos criar algo incrível juntos!
           </h2>
+          <p className="text-xl md:text-2xl text-gray-200 font-medium">
+            Vamos criar algo incrível juntos!
+          </p>
         </div>
 
         {/* Layout de 2 Colunas */}

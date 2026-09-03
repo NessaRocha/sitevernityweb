@@ -74,16 +74,8 @@ export default function Profile({
               {skills.map((skill, index) => (
                 <span
                   key={index}
-                  className="bg-gray-700 border border-gray-600 text-white px-4 py-2 rounded-lg text-center text-sm font-medium hover:bg-gray-600 hover:border-red-500 focus:border-red-500 focus:outline-none focus:ring-2 focus:ring-red-500/50 focus:ring-offset-2 focus:ring-offset-gray-950 transition-all duration-300 whitespace-nowrap"
+                  className="bg-gray-700 border border-gray-600 text-white px-4 py-2 rounded-lg text-center text-sm font-medium hover:bg-gray-600 hover:border-red-500 transition-all duration-300 whitespace-nowrap"
                   role="listitem"
-                  tabIndex={0}
-                  onKeyDown={(e) => {
-                    if (e.key === 'Enter' || e.key === ' ') {
-                      e.preventDefault();
-                      // Focus visual feedback
-                      e.currentTarget.focus();
-                    }
-                  }}
                 >
                   {skill}
                 </span>

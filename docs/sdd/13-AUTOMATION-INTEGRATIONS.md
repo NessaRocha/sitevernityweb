@@ -33,4 +33,14 @@ Uptime; erros; automações falhas; formulários falhos; 404; logs; falhas de AP
 
 ## Legado neste repo
 
-Docs e código mencionam GoHighLevel / LeadConnector, Google Sheets, Netlify functions, `SimpleContactForm`. Isso **pode conflitar** com Direct API First. [TO BE ANALYZED] fluxos atuais. Substituição só após ADR. Não remover agora.
+Docs e código mencionam GoHighLevel / LeadConnector, Google Sheets, Netlify functions, `SimpleContactForm`. Isso **pode conflitar** com Direct API First.
+
+Situação levantada em 2026-09-03:
+
+- `SimpleContactForm` → `POST /api/contact`: **ACTIVE** na interface; funcionamento em produção **INVESTIGATE** (ver ADR-019).
+- `netlify/functions/contact.js` (Sheets + SendGrid): **LEGACY**, único backend escrito hoje.
+- `api/contact.js`: duplicata para Vercel, **INVESTIGATE** (dependências fora do `package.json` raiz).
+- `GhlFormIframe` + `preconnect` para `api.leadconnectorhq.com`: **LEGACY**, não renderizado na home.
+- `sendContactForm` em `src/lib/services/contact.ts`: simula sucesso, não é usado — **SAFE TO REMOVE** em etapa de limpeza.
+
+Substituição só após a arquitetura de leads ([`23-LEAD-CAPTURE.md`](23-LEAD-CAPTURE.md), ADR-017). Nada foi removido na Etapa 03.

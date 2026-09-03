@@ -310,6 +310,44 @@ a,
   margin-bottom: 15px;
 }
 
+/* Skip link: visível apenas quando recebe foco pelo teclado */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+  padding: 0.75rem 1rem;
+  background: #ffffff;
+  color: #180909;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  outline: 3px solid #ef4444;
+  outline-offset: 2px;
+}
+
+/* Respeita a preferência do sistema por menos movimento */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    animation-delay: 0ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .banner-render-fade,
+  .banner-render-zoom {
+    opacity: 1;
+  }
+}
+
 
 
 

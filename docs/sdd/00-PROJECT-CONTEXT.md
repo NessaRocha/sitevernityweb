@@ -52,18 +52,20 @@ Conflito código × spec aprovada → registrar em [`21-DECISIONS.md`](21-DECISI
 | [20-IMPLEMENTATION-PLAN.md](20-IMPLEMENTATION-PLAN.md) | Plano (sem execução nesta etapa) |
 | [21-DECISIONS.md](21-DECISIONS.md) | ADRs |
 | [22-CHANGELOG.md](22-CHANGELOG.md) | Changelog da fundação |
+| [23-LEAD-CAPTURE.md](23-LEAD-CAPTURE.md) | Arquitetura de captura de leads |
 
 ## Identidade pública confirmada no código (as-is)
 
 | Campo | Valor no código | Nota |
 | --- | --- | --- |
 | Nome | Vernity Web | Confirmado |
-| URL | `https://vernityweb.com` | Confirmado em `src/data/site.ts` |
-| Autor no config | `Nessa Sim` | [TO BE DEFINED] identidade pública vs. fundadora |
-| E-mail | `nessasim@hotmail.com` | [TO BE DEFINED] se permanece institucional |
+| URL canônica | `https://vernityweb.com.br` | Decidido em ADR-015 (2026-09-03); referências internas corrigidas |
+| Hosting | Vercel | Decidido em ADR-016; DNS confirmado externamente |
+| Autor no config | `Vernity Web` | Institucional por ADR-018 |
+| E-mail | `nessasim@hotmail.com` | [TO BE DEFINED] endereço comercial institucional |
 | Telefone / WhatsApp | `+55 (51) 99613-8467` / `5551996138467` | Confirmado no config |
-| Local | Torres, Brasil | Confirmado no config |
-| Redes | placeholders `"#"` | [TO BE DEFINED] URLs oficiais |
+| Local | Torres, Brasil | Confirmado no config; `seo.config.ts` ainda cita Porto Alegre — [TO BE DEFINED] |
+| Redes | Instagram `@vernityweb` institucional; LinkedIn e GitHub pessoais no rodapé | [TO BE DEFINED] o que fica no site empresa |
 
 Razão social, CNPJ, marca registrada: [TO BE DEFINED].
 

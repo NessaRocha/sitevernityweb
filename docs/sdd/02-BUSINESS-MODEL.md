@@ -48,4 +48,4 @@ Objetivo: crescer receita **sem** crescimento proporcional da carga operacional.
 
 ## Relação com o site oficial
 
-O site `vernityweb.com` é canal de aquisição da **empresa**, não portfólio pessoal permanente. Conteúdo comercial atual vs. destino: [TO BE ANALYZED] / [TO BE DEFINED] (ver [`04-SITE-ARCHITECTURE.md`](04-SITE-ARCHITECTURE.md)).
+O site `https://vernityweb.com.br` (canonical oficial, ADR-015) é canal de aquisição da **empresa**, não portfólio pessoal permanente. Conversão principal e modelo do lead: [`23-LEAD-CAPTURE.md`](23-LEAD-CAPTURE.md). Conteúdo comercial atual vs. destino: [TO BE ANALYZED] / [TO BE DEFINED] (ver [`04-SITE-ARCHITECTURE.md`](04-SITE-ARCHITECTURE.md)).

@@ -68,9 +68,9 @@ export function SimpleContactForm() {
   return (
     <div className="max-w-2xl mx-auto bg-white rounded-lg shadow-lg p-8">
       <div className="text-center mb-8">
-        <h2 className="text-3xl font-bold text-gray-900 mb-4">
-          Entre em Contato
-        </h2>
+        <h3 className="text-3xl font-bold text-gray-900 mb-4">
+          Envie sua mensagem
+        </h3>
         <p className="text-lg text-gray-600">
           Preencha o formulário abaixo e entraremos em contato em breve
         </p>

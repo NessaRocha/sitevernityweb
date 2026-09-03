@@ -30,45 +30,6 @@ export const homepageData = {
       "SEO"
     ]
   },
-  hero: {
-    preHeading: "Is Your Website an",
-    heading: {
-      normal: "ADA",
-      highlighted: "Lawsuit Risk?"
-    },
-    subheading: "Get Your Free Accessibility Risk Snapshot",
-    description: "94.8% of the top 1 million websites fail basic WCAG checks. **'s expert-led audit reveals critical issues before they become costly lawsuits.",
-    statistic: {
-      percentage: "94.8% of the top 1 million websites fail basic WCAG checks.",
-      text: "",
-      explanation: "**'s expert-led audit reveals critical issues before they become costly lawsuits."
-    },
-    buttons: {
-      primary: {
-        label: "Get My Risk Assessment",
-        url: "/assessment"
-      }
-    },
-    features: [
-      {
-        icon: "🛒",
-        title: "Lower Risk of Lawsuits",
-        description: "Identify and resolve accessibility barriers early to reduce the likelihood of costly ADA demand letters and lawsuits."
-      },
-      {
-        icon: "📋",
-        title: "Demonstrate Compliance Efforts",
-        description: "Document your audits and remediation plans to show good-faith compliance with WCAG 2.2 AA, ADA, and EAA expectations."
-      },
-      {
-        icon: "✅",
-        title: "Meet Procurement Standards",
-        description: "Ensure your digital properties meet accessibility requirements in contracts, RFPs, and government procurement processes."
-      }
-    ]
-  },
-  
-
   services: {
     heading: "Serviços",
     description: "Soluções completas de desenvolvimento web para transformar sua presença digital",
@@ -89,30 +50,5 @@ export const homepageData = {
         description: "Otimizações técnicas para velocidade, SEO e conversão."
       }
     ]
-  },
-  features: [
-    {
-      icon: "⚡",
-      title: "Lightning Fast",
-      description: "Built with Next.js for optimal performance"
-    },
-    {
-      icon: "🤖",
-      title: "AI Optimized",
-      description: "SEO-friendly and AI-search ready"
-    },
-    {
-      icon: "🎨",
-      title: "Beautiful Design",
-      description: "Modern UI with Tailwind CSS"
-    }
-  ],
-  cta: {
-    heading: "Ready to Get Started?",
-    description: "Join thousands of developers building amazing landing pages with **.",
-    button: {
-      label: "Start Building",
-      url: "https://**.com/start"
-    }
   }
 };

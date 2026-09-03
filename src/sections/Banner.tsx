@@ -55,8 +55,6 @@ export default function Banner() {
                            font-bold text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl 2xl:text-3xl 
                            drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]"
                 style={{ fontSize: 'clamp(0.875rem, 2.5vw, 1.875rem)' }}
-                aria-live="polite"
-                aria-label="Título principal com animação de entrada"
               >
               <span className="text-white banner-render-fade banner-group-1 block text-center lg:text-left mb-1 lg:mb-2 drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]">DESENVOLVIMENTO</span>
               <span className="text-red-500 banner-render-zoom banner-group-2 block text-center lg:text-left mb-1 lg:mb-2 drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]">QUE TRADUZ</span>
@@ -69,7 +67,7 @@ export default function Banner() {
             
             {/* Subheading with improved spacing - Hidden on mobile, shown on desktop */}
             <div className="hidden lg:block relative">
-              <Text className="relative z-10 mb-8 md:mb-10 leading-relaxed text-white text-xs xs:text-sm md:text-base lg:text-lg xl:text-xl px-1 sm:px-0 lg:pr-4 drop-shadow-[0_1px_2px_rgba(0,0,0,0.5)]" aria-label="Descrição profissional">
+              <Text className="relative z-10 mb-8 md:mb-10 leading-relaxed text-white text-xs xs:text-sm md:text-base lg:text-lg xl:text-xl px-1 sm:px-0 lg:pr-4 drop-shadow-[0_1px_2px_rgba(0,0,0,0.5)]">
                 Transformo ideias em experiências digitais que convertem visitantes em clientes. Especialista em desenvolvimento web de alta performance com foco em resultados mensuráveis.
               </Text>
             </div>

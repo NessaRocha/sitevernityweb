@@ -36,7 +36,9 @@ Implementação atual `src/lib/services/analytics.ts` e pixels: [TO BE ANALYZED]
 
 Sem evidência Level 3, **não** inferir receita nem ROI financeiro.
 
-Contas GA4, GTM, Search Console, Meta: **do cliente** (ou da Vernity no site próprio, com ownership claro). [TO BE DEFINED] ownership das propriedades atuais de vernityweb.com.
+Contas GA4, GTM, Search Console, Meta: **do cliente** (ou da Vernity no site próprio, com ownership claro). Propriedade a verificar no Search Console é o canonical `https://vernityweb.com.br` (ADR-015) — criação/verificação é HUMAN ACTION REQUIRED.
+
+Os UTMs também precisam ser capturados no lead, não só no analytics: ver [`23-LEAD-CAPTURE.md`](23-LEAD-CAPTURE.md).
 
 ## UTM Standard
 

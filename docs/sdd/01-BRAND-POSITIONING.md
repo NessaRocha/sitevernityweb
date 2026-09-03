@@ -32,7 +32,9 @@ E o cliente deve **conseguir medir** o que o digital traz para o negócio.
 - Linguagem do dashboard e da entrega: **negócio**, não jargão de ferramenta.
 - Não infantilizar o cliente; também não exigir que ele seja engenheiro.
 
-Tom atual do site (primeira pessoa, portfólio): **legado**. Migração de conteúdo: [TO BE DEFINED] em implementação futura. Ver [`18-CONTENT-GUIDELINES.md`](18-CONTENT-GUIDELINES.md).
+Tom atual do site (primeira pessoa, portfólio): **legado**. Confirmado em ADR-018 (2026-09-03): o site fala como empresa; sai linguagem de currículo, vaga, experiência individual e portfólio pessoal. A reescrita de copy acontece na etapa de Information Architecture — na Etapa 03 só saíram dados mortos e claims falsos. Ver [`18-CONTENT-GUIDELINES.md`](18-CONTENT-GUIDELINES.md).
+
+Domínio canônico da marca: `https://vernityweb.com.br` (ADR-015).
 
 ## Oferta-mãe (nome)
 
