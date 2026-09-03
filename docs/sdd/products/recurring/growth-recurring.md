@@ -9,7 +9,13 @@ Manter o site no ar não faz ele render mais. Sem alguém olhando dados e agindo
 
 ## Ideal Customer
 
-Quem já tem presença digital saudável, volume mínimo de dados e quer evolução contínua. **Não serve** para quem só precisa de estabilidade técnica — nesse caso, Care resolve mais barato.
+Quem já tem presença digital saudável, volume mínimo de dados e quer evolução contínua.
+
+**Quando não é este produto.** A incompatibilidade qualifica o lead e indica o caminho — não descarta o contato:
+
+- A necessidade é só estabilidade técnica → avaliar **Care**, que resolve mais barato.
+- Falta fundação digital ou mensuração → avaliar **Presence** ou **SEO Start** antes de contratar recorrência.
+- O cliente quer um ciclo pontual de melhoria, não contrato contínuo → avaliar **Growth**.
 
 ## Business Objective
 

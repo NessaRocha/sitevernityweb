@@ -9,7 +9,13 @@ A necessidade do cliente não cabe em nenhum produto padronizado: é um sistema,
 
 ## Ideal Customer
 
-Negócio com problema real, orçamento compatível e disposição para participar da definição de escopo. **Não serve** para quem quer "um sistema" sem saber para quê — nesse caso, começa com Diagnóstico.
+Negócio com problema real, orçamento compatível e disposição para participar da definição de escopo.
+
+**Quando não é este produto.** A incompatibilidade qualifica o lead e indica o caminho — não descarta o contato:
+
+- A necessidade cabe em produto padronizado → usar o padronizado: **Presence**, **Landing**, **Agenda**, **Automate** ou **Flow**. Custom custa mais e entrega o mesmo quando o padrão serve.
+- O cliente quer "um sistema" sem saber para quê → avaliar **Diagnóstico Digital**.
+- Problema real, mas sem orçamento ou sem disponibilidade para definir escopo → **avaliação necessária**: sem escopo escrito, o projeto não começa.
 
 ## Business Objective
 

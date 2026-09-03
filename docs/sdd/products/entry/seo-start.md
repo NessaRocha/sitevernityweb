@@ -9,7 +9,13 @@ O site existe mas não é encontrado, ou é encontrado pelas buscas erradas. Nor
 
 ## Ideal Customer
 
-Negócio com site já publicado e fundação de SEO frágil. **Não serve** para quem ainda vai refazer o site — nesse caso o SEO entra dentro do Presence ou da Landing.
+Negócio com site já publicado e fundação de SEO frágil.
+
+**Quando não é este produto.** A incompatibilidade qualifica o lead e indica o caminho — não descarta o contato:
+
+- O site será reconstruído, ou a base técnica é ruim demais para o Start resolver → avaliar **Presence** ou **Landing**, conforme a necessidade; nos dois o SEO já entra na origem.
+- O cliente quer evolução contínua de busca, não correção de fundação → avaliar **Growth** ou **Growth recorrente**.
+- Não há clareza sobre onde está o problema → avaliar **Diagnóstico Digital** antes.
 
 ## Business Objective
 

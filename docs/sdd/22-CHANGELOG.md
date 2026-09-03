@@ -1,5 +1,15 @@
 # 22 — Changelog
 
+## Version 1.2.2
+
+**Date:** 2026-09-03
+
+- Exclusões das 13 Product Specs reescritas como **qualificação e direcionamento**: cada situação incompatível aponta o produto Vernity correspondente, ou registra "avaliação necessária" quando não há correspondência clara
+- [`products/PRODUCT-CATALOG.md`](products/PRODUCT-CATALOG.md): nova seção "Qualificação e direcionamento" com as regras e a tabela consolidada
+- [`products/PRODUCT-SPEC-TEMPLATE.md`](products/PRODUCT-SPEC-TEMPLATE.md): seção `Ideal Customer` passa a exigir o bloco "Quando não é este produto"
+- ADR-020 registra o princípio; escopo, limites e critérios de qualificação de cada produto preservados
+- **Somente documentação SDD.** Nenhuma alteração em `src/`, `public/`, configuração ou dependências
+
 ## Version 1.2.1
 
 **Date:** 2026-09-03

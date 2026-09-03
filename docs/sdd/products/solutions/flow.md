@@ -11,7 +11,14 @@ As ferramentas do negócio não conversam. O dado é digitado de novo em cada lu
 
 ## Ideal Customer
 
-Negócio com mais de uma ferramenta em uso e processo que atravessa essas ferramentas. **Não serve** para quem tem um processo só — aí é **Automate**, mais barato e mais rápido.
+Negócio com mais de uma ferramenta em uso e processo que atravessa essas ferramentas.
+
+**Quando não é este produto.** A incompatibilidade qualifica o lead e indica o caminho — não descarta o contato:
+
+- Há um processo só, isolado → avaliar **Automate**, mais barato e mais rápido.
+- A necessidade é agendamento e mensageria → avaliar **Agenda** ou **Agenda+**.
+- Os fluxos já existem e o que falta é monitorá-los → avaliar **Flow Care**.
+- Envolve sistema de terceiro sem API disponível → **avaliação necessária** antes de qualquer proposta: sem interface de integração, não há Flow.
 
 ## Business Objective
 

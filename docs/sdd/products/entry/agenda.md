@@ -11,7 +11,13 @@ O cliente marca horário por WhatsApp, no papel ou de cabeça. Perde tempo, dá 
 
 ## Ideal Customer
 
-Negócio que atende por horário marcado: clínica, consultório, estúdio, serviço com visita. **Não serve** para quem não trabalha com agendamento.
+Negócio que atende por horário marcado: clínica, consultório, estúdio, serviço com visita.
+
+**Quando não é este produto.** A incompatibilidade qualifica o lead e indica o caminho — não descarta o contato:
+
+- A necessidade inclui confirmação, lembrete, reagendamento ou mensageria → avaliar **Agenda+** (a Agenda é pré-requisito e pode ser contratada junto).
+- O negócio não trabalha com horário marcado, mas quer eliminar tarefa manual → avaliar **Automate**.
+- O negócio não trabalha com horário marcado e não há necessidade correspondente → **avaliação necessária**.
 
 ## Business Objective
 

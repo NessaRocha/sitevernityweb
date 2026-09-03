@@ -9,7 +9,13 @@ O negócio tem uma oferta, uma campanha ou um público específico e nenhum luga
 
 ## Ideal Customer
 
-Quem tem uma oferta clara e um destino de tráfego (anúncio, bio, evento, parceria). **Não serve** para quem ainda não sabe o que está oferecendo.
+Quem tem uma oferta clara e um destino de tráfego (anúncio, bio, evento, parceria).
+
+**Quando não é este produto.** A incompatibilidade qualifica o lead e indica o caminho — não descarta o contato:
+
+- A necessidade é presença institucional inteira, não uma conversão única → avaliar **Presence**.
+- O site existe e o problema é ser encontrado → avaliar **SEO Start**.
+- A oferta ainda não está definida → **avaliação necessária**. Definir oferta é decisão do negócio; o **Diagnóstico Digital** ajuda a priorizar quando já existe presença digital, mas não substitui essa definição.
 
 ## Business Objective
 

@@ -285,6 +285,7 @@ Regras que acompanham a decisão:
 - Toda spec declara mensuração e nível de atribuição; ROI só com Level 3 (ADR-005).
 - **Preço é variável comercial**, não regra técnica: fica fora de `.cursor/rules` e não é publicado no site nesta fase.
 - O Product Ladder é lógica de evolução, **não** caminho obrigatório nem upsell automático.
+- Exclusões de produto são **critério de qualificação e direcionamento**, não rejeição do lead: havendo produto Vernity correspondente, a spec o nomeia; não havendo, registra "avaliação necessária", sem forçar direcionamento (aprovado em 2026-09-03).
 
 **Reason:** Escopo fechado torna a entrega replicável, a margem previsível e o suporte limitado, permitindo crescer receita sem crescimento proporcional da carga operacional (Standard §26, §30). Manter Custom no catálogo preserva flexibilidade comercial sem contaminar os produtos padronizados.
 

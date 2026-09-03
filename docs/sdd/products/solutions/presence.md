@@ -9,7 +9,14 @@ O negócio não tem presença digital à altura do que entrega: site velho ou in
 
 ## Ideal Customer
 
-Negócio estabelecido que precisa de presença digital profissional inteira, não de um remendo. **Não serve** para quem só precisa de uma correção pontual — nesse caso, produto de entrada resolve mais barato.
+Negócio estabelecido que precisa de presença digital profissional inteira, não de um remendo.
+
+**Quando não é este produto.** A incompatibilidade qualifica o lead e indica o caminho — não descarta o contato:
+
+- A necessidade é pontual e o site atual se sustenta → o produto de entrada correspondente resolve mais barato: **SEO Start** (ser encontrado), **Landing** (uma conversão), **Agenda** (horário marcado), **Automate** (tarefa repetitiva).
+- A presença já existe e funciona; falta evoluir → avaliar **Growth**.
+- A necessidade é um sistema, portal ou aplicação → avaliar **Custom**.
+- O cliente não sabe do que precisa → avaliar **Diagnóstico Digital** antes de propor escopo.
 
 ## Business Objective
 

@@ -11,7 +11,13 @@ Com a agenda estruturada, sobra o problema mais caro: gente que esquece, não co
 
 ## Ideal Customer
 
-Quem já tem Vernity Agenda (ou agenda estruturada equivalente) e sofre com no-show. **Não serve** para quem ainda não organizou a agenda base.
+Quem já tem Vernity Agenda (ou agenda estruturada equivalente) e sofre com no-show.
+
+**Quando não é este produto.** A incompatibilidade qualifica o lead e indica o caminho — não descarta o contato:
+
+- A agenda base ainda não está estruturada → começar por **Agenda**; o Agenda+ entra na sequência ou no mesmo escopo.
+- A necessidade é monitorar fluxos e mensagens já em produção → avaliar **Flow Care**.
+- A automação desejada não é de agendamento → avaliar **Automate** ou **Flow**, conforme o número de sistemas envolvidos.
 
 ## Business Objective
 

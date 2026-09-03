@@ -11,7 +11,14 @@ Alguém no negócio repete todo dia a mesma tarefa manual: copiar dado de um lug
 
 ## Ideal Customer
 
-Negócio com **um** processo repetitivo claro e frequente. **Não serve** para quem quer "automatizar tudo" sem saber qual processo.
+Negócio com **um** processo repetitivo claro e frequente.
+
+**Quando não é este produto.** A incompatibilidade qualifica o lead e indica o caminho — não descarta o contato:
+
+- Vários processos ou sistemas interdependentes → avaliar **Flow**.
+- O processo é de agendamento → avaliar **Agenda** ou **Agenda+**.
+- O cliente quer "automatizar tudo" sem saber qual processo → avaliar **Diagnóstico Digital** para identificar onde está o custo real.
+- O processo é instável e muda toda semana → **avaliação necessária**: automatizar antes de estabilizar gera retrabalho pago pelo cliente.
 
 ## Business Objective
 

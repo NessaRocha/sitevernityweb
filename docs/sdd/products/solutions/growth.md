@@ -9,7 +9,13 @@ O site existe e funciona, mas ficou parado. Ninguém olha os dados, ninguém sab
 
 ## Ideal Customer
 
-Negócio com presença digital funcionando e volume mínimo de tráfego para gerar dado. **Não serve** para site recém-lançado sem visita nenhuma — sem dado não há growth, há suposição.
+Negócio com presença digital funcionando e volume mínimo de tráfego para gerar dado.
+
+**Quando não é este produto.** A incompatibilidade qualifica o lead e indica o caminho — não descarta o contato:
+
+- Ainda não há fundação digital ou mensuração suficiente (site recém-lançado, sem tráfego, sem analytics) → avaliar **Presence**, **SEO Start** ou a etapa de fundação correspondente. Sem dado não há growth, há suposição.
+- A necessidade é apenas manter o ativo saudável → avaliar **Care**.
+- O cliente quer acompanhamento contínuo, não um ciclo pontual → avaliar **Growth recorrente**.
 
 ## Business Objective
 

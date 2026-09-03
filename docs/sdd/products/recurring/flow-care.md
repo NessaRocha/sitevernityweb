@@ -11,7 +11,14 @@ Automação que quebra em silêncio é pior que tarefa manual: o negócio acha q
 
 ## Ideal Customer
 
-Cliente com automações ou integrações **críticas** em produção — aquelas cuja falha custa dinheiro ou reputação. **Não serve** para automação acessória cuja parada ninguém sente.
+Cliente com automações ou integrações **críticas** em produção — aquelas cuja falha custa dinheiro ou reputação.
+
+**Quando não é este produto.** A incompatibilidade qualifica o lead e indica o caminho — não descarta o contato:
+
+- O ativo a monitorar é o site, não automações → avaliar **Care**.
+- Ainda não existem fluxos em produção → avaliar **Automate** ou **Flow** para implementar primeiro.
+- Os fluxos existem, mas sem tratamento de falha nem medição na origem → **avaliação necessária**: corrigir o fluxo é escopo próprio (**Automate** ou **Flow**) e precede o contrato recorrente.
+- A automação é acessória e a parada não gera impacto → **avaliação necessária**: pode não haver valor que justifique o custo do monitoramento.
 
 ## Business Objective
 

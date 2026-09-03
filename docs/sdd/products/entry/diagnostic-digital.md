@@ -9,7 +9,12 @@ O dono do negócio sabe que "a internet não está trazendo cliente", mas não s
 
 ## Ideal Customer
 
-Negócio com alguma presença digital (site, redes, WhatsApp) e sem clareza de prioridade. **Não serve** para quem não tem nada no digital ainda — nesse caso não há o que diagnosticar.
+Negócio com alguma presença digital (site, redes, WhatsApp) e sem clareza de prioridade.
+
+**Quando não é este produto.** A incompatibilidade qualifica o lead e indica o caminho — não descarta o contato:
+
+- Não existe nada no digital ainda (não há o que diagnosticar) → avaliar **Presence** para construir a fundação; se a necessidade for uma oferta única, **Landing**.
+- O problema já está identificado e o cliente quer execução → ir direto ao produto correspondente (**SEO Start**, **Landing**, **Agenda**, **Automate**).
 
 ## Business Objective
 

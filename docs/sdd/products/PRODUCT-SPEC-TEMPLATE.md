@@ -18,7 +18,9 @@ Qual problema real do negócio isto resolve. Sem jargão.
 
 ## 3. Ideal Customer
 
-Para quem serve — e para quem **não** serve.
+Para quem serve.
+
+Em seguida, **"Quando não é este produto"**: cada situação incompatível com o direcionamento correspondente. Exclusão é critério de qualificação, **não** rejeição do lead — havendo produto adequado, nomeá-lo; não havendo, registrar **avaliação necessária**, sem forçar direcionamento. Redirecionar não afrouxa escopo nem critérios de qualificação (ver [`PRODUCT-CATALOG.md`](PRODUCT-CATALOG.md)).
 
 ## 4. Outcome
 

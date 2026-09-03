@@ -62,6 +62,33 @@ Cliente existente contratando **novo escopo**: nova landing, nova automação, n
 
 Expansão **não é suporte**. Pedido fora do escopo do Care vira proposta de expansão, registrada — nunca absorvida em silêncio.
 
+## Qualificação e direcionamento
+
+Toda Product Spec tem, em `Ideal Customer`, uma seção **"Quando não é este produto"**.
+
+Essas exclusões são **critério de qualificação e direcionamento**, não rejeição automática do lead. Um contato incompatível com o produto procurado continua sendo um contato válido: a incompatibilidade indica qual produto Vernity corresponde à necessidade real.
+
+Regras:
+
+1. Havendo correspondência clara, a spec **nomeia** o produto alternativo.
+2. Não havendo correspondência clara, registra **avaliação necessária** — não se força direcionamento para vender algo que não resolve.
+3. A exclusão nunca afrouxa escopo, limites ou critérios de qualificação do produto: ela redireciona, não flexibiliza.
+
+Direcionamentos principais, na visão consolidada:
+
+| Situação | Direcionamento |
+| --- | --- |
+| Site precisa ser reconstruído | Landing ou Presence, conforme a necessidade |
+| Vários processos ou sistemas interdependentes | Flow (em vez de Automate) |
+| Um processo isolado | Automate (em vez de Flow) |
+| Sem fundação digital ou mensuração suficiente | Presence, SEO Start ou etapa de fundação |
+| Necessidade inclui confirmação, lembrete ou mensageria | Agenda+ |
+| Agenda base ainda não estruturada | Agenda antes do Agenda+ |
+| Pedido de nova funcionalidade dentro de contrato recorrente | Projeto adicional no produto correspondente (Expansion Revenue) |
+| Necessidade cabe em produto padronizado | Produto padronizado, não Custom |
+| Cliente não sabe do que precisa | Diagnóstico Digital |
+| Processo instável, dívida técnica herdada, sistema sem API, oferta indefinida | **Avaliação necessária** |
+
 ## Client Ownership (vale para todo o catálogo)
 
 Pertencem ao **cliente**: domínio, Google/Google Cloud, Calendar, Meta, WhatsApp, analytics, dados e infraestrutura individual.

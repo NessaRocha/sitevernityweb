@@ -9,7 +9,14 @@ Depois que o site entra no ar, ele começa a apodrecer em silêncio: formulário
 
 ## Ideal Customer
 
-Quem tem um ativo digital em produção que importa para o negócio. **Não serve** para quem espera novas funcionalidades sob o nome de manutenção.
+Quem tem um ativo digital em produção que importa para o negócio.
+
+**Quando não é este produto.** A incompatibilidade qualifica o lead e indica o caminho — não descarta o contato:
+
+- O pedido é nova funcionalidade, nova página, novo módulo ou redesign → tratar como **projeto adicional**, no produto correspondente (**Landing**, **Presence**, **Automate**, **Flow**, **Custom**), registrado como Expansion Revenue.
+- A necessidade é evoluir resultado, não manter → avaliar **Growth recorrente**.
+- O que precisa de monitoramento são automações e integrações críticas → avaliar **Flow Care**.
+- O ativo chega com dívida técnica acumulada de terceiros → **avaliação necessária**: Care não conserta dívida herdada; a correção precisa de escopo próprio antes do contrato recorrente.
 
 ## Business Objective
 
