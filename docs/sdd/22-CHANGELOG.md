@@ -1,5 +1,13 @@
 # 22 — Changelog
 
+## Version 1.4.3
+
+**Date:** 2026-09-04
+
+- Etapa 04B.1: correção da revisão humana da Home (composição do Hero, ICP, tipos de solução, necessidades interativas, prova, diagnóstico, ritmo visual)
+- `needInterest` transportado na URL (`?need=`), sessionStorage e mensagem do WhatsApp — sem backend novo
+- Sem novas rotas, sem alteração do Product Catalog, sem push
+
 ## Version 1.4.2
 
 **Date:** 2026-09-04

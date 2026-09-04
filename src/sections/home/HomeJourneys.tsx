@@ -13,9 +13,12 @@ export default function HomeJourneys() {
       intro={intro}
       className="bg-[#140a0a] border-t border-white/5"
     >
-      <ol className="hidden md:grid md:grid-cols-5 md:gap-8">
+      <ol className="hidden md:grid md:grid-cols-5 md:gap-0">
         {items.map((item, index) => (
-          <li key={item.id} className="border-t border-white/15 pt-6">
+          <li
+            key={item.id}
+            className="relative px-4 first:pl-0 last:pr-0 border-l border-white/10 first:border-l-0"
+          >
             <p className="text-red-400 font-mono text-xs tracking-widest mb-4">
               {String(index + 1).padStart(2, "0")}
             </p>
@@ -49,7 +52,7 @@ export default function HomeJourneys() {
                 </span>
                 {item.title}
               </span>
-              <span className="text-zinc-400 text-sm group-open:rotate-45 transition-transform" aria-hidden="true">
+              <span className="text-zinc-400 text-sm group-open:rotate-45" aria-hidden="true">
                 +
               </span>
             </summary>

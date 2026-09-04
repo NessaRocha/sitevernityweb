@@ -11,21 +11,20 @@ export default function HomeMeasurement() {
       title={title}
       titleId="home-measurement-heading"
       intro={intro}
+      layout="split"
       className="bg-[#140a0a] border-t border-white/5"
     >
-      <ul className="flex flex-wrap gap-2 mb-8">
+      <ul className="space-y-3 mb-8">
         {canShow.map((item) => (
           <li
             key={item}
-            className="text-sm text-white bg-white/5 border border-white/10 px-3 py-1.5 rounded-md"
+            className="text-sm text-zinc-100 border-b border-white/10 pb-3 last:border-b-0"
           >
             {item}
           </li>
         ))}
       </ul>
-      <p className="text-zinc-400 text-sm md:text-base max-w-2xl leading-relaxed">
-        {cannotClaim}
-      </p>
+      <p className="text-zinc-400 text-sm leading-relaxed">{cannotClaim}</p>
     </Section>
   );
 }

@@ -1,10 +1,9 @@
 import Section from "@/components/ui/Section";
-import CtaLink from "@/components/ui/CtaLink";
+import DiagnosisActions from "@/sections/home/DiagnosisActions";
 import { homepageContent } from "@/views/homepage/data";
 
 export default function HomeDiagnosis() {
-  const { id, eyebrow, title, body, primaryCta, secondaryCta } =
-    homepageContent.diagnosis;
+  const { id, eyebrow, title, body } = homepageContent.diagnosis;
 
   return (
     <Section
@@ -13,25 +12,10 @@ export default function HomeDiagnosis() {
       title={title}
       titleId="home-diagnosis-heading"
       intro={body}
-      className="bg-[#110909] pb-24 lg:pb-0"
+      titleFocusable
+      className="bg-[#110909] border-t border-white/5 pb-24 lg:pb-28"
     >
-      <div className="flex flex-col sm:flex-row gap-3">
-        <CtaLink
-          href={primaryCta.href}
-          placement={primaryCta.placement}
-          eventName="click_whatsapp"
-          external={primaryCta.external}
-        >
-          {primaryCta.label}
-        </CtaLink>
-        <CtaLink
-          href={secondaryCta.href}
-          variant="secondary"
-          placement={secondaryCta.placement}
-        >
-          {secondaryCta.label}
-        </CtaLink>
-      </div>
+      <DiagnosisActions />
     </Section>
   );
 }

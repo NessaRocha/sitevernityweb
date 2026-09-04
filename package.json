@@ -7,6 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
+    "typecheck": "tsc --noEmit",
     "preview": "npm run build && serve out",
     "build:static": "npm run build && npm run fix-paths",
     "fix-paths": "node scripts/fix-paths.js",

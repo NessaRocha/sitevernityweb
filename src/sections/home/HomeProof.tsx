@@ -11,7 +11,7 @@ export default function HomeProof() {
       title={title}
       titleId="home-proof-heading"
       intro={body}
-      className="bg-[#110909]"
+      className="bg-[#110909] border-t border-white/5"
     />
   );
 }

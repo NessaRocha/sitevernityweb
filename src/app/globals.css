@@ -7,12 +7,12 @@
   --vernity-surface: #180909;
   --vernity-red: #b91c1c;
   --vernity-muted: #c4b8b8;
-  --section-y: 4.5rem;
+  --section-y: 3.75rem;
 }
 
 @media (min-width: 768px) {
   :root {
-    --section-y: 6.5rem;
+    --section-y: 5.25rem;
   }
 }
 

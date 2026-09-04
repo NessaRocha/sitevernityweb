@@ -11,19 +11,16 @@ export default function HomeProblems() {
       title={title}
       titleId="home-problems-heading"
       intro={intro}
-      className="bg-[#140a0a] border-t border-white/5"
+      layout="split"
+      className="bg-[#140a0a]"
     >
-      <ul className="grid gap-4 sm:grid-cols-2">
-        {items.map((item) => (
-          <li
-            key={item}
-            className="flex gap-3 text-zinc-200 text-base leading-relaxed"
-          >
-            <span
-              className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-red-600"
-              aria-hidden="true"
-            />
-            <span>{item}</span>
+      <ul className="grid gap-x-8 gap-y-5 sm:grid-cols-2">
+        {items.map((item, index) => (
+          <li key={item} className="text-zinc-200 text-base leading-relaxed">
+            <span className="block font-mono text-red-400/80 text-xs tracking-widest mb-2">
+              {String(index + 1).padStart(2, "0")}
+            </span>
+            {item}
           </li>
         ))}
       </ul>

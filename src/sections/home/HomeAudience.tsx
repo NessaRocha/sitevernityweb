@@ -2,7 +2,7 @@ import Section from "@/components/ui/Section";
 import { homepageContent } from "@/views/homepage/data";
 
 export default function HomeAudience() {
-  const { eyebrow, title, intro, profiles } = homepageContent.audience;
+  const { eyebrow, title, intro } = homepageContent.audience;
 
   return (
     <Section
@@ -11,18 +11,12 @@ export default function HomeAudience() {
       title={title}
       titleId="home-audience-heading"
       intro={intro}
-      className="bg-[#110909]"
+      layout="split"
+      className="bg-[#110909] border-t border-white/5"
     >
-      <ul className="flex flex-wrap gap-2.5">
-        {profiles.map((profile) => (
-          <li
-            key={profile}
-            className="text-sm text-zinc-100 border border-white/15 rounded-full px-4 py-2"
-          >
-            {profile}
-          </li>
-        ))}
-      </ul>
+      <p className="text-zinc-300 text-base leading-relaxed max-w-md lg:pt-2">
+        A marca permanece ampla. Esses contextos são prioridade de conversa — não um recorte exclusivo de saúde nem um limite de quem pode ser atendido.
+      </p>
     </Section>
   );
 }

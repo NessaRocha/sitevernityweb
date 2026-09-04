@@ -24,17 +24,9 @@ export const homepageContent = {
   },
   audience: {
     eyebrow: "Para quem",
-    title: "Feito para quem opera o negócio — não para quem vive de ferramenta.",
+    title: "Tecnologia para profissionais que vendem conhecimento, experiência e confiança.",
     intro:
-      "Atendemos de Torres/RS e também à distância. O recorte abaixo é prioridade, não um limite.",
-    profiles: [
-      "Profissionais autônomos",
-      "Pequenos negócios",
-      "Empresas de serviços",
-      "Clínicas e consultórios",
-      "Negócios locais",
-      "Quem está começando ou já tem algo no digital, sem time técnico",
-    ],
+      "Psicologia, medicina, nutrição, fisioterapia, arquitetura, advocacia, consultoria, clínicas, consultórios e outros serviços especializados. De Torres/RS, com projetos digitais para todo o Brasil.",
   },
   journeys: {
     eyebrow: "Como ajudamos",
@@ -77,15 +69,15 @@ export const homepageContent = {
       "Você não precisa escolher um nome técnico. Diga o que o negócio precisa agora.",
     levels: [
       {
-        title: "Entrada",
+        title: "Resolver uma necessidade",
         body: "Um recorte objetivo: ser encontrado, uma página de conversão, agenda ou uma rotina automática.",
       },
       {
-        title: "Solução completa",
+        title: "Construir uma solução completa",
         body: "Presença digital pensada como conjunto: site, busca, contato e mensuração, com você dono das contas.",
       },
       {
-        title: "Continuidade",
+        title: "Continuar evoluindo",
         body: "Depois da entrega: saúde técnica, acompanhamento e evolução — só se fizer sentido, sem prender o cliente.",
       },
     ],
@@ -116,8 +108,8 @@ export const homepageContent = {
   },
   proof: {
     eyebrow: "Trabalho real",
-    title: "Prova com autorização — não com número inventado.",
-    body: "Publicamos cases somente com fato verificável e permissão de quem contratou. Enquanto isso, a conversa parte da sua situação atual, não de um placar genérico.",
+    title: "Projetos construídos para problemas reais.",
+    body: "Cada conversa parte da situação atual do negócio — o que já existe, o que falta e o próximo passo possível. De Torres/RS e para todo o Brasil.",
   },
   method: {
     id: "metodo",
@@ -134,9 +126,9 @@ export const homepageContent = {
   diagnosis: {
     id: "diagnostico",
     eyebrow: "Próximo passo",
-    title: "Diagnóstico inicial gratuito — para qualificar, não para substituir o trabalho.",
-    body: "É uma conversa para entender o negócio, o problema, a situação atual e o contato. Não é auditoria técnica completa, nem consultoria estratégica, nem um relatório profundo sem contratação.",
-    primaryCta: { href: vernityWhatsAppDiagnosticoUrl, label: "Falar no WhatsApp", placement: "home_end", external: true },
+    title: "Vamos entender o que seu negócio precisa.",
+    body: "Conte como sua presença digital funciona hoje e o que você gostaria de melhorar. A conversa inicial nos ajuda a identificar o caminho mais adequado para o seu momento.",
+    primaryCta: { href: vernityWhatsAppDiagnosticoUrl, label: "Falar com a Vernity", placement: "home_end", external: true },
     secondaryCta: { href: "mailto:nessasim@hotmail.com?subject=Diagnostico%20Vernity%20Web", label: "Enviar e-mail", placement: "home_end" },
   },
 } as const;
