@@ -38,7 +38,7 @@ SEO by Design. Beneficia **primeiro** o usuário. Sem keyword stuffing.
 
 Pendente: OG image real (`config.seo.ogImage` aponta para `/assets/images/og-image.jpg`, arquivo que **não existe** em `public/`), redirect `www` → apex, verificação no Search Console (**HUMAN ACTION REQUIRED**), revisão da `description` da homepage (lista longa de cidades, risco de keyword stuffing).
 
-Arquitetura de informação institucional: definida na Etapa 04A ([`24-INFORMATION-ARCHITECTURE.md`](24-INFORMATION-ARCHITECTURE.md)). Local SEO: NAP Torres/RS + remoto; **sem** páginas de cidade em massa.
+Arquitetura de informação institucional: definida na Etapa 04A; ICP e aquisição SEO refinados na **04A.1** ([`24-INFORMATION-ARCHITECTURE.md`](24-INFORMATION-ARCHITECTURE.md)). Local SEO: NAP Torres/RS (real); alcance nacional **sem** páginas de cidade artificiais; páginas por profissão só após pesquisa. Clusters futuros: **RESEARCH REQUIRED**.
 
 ## Projetos de cliente
 

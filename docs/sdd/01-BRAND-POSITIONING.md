@@ -24,7 +24,7 @@ E o cliente deve **conseguir medir** o que o digital traz para o negócio.
 - Agência que vende “site bonito” sem resultado mensurável.
 - Consultoria que entrega só slides.
 - Vendor que retém domínio, contas e dados do cliente.
-- Empresa que subsidia silenciosamente APIs e mensagens do cliente.
+- Agência exclusiva de um único nicho (ex.: “só para psicólogos”). A marca permanece ampla; a especialização é de aquisição (ver [`24-INFORMATION-ARCHITECTURE.md`](24-INFORMATION-ARCHITECTURE.md) §04A.1).
 
 ## Tom de marca
 

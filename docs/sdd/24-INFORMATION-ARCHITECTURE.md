@@ -1,11 +1,80 @@
 # 24 — Information Architecture + Commercial Content Architecture
 
-**Status:** ACCEPTED (especificação) · **Version:** 1.0.0 · **Date:** 2026-09-03  
-**Etapa:** 04A  
+**Status:** ACCEPTED (especificação) · **Version:** 1.1.0 · **Date:** 2026-09-03 · **Refino:** 04A.1 (2026-09-04)  
+**Etapa:** 04A (+ 04A.1)  
 **Standard:** pilares 01, 06, 11, 14, 17, 22. ADR-018, ADR-020, ADR-021.  
 **Catálogo (não alterado):** [`products/PRODUCT-CATALOG.md`](products/PRODUCT-CATALOG.md)
 
-**Esta etapa não implementa o site.** Nenhuma página, componente, CSS, asset ou dependência foi alterada.
+A 04A definiu a IA. A **04A.1** refina ICP, alcance e direção de SEO — **não** reabre sitemap, Home nem produtos. Sem código nesta atualização.
+
+---
+
+## 04A.1 — ICP, alcance comercial e aquisição SEO
+
+**Data:** 2026-09-04 · **Status:** ACCEPTED · Refino da ADR-021 (não a substitui).
+
+### Marca ampla + aquisição específica
+
+A Vernity **não** é agência de um único nicho. Proibido posicionar a marca como “agência para psicólogos”, “sites para médicos”, “marketing para profissionais da saúde” ou qualquer vertical exclusiva.
+
+H1 institucional permanece: *Tecnologia que trabalha pelo seu negócio.*
+
+Especialização ocorre em **aquisição, conteúdo, SEO e comunicação contextual** — não no catálogo e não no Hero.
+
+### ICP prioritário (aquisição, não exclusividade)
+
+**Profissionais autônomos e negócios de serviços especializados** cuja contratação depende de confiança, autoridade, reputação, especialidade, presença digital, descoberta no Google, clareza da oferta, facilidade de contato/agendamento e experiência digital profissional.
+
+Prioridade atual (não lista fechada de venda): psicólogos; médicos; cirurgiões; nutricionistas; fisioterapeutas; arquitetos; advogados; consultores; outros profissionais especializados; clínicas e consultórios; pequenos negócios de serviços com a mesma dinâmica.
+
+A Vernity pode atender outros perfis quando houver aderência aos produtos existentes.
+
+Característica comum — não tratar como “lista de profissões”:
+
+**Descoberta + autoridade + confiança + clareza + contato.**
+
+O digital deve ajudar o cliente/paciente a: (1) encontrar o profissional; (2) entender a oferta; (3) perceber credibilidade; (4) ver se atende a necessidade; (5) saber o próximo passo; (6) contactar ou agendar.
+
+Conceito para futura seção de ICP na Home (não copy final, **não** substitui o H1): *Tecnologia para quem vende conhecimento, experiência e confiança.* A Home permanece transversal; segmentos podem aparecer de forma discreta.
+
+### Alcance comercial
+
+| Camada | Definição |
+| --- | --- |
+| Local | Torres/RS e região quando proximidade for relevante |
+| Regional | Rio Grande do Sul |
+| Nacional | Brasil, sobretudo soluções diagnosticáveis e entregues à distância |
+
+Não limitar a marca a Torres. Direção de copy (não obrigatória): *Atendimento em Torres/RS e projetos digitais para profissionais e empresas em todo o Brasil.*
+
+### Local SEO
+
+Torres/RS = localização **real** e NAP. Alcance nacional **não** autoriza granja de páginas de cidade (`/site-porto-alegre`, `/site-sao-paulo`, etc.) sem presença, conteúdo próprio, intenção e valor. Sem doorway de cidade.
+
+### Direção de SEO (sem páginas nesta etapa)
+
+Combinação futura: **problema + intenção + segmento quando relevante + solução Vernity**.
+
+Exemplos só conceituais (não autorizam URL): ser encontrado → SEO/presença → psicólogo → SEO Start / Presence / Growth; presença profissional → site → médico → Landing / Presence; confirmação de consulta → agenda → consultório → Agenda / Agenda+; tarefas manuais → automação → autônomo → Automate / Flow.
+
+Produtos **permanecem transversais**. Não criar SKUs tipo “SEO Psicólogo” ou “Site Médico”.
+
+Clusters de pesquisa (todos **RESEARCH REQUIRED** — nenhuma keyword aprovada por constar aqui):
+
+- **A. Presença / sites** — profissional autônomo, psicólogo, médico, nutricionista, fisioterapeuta, advogado, arquiteto, consultório, presença para profissionais.
+- **B. SEO / descoberta** — profissionais, psicólogos, médicos, advogados, negócios locais, aparecer no Google.
+- **C. Automação / agenda** — agenda, confirmação/lembrete de consulta, consultório, tarefas repetitivas.
+- **D. Informacional** — perguntas que antecedem a contratação.
+
+Antes de qualquer página por profissão ou intenção: pesquisa externa (intenção, SERP, concorrência, aderência ao produto, conversão, conteúdo distinto). Sem inventar volume. Página vertical só com substância específica — não “site para médicos” com a profissão trocada. Sem thin content, doorway, keyword swapping.
+
+Priorizar verticais com experiência, case **autorizado**, fluxo conhecido, produto aderente e demanda identificada. Não inventar autorização nem resultado.
+
+Matriz futura (não preenchida agora): query/topic; intenção; problema; segmento; estágio; produto; tipo de conteúdo; URL candidata; CTA; prioridade; evidência; status.
+
+Funil orgânico (estratégia, não implementação): busca → página/conteúdo → problema → solução → prova → diagnóstico → lead.
+
+A Vernity deve, progressivamente, demonstrar no próprio site o que vende (SEO, Search Console, conteúdo, jornada, mensuração, performance, a11y, CTA). Sem claim de resultado sem baseline.
 
 ---
 
@@ -26,7 +95,7 @@ Não somos: currículo pessoal; agência genérica de “presença nas redes”;
 
 ## B. User problems
 
-Público priorizado: profissionais autônomos; pequenos negócios; empresas de serviços; clínicas e consultórios; negócios locais; baixa/média maturidade digital.
+Público da Home (transversal): quem precisa que o digital gere descoberta, confiança e contato. **ICP de aquisição** (prioridade, não exclusividade): ver **§04A.1**. Não transformar o Hero em lista de profissões.
 
 Problemas que o visitante reconhece (linguagem de negócio, não de ferramenta):
 
@@ -72,7 +141,7 @@ Navegação futura (rótulos; não âncoras de currículo): Início · Soluçõe
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Hero | Responder o quê / para quem / próximo passo | Benefício de negócio, não stack | H1 + sub + 2 CTAs (§E) | Primário diagnóstico; secundário soluções | Diagnóstico (porta); Presence como oferta-mãe implícita | Marca + comercial genérico “soluções digitais para o negócio” | `click_cta` (`placement=hero`) |
 | 2 | Problema | Reconhecimento | “Se o digital não está trazendo contato, o problema não é ‘falta um site’” | 3–4 dores da §B, sem jargão | Nenhum ou textual “ver como resolvemos” (âncora) | — | Informacional leve; suporte ao H1 | scroll/view [TO BE DEFINED] se houver ferramenta; senão omitir |
-| 3 | Para quem | Qualificar sem excluir no visual | Autônomos, serviços, clínicas, negócios locais — e atendimento remoto | Lista curta de perfis; Torres/RS como origem, não como restrição | Nenhum | — | Local auxiliar (NAP), não city-page | — |
+| 3 | Para quem | Qualificar sem excluir a marca | Serviços especializados e confiança (ICP §04A.1), sem lista de profissões no Hero | Perfil discreto; Torres = origem real; alcance nacional | Nenhum | — | Local real + marca ampla | — |
 | 4 | Jornada (5 pilares) | Como a Vernity organiza valor | Encontrar → Converter → Automatizar → Medir → Evoluir | 5 blocos compactos; cada um aponta necessidade, não SKU | Secundário: explorar soluções | Mapeamento §F (comunicação, não taxonomia nova) | Temático / topical hub interno | `solution_interest` (`journey=*`) |
 | 5 | Tipos de solução | Oferta sem catálogo completo | Entrada / solução completa / continuidade | 3 grupos com 1 frase cada; Presence em destaque relativo; demais nomes só se couberem em linguagem simples | Secundário por grupo ou único “ver soluções” | Entrada vs Presence/Growth/Flow vs Care | Comercial “presença digital” / “soluções” | `product_interest` só se o clique for para URL de produto |
 | 6 | Mensuração | Diferencial honesto | Dá para acompanhar visitas e contatos; não prometemos lucro | O que medimos (Level 1–2); o que **não** afirmamos | Nenhum agressivo | Measurement como capacidade de Presence/Growth/dashboard futuro — **não** produto novo | Informacional confiança | — |
@@ -219,7 +288,7 @@ Resumo operacional (detalhe na tabela §G):
 
 Internal linking: pilar → cluster (hub soluções → filhas → contato). Conteúdo futuro aponta para o cluster, não só para a Home.
 
-Local: NAP Torres/RS no footer e `/sobre` / `/contato`. Schema `Organization` (+ `LocalBusiness` se NAP estável). Atendimento remoto declarado. **Uma** menção geográfica honesta > dezenas de landings de cidade.
+Local: NAP Torres/RS (autoridade real). Alcance comercial nacional (RS e Brasil remoto) **sem** granja de páginas de cidade. Páginas por profissão: só após pesquisa e conteúdo substancial — §04A.1. Schema `Organization` (+ `LocalBusiness` se NAP estável).
 
 ---
 
@@ -399,7 +468,7 @@ Remover **na implementação futura** (não agora):
 8. Sticky mobile: diagnóstico vs. WhatsApp.
 9. Permanência pública de `/templates/a11yalt/`.
 10. ADR-019 (export estático) — bloqueia leads server-side, não a IA em si.
-11. RESEARCH REQUIRED de temas de busca antes da segunda onda de URLs.
+11. RESEARCH REQUIRED de temas de busca **antes** de páginas verticais ou da segunda onda — §04A.1 (clusters A–D). Não criar URLs por profissão nesta etapa.
 
 ---
 

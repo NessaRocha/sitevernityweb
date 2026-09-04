@@ -314,4 +314,25 @@ Regras que acompanham a decisão:
 
 **Consequences:** Copy e rotas atuais **divergem** desta spec até a etapa de implementação. Hero e algumas URLs da segunda onda dependem de decisão humana (§R da IA). Pesquisa de volume de busca: [RESEARCH REQUIRED] antes de expandir o sitemap.
 
-**Status:** ACCEPTED (especificação) — implementação PENDING (2026-09-03)
+**Status:** ACCEPTED (especificação) — implementação da IA na Home: Etapa 04B. Refino 04A.1: 2026-09-04.
+
+### Refinamento 04A.1 (2026-09-04) — não substitui esta ADR
+
+**Context:** Revisão humana da Home e da estratégia comercial pediu precisão de ICP, alcance e SEO sem reabrir a IA nem verticalizar a marca.
+
+**Decision (aditivo):**
+
+1. Marca institucional **ampla** — H1 permanece; a Vernity não é agência de um nicho.
+2. **ICP prioritário de aquisição:** profissionais autônomos e negócios de serviços especializados cuja contratação depende de descoberta + autoridade + confiança + clareza + contato. Lista de segmentos em [`24-INFORMATION-ARCHITECTURE.md`](24-INFORMATION-ARCHITECTURE.md) §04A.1 = prioridade, **não** exclusividade.
+3. Alcance: Torres/RS e região (local) · RS (regional) · Brasil remoto (nacional). Sem limitar a marca a Torres.
+4. Torres/RS permanece localização real (NAP). Sem páginas de cidade artificiais.
+5. SEO futuro: problema + intenção + segmento quando relevante + produto transversal. Sem SKUs verticais.
+6. Proibido thin content, doorway, troca de profissão em páginas clone.
+7. Pesquisa externa obrigatória antes de expandir SEO/páginas. Clusters A–D = **RESEARCH REQUIRED**.
+
+**Reason:** Crescimento orgânico no ICP sem reduzir a marca a uma vertical e sem granja de URLs.
+
+**Consequences:** Home continua transversal (04B não reescrita nesta etapa). Catálogo ADR-020 intacto. Nenhuma página, keyword ou volume aprovados aqui.
+
+**Status do refino:** ACCEPTED (2026-09-04)
+

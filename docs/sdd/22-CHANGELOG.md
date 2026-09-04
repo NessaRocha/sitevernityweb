@@ -1,5 +1,14 @@
 # 22 — Changelog
 
+## Version 1.4.1
+
+**Date:** 2026-09-04
+
+- Etapa 04A.1: refino de ICP, alcance comercial (local / RS / Brasil) e direção de aquisição SEO em [`24-INFORMATION-ARCHITECTURE.md`](24-INFORMATION-ARCHITECTURE.md) e ADR-021
+- Marca ampla + aquisição específica; sem SKUs verticais; sem páginas de cidade ou de profissão nesta etapa
+- Clusters SEO A–D marcados **RESEARCH REQUIRED**
+- **Somente documentação SDD.** Nenhuma alteração de interface, produto ou código
+
 ## Version 1.4.0
 
 **Date:** 2026-09-03
