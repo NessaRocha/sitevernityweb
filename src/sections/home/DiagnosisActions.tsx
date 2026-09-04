@@ -48,6 +48,7 @@ export default function DiagnosisActions() {
           eventName="click_whatsapp"
           needId={needId ?? undefined}
           external={primaryCta.external}
+          className="w-full sm:w-auto min-h-12 px-8 text-lg"
         >
           {primaryCta.label}
         </CtaLink>

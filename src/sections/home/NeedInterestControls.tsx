@@ -41,37 +41,48 @@ export default function NeedInterestControls() {
 
   return (
     <div>
-      <p id="need-interest-label" className="text-sm text-zinc-400 mb-4">
-        Por onde começar — escolha uma necessidade
+      <p id="need-interest-label" className="text-sm text-zinc-400 mb-2">
+        Por onde começar
       </p>
-      <div
-        role="group"
+      <p className="text-white text-lg font-medium mb-6">
+        Escolha a necessidade. Em seguida, seguimos para o diagnóstico.
+      </p>
+      <ol
         aria-labelledby="need-interest-label"
-        className="flex flex-col sm:flex-row sm:flex-wrap gap-2"
+        className="flex flex-col gap-2"
       >
-        {needs.map((need) => {
+        {needs.map((need, index) => {
           const isSelected = selected === need.id;
           return (
-            <button
-              key={need.id}
-              type="button"
-              aria-pressed={isSelected}
-              data-event="product_interest"
-              data-need={need.id}
-              data-product={needInterestToProduct[need.id]}
-              data-placement="solutions"
-              onClick={() => selectNeed(need.id)}
-              className={
-                isSelected
-                  ? "inline-flex min-h-11 items-center rounded-md border border-red-700 bg-red-700 px-4 py-2 text-sm text-white vernity-focus"
-                  : "inline-flex min-h-11 items-center rounded-md border border-white/25 bg-transparent px-4 py-2 text-sm text-zinc-100 hover:border-red-600 hover:text-white vernity-focus"
-              }
-            >
-              {need.label}
-            </button>
+            <li key={need.id}>
+              <button
+                type="button"
+                aria-pressed={isSelected}
+                data-event="product_interest"
+                data-need={need.id}
+                data-product={needInterestToProduct[need.id]}
+                data-placement="solutions"
+                onClick={() => selectNeed(need.id)}
+                className={
+                  isSelected
+                    ? "w-full text-left inline-flex min-h-12 items-center gap-4 border border-red-700 bg-red-700 px-4 py-3 text-sm sm:text-base text-white vernity-focus"
+                    : "w-full text-left inline-flex min-h-12 items-center gap-4 border border-white/20 bg-transparent px-4 py-3 text-sm sm:text-base text-zinc-100 hover:border-red-600 hover:bg-white/5 vernity-focus"
+                }
+              >
+                <span className="font-mono text-xs tracking-widest text-red-300 w-8 shrink-0">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+                <span>{need.label}</span>
+                {isSelected ? (
+                  <span className="ml-auto text-xs uppercase tracking-widest">
+                    Seguindo
+                  </span>
+                ) : null}
+              </button>
+            </li>
           );
         })}
-      </div>
+      </ol>
     </div>
   );
 }

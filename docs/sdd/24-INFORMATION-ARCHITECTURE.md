@@ -389,9 +389,9 @@ Estrutura de um case (quando houver autorização):
 4. Resultado **verificável** (o que existia vs. o que passou a existir: página no ar, formulário, Search Console do **cliente**, etc.). Métrica numérica só com fonte e período.
 5. CTA contextual.
 
-Enquanto não houver evidência: placeholder estrutural na Home (“Projetos com autorização para divulgação em breve”) **ou** omitir a seção — não cinza com “+300% de leads”.
+Enquanto não houver evidência autorizada: **omitir a seção na Home**. Não renderizar case vazio, card placeholder, viewport fingindo prova, “em breve” nem notas internas ao visitante.
 
-Cases citados no código hoje (Domma Electra, Cristian Hendler): [TO BE DEFINED] autorização, URLs reais, texto institucional. Até lá, não promover como prova de resultado.
+**CASE CONTENT + HUMAN AUTHORIZATION REQUIRED.** Domma Electra e Cristian Hendler permanecem [TO BE DEFINED] (autorização, URLs reais, texto institucional). Até lá, não promover como prova de resultado. A Home 04C não exibe seção de prova.
 
 Depoimentos: só reais, atribuíveis, com consentimento. Tecnologia: aparece no método / como trabalhamos, não como lista de skills da Home.
 

@@ -5,9 +5,13 @@
   --foreground: #f4f0f0;
   --vernity-bg: #110909;
   --vernity-surface: #180909;
+  --vernity-surface-2: #161010;
   --vernity-red: #b91c1c;
   --vernity-muted: #c4b8b8;
+  --vernity-line: rgba(255, 255, 255, 0.12);
   --section-y: 3.75rem;
+  --heading-impact: clamp(1.75rem, 3.2vw, 2.75rem);
+  --heading-section: clamp(1.35rem, 2.2vw, 2rem);
 }
 
 @media (min-width: 768px) {

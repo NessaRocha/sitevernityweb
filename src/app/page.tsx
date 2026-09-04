@@ -5,7 +5,6 @@ import HomeAudience from "@/sections/home/HomeAudience";
 import HomeJourneys from "@/sections/home/HomeJourneys";
 import HomeSolutions from "@/sections/home/HomeSolutions";
 import HomeMeasurement from "@/sections/home/HomeMeasurement";
-import HomeProof from "@/sections/home/HomeProof";
 import HomeMethod from "@/sections/home/HomeMethod";
 import HomeDiagnosis from "@/sections/home/HomeDiagnosis";
 import Footer from "@/components/ui/Footer";
@@ -36,7 +35,6 @@ export default function HomePage() {
         <HomeJourneys />
         <HomeSolutions />
         <HomeMeasurement />
-        <HomeProof />
         <HomeMethod />
         <HomeDiagnosis />
       </main>

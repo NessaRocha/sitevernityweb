@@ -1,22 +1,42 @@
-import Section from "@/components/ui/Section";
+import Container from "@/components/ui/Container";
 import { homepageContent } from "@/views/homepage/data";
 
 export default function HomeAudience() {
-  const { eyebrow, title, intro } = homepageContent.audience;
+  const { eyebrow, title, specialties, reach, aside } = homepageContent.audience;
 
   return (
-    <Section
+    <section
       id="para-quem"
-      eyebrow={eyebrow}
-      title={title}
-      titleId="home-audience-heading"
-      intro={intro}
-      layout="split"
-      className="bg-[#110909] border-t border-white/5"
+      aria-labelledby="home-audience-heading"
+      className="section-y bg-[#110909] border-t border-white/10"
     >
-      <p className="text-zinc-300 text-base leading-relaxed max-w-md lg:pt-2">
-        A marca permanece ampla. Esses contextos são prioridade de conversa — não um recorte exclusivo de saúde nem um limite de quem pode ser atendido.
-      </p>
-    </Section>
+      <Container>
+        <div className="grid lg:grid-cols-12 gap-10 lg:gap-16">
+          <div className="lg:col-span-6">
+            <p className="text-xs font-semibold tracking-[0.16em] uppercase text-red-400 mb-3">
+              {eyebrow}
+            </p>
+            <h2
+              id="home-audience-heading"
+              className="font-sans font-semibold text-white tracking-tight leading-tight text-[clamp(1.6rem,3vw,2.55rem)]"
+            >
+              {title}
+            </h2>
+            <p className="mt-6 text-zinc-300 leading-relaxed">{reach}</p>
+            <p className="mt-4 text-sm text-zinc-400 leading-relaxed max-w-md">{aside}</p>
+          </div>
+          <ul className="lg:col-span-6 lg:pt-10 columns-1 sm:columns-2 gap-x-10">
+            {specialties.map((name) => (
+              <li
+                key={name}
+                className="text-white text-lg sm:text-xl font-medium py-2 border-b border-white/10 break-inside-avoid"
+              >
+                {name}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </Container>
+    </section>
   );
 }

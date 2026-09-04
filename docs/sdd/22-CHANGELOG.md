@@ -1,5 +1,13 @@
 # 22 — Changelog
 
+## Version 1.5.0
+
+**Date:** 2026-09-04
+
+- Etapa 04C: direção de arte da Home — product experience, showcase de capacidades, ritmo visual, climax de diagnóstico
+- Seção de prova **omitida** na experiência pública: **CASE CONTENT + HUMAN AUTHORIZATION REQUIRED**
+- Sem novas rotas, sem Product Catalog, sem métricas fictícias, sem percepção de SaaS/plataforma única
+
 ## Version 1.4.3
 
 **Date:** 2026-09-04

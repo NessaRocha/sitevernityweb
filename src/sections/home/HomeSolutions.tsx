@@ -1,4 +1,4 @@
-import Section from "@/components/ui/Section";
+import Container from "@/components/ui/Container";
 import NeedInterestControls from "@/sections/home/NeedInterestControls";
 import { homepageContent } from "@/views/homepage/data";
 
@@ -6,23 +6,43 @@ export default function HomeSolutions() {
   const { id, eyebrow, title, intro, levels } = homepageContent.solutions;
 
   return (
-    <Section
+    <section
       id={id}
-      eyebrow={eyebrow}
-      title={title}
-      titleId="home-solutions-heading"
-      intro={intro}
-      className="bg-[#110909] border-t border-white/5"
+      aria-labelledby="home-solutions-heading"
+      className="section-y bg-[#110909] border-t border-white/10"
     >
-      <div className="grid gap-px bg-white/10 lg:grid-cols-3 mb-12">
-        {levels.map((level) => (
-          <article key={level.title} className="bg-[#110909] p-6 md:p-8">
-            <h3 className="text-white font-semibold text-lg mb-3">{level.title}</h3>
-            <p className="text-zinc-300 text-sm leading-relaxed">{level.body}</p>
-          </article>
-        ))}
-      </div>
-      <NeedInterestControls />
-    </Section>
+      <Container>
+        <p className="text-xs font-semibold tracking-[0.16em] uppercase text-red-400 mb-3">
+          {eyebrow}
+        </p>
+        <h2
+          id="home-solutions-heading"
+          className="font-sans font-semibold text-white tracking-tight leading-tight text-[clamp(1.45rem,2.6vw,2.15rem)] max-w-2xl"
+        >
+          {title}
+        </h2>
+        <p className="mt-4 text-base text-zinc-300 max-w-xl leading-relaxed">{intro}</p>
+
+        <div className="mt-12 space-y-3">
+          {levels.map((level, index) => (
+            <article
+              key={level.title}
+              className="border border-white/12 bg-[#161010] p-6 md:p-8"
+              style={{ marginLeft: index === 0 ? 0 : `${Math.min(index, 2) * 0.75}rem` }}
+            >
+              <p className="text-red-400 font-mono text-xs tracking-widest mb-2">
+                {String(index + 1).padStart(2, "0")}
+              </p>
+              <h3 className="text-white font-semibold text-lg mb-2">{level.title}</h3>
+              <p className="text-zinc-300 text-sm leading-relaxed max-w-2xl">{level.body}</p>
+            </article>
+          ))}
+        </div>
+
+        <div className="mt-14">
+          <NeedInterestControls />
+        </div>
+      </Container>
+    </section>
   );
 }

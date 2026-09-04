@@ -25,8 +25,20 @@ export const homepageContent = {
   audience: {
     eyebrow: "Para quem",
     title: "Tecnologia para profissionais que vendem conhecimento, experiência e confiança.",
-    intro:
-      "Psicologia, medicina, nutrição, fisioterapia, arquitetura, advocacia, consultoria, clínicas, consultórios e outros serviços especializados. De Torres/RS, com projetos digitais para todo o Brasil.",
+    specialties: [
+      "Psicologia",
+      "Medicina",
+      "Nutrição",
+      "Fisioterapia",
+      "Arquitetura",
+      "Advocacia",
+      "Consultoria",
+      "Clínicas e consultórios",
+      "Outros serviços especializados",
+    ],
+    reach: "De Torres/RS, com projetos digitais para todo o Brasil.",
+    aside:
+      "A marca permanece ampla. Esses contextos são prioridade de conversa — não um recorte exclusivo de saúde nem um limite de quem pode ser atendido.",
   },
   journeys: {
     eyebrow: "Como ajudamos",
