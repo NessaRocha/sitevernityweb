@@ -2,6 +2,8 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   output: 'export',
+  // Isolate `next dev` from `next build` so production `.next` cannot 500 CSS chunks in development.
+  distDir: process.env.NODE_ENV === 'development' ? '.next-dev' : '.next',
   trailingSlash: true,
   images: {
     unoptimized: true,
