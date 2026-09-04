@@ -1,3 +1,5 @@
+import { vernityWhatsAppDiagnosticoUrl } from "@/data/site";
+
 export const homepageContent = {
   hero: {
     h1: "Tecnologia que trabalha pelo seu negócio.",
@@ -134,7 +136,7 @@ export const homepageContent = {
     eyebrow: "Próximo passo",
     title: "Diagnóstico inicial gratuito — para qualificar, não para substituir o trabalho.",
     body: "É uma conversa para entender o negócio, o problema, a situação atual e o contato. Não é auditoria técnica completa, nem consultoria estratégica, nem um relatório profundo sem contratação.",
-    primaryCta: { href: "https://wa.me/5551996138467?text=Ol%C3%A1.%20Gostaria%20de%20solicitar%20um%20diagn%C3%B3stico%20da%20Vernity%20Web.", label: "Falar no WhatsApp", placement: "home_end", external: true },
+    primaryCta: { href: vernityWhatsAppDiagnosticoUrl, label: "Falar no WhatsApp", placement: "home_end", external: true },
     secondaryCta: { href: "mailto:nessasim@hotmail.com?subject=Diagnostico%20Vernity%20Web", label: "Enviar e-mail", placement: "home_end" },
   },
 } as const;

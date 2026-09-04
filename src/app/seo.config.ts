@@ -1,11 +1,12 @@
 import type { Metadata, Viewport } from "next";
+import { siteConfig as identity } from "@/data/site";
 
 export const siteConfig = {
   name: "Vernity Web",
   orgName: "Vernity Web",
   url: "https://vernityweb.com.br",
   email: "nessasim@hotmail.com",
-  phone: "+55-51-99613-8467",
+  phone: identity.contact.phoneSchema,
   address: {
     city: "Torres",
     state: "RS",

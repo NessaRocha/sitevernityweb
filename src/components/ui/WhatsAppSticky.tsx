@@ -1,10 +1,9 @@
-export default function WhatsAppSticky() {
-  const href =
-    "https://wa.me/5551996138467?text=Ol%C3%A1.%20Gostaria%20de%20solicitar%20um%20diagn%C3%B3stico%20da%20Vernity%20Web.";
+import { vernityWhatsAppDiagnosticoUrl } from "@/data/site";
 
+export default function WhatsAppSticky() {
   return (
     <a
-      href={href}
+      href={vernityWhatsAppDiagnosticoUrl}
       target="_blank"
       rel="noopener noreferrer"
       data-event="click_whatsapp"

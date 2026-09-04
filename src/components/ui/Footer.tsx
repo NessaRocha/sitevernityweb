@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Container from "@/components/ui/Container";
+import { vernityWhatsAppDiagnosticoUrl } from "@/data/site";
 import { footerLinks } from "@/data/navigation";
 
 export default function Footer() {
@@ -60,7 +61,7 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href="https://wa.me/5551996138467?text=Ol%C3%A1.%20Gostaria%20de%20solicitar%20um%20diagn%C3%B3stico%20da%20Vernity%20Web."
+                  href={vernityWhatsAppDiagnosticoUrl}
                   className="hover:text-white vernity-focus rounded-sm"
                   rel="noopener noreferrer"
                   target="_blank"

@@ -1,8 +1,10 @@
 "use client";
 
+import { siteConfig } from "@/data/site";
+
 export default function ContactButtons() {
   const handleWhatsAppClick = () => {
-    const phoneNumber = "5551996138467";
+    const phoneNumber = siteConfig.contact.whatsapp;
     const message = "Olá! Gostaria de conversar sobre um projeto web.";
     const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
     window.open(whatsappUrl, '_blank', 'noopener,noreferrer');

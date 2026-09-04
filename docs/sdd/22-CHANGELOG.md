@@ -1,5 +1,13 @@
 # 22 — Changelog
 
+## Version 1.4.2
+
+**Date:** 2026-09-04
+
+- WhatsApp comercial oficial atualizado para `+55 51 98220-2895` (`https://wa.me/5551982202895`)
+- Fonte de verdade: `src/data/site.ts` (`contact` + URL de diagnóstico com mensagem pré-preenchida preservada)
+- Sem alteração de Design System, layout, produtos, rotas ou automações
+
 ## Version 1.4.1
 
 **Date:** 2026-09-04

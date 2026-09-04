@@ -1,3 +1,5 @@
+import { siteConfig } from "@/data/site";
+
 export const homepageSEO = {
   title: "Vernity Web | Tecnologia que trabalha pelo seu negócio",
   description:
@@ -34,7 +36,7 @@ export const homepageSEO = {
     description:
       "Empresa de soluções digitais: presença, conversão, automações e mensuração, com contas no nome do cliente.",
     email: "nessasim@hotmail.com",
-    telephone: "+55-51-99613-8467",
+    telephone: siteConfig.contact.phoneSchema,
     address: {
       "@type": "PostalAddress",
       addressLocality: "Torres",

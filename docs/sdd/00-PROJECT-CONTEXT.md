@@ -67,7 +67,7 @@ Conflito código × spec aprovada → registrar em [`21-DECISIONS.md`](21-DECISI
 | Hosting | Vercel | Decidido em ADR-016; DNS confirmado externamente |
 | Autor no config | `Vernity Web` | Institucional por ADR-018 |
 | E-mail | `nessasim@hotmail.com` | [TO BE DEFINED] endereço comercial institucional |
-| Telefone / WhatsApp | `+55 (51) 99613-8467` / `5551996138467` | Confirmado no config |
+| Telefone / WhatsApp | `+55 (51) 98220-2895` / `5551982202895` | Fonte: `src/data/site.ts` |
 | Local | Torres, Brasil | Confirmado no config; `seo.config.ts` ainda cita Porto Alegre — [TO BE DEFINED] |
 | Redes | Instagram `@vernityweb` institucional; LinkedIn e GitHub pessoais no rodapé | [TO BE DEFINED] o que fica no site empresa |
 

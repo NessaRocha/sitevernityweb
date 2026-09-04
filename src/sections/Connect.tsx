@@ -3,6 +3,7 @@
 import React from 'react';
 import { Container } from '@/components/ui';
 import { SimpleContactForm } from '@/components/ui/SimpleContactForm';
+import { siteConfig } from '@/data/site';
 
 export default function Connect() {
   // Formulário customizado integrado com Google Sheets e envio de email para nessasim@hotmail.com
@@ -24,7 +25,7 @@ export default function Connect() {
               "contactPoint": [
                 {
                   "@type": "ContactPoint",
-                  "telephone": "+55-51-99613-8467",
+                  "telephone": siteConfig.contact.phoneSchema,
                   "contactType": "customer service",
                   "email": "nessasim@hotmail.com",
                   "areaServed": "BR",
@@ -147,11 +148,11 @@ export default function Connect() {
                     </svg>
                   </div>
                   <a 
-                    href="tel:+5551996138467" 
+                    href={`tel:${siteConfig.contact.phoneTel}`} 
                     className="text-white hover:text-red-400 transition-colors duration-200"
-                    aria-label="Ligar para +55 51 99613-8467"
+                    aria-label={`Ligar para ${siteConfig.contact.phone}`}
                   >
-                    +55 (51) 99613-8467
+                    {siteConfig.contact.phone}
                   </a>
                 </div>
 
@@ -171,7 +172,7 @@ export default function Connect() {
             <div className="space-y-3 mt-8">
               {/* WhatsApp */}
               <a 
-                href="https://wa.me/5551996138467" 
+                href={`https://wa.me/${siteConfig.contact.whatsapp}`} 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center w-full bg-red-600 hover:bg-red-700 text-white font-semibold py-3 px-6 rounded-lg transition-colors duration-200"
