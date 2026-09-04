@@ -1,57 +1,47 @@
 import type { Metadata } from "next";
-import Banner from "@/sections/Banner";
-import Profile from "@/sections/Profile";
-import Services from "@/sections/Services";
-import Projects from "@/sections/Projects";
-import Connect from "@/sections/Connect";
+import HomeHero from "@/sections/home/HomeHero";
+import HomeProblems from "@/sections/home/HomeProblems";
+import HomeAudience from "@/sections/home/HomeAudience";
+import HomeJourneys from "@/sections/home/HomeJourneys";
+import HomeSolutions from "@/sections/home/HomeSolutions";
+import HomeMeasurement from "@/sections/home/HomeMeasurement";
+import HomeProof from "@/sections/home/HomeProof";
+import HomeMethod from "@/sections/home/HomeMethod";
+import HomeDiagnosis from "@/sections/home/HomeDiagnosis";
 import Footer from "@/components/ui/Footer";
-import { homepageData } from "@/views/homepage/data";
+import WhatsAppSticky from "@/components/ui/WhatsAppSticky";
 import { homepageSEO } from "@/views/homepage/seo";
 import Script from "next/script";
 
 export const metadata: Metadata = {
-  title: homepageSEO.title,
+  title: {
+    absolute: homepageSEO.title,
+  },
   description: homepageSEO.description,
   keywords: homepageSEO.keywords,
   openGraph: homepageSEO.openGraph,
   twitter: homepageSEO.twitter,
+  alternates: {
+    canonical: "https://vernityweb.com.br",
+  },
 };
 
 export default function HomePage() {
   return (
-    <main className="min-h-screen">
-      <section id="hero">
-        <Banner />
-      </section>
-      
-      <section id="about">
-        <Profile
-          title={homepageData.about.title}
-          description={homepageData.about.description}
-          skillsTitle={homepageData.about.skillsTitle}
-          skills={homepageData.about.skills}
-        />
-      </section>
-      
-      <section id="services">
-        <Services 
-          heading={homepageData.services.heading}
-          description={homepageData.services.description}
-          services={homepageData.services.services}
-        />
-      </section>
-
-      <section id="portfolio">
-        <Projects />
-      </section>
-      
-      <section id="contact">
-        <Connect />
-      </section>
-
+    <>
+      <main>
+        <HomeHero />
+        <HomeProblems />
+        <HomeAudience />
+        <HomeJourneys />
+        <HomeSolutions />
+        <HomeMeasurement />
+        <HomeProof />
+        <HomeMethod />
+        <HomeDiagnosis />
+      </main>
       <Footer />
-      
-      {/* Structured Data JSON-LD for SEO - Otimizado para TBT */}
+      <WhatsAppSticky />
       <Script
         id="structured-data"
         type="application/ld+json"
@@ -60,6 +50,6 @@ export default function HomePage() {
           __html: JSON.stringify(homepageSEO.jsonLd),
         }}
       />
-    </main>
+    </>
   );
 }

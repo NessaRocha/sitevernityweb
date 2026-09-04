@@ -21,7 +21,7 @@
 
 Especificação de copy, Home, sitemap e tom comercial: [`24-INFORMATION-ARCHITECTURE.md`](24-INFORMATION-ARCHITECTURE.md). Comunicação: Encontrar / Converter / Automatizar / Medir / Evoluir. Visitante fala necessidade, não SKU.
 
-**Ainda no código (não alterar na 04A):** primeira pessoa ("Sobre Mim", "Meu Portfólio"); `src/data/sections.ts` duplicado; skills e serviços genéricos.
+**Ainda no código (rotas antigas / legado):** `Banner`, `Profile`, `Services`, `Projects`, `Connect` não são usados na Home. `/templates/a11yalt/` fora da navegação.
 
 **Decisão humana:** LinkedIn e GitHub **pessoais** no rodapé; e-mail pessoal; cases Domma Electra e Cristian Hendler (autorização + fatos). Hero: três propostas na §E da IA.
 

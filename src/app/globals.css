@@ -1,8 +1,19 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #110909;
+  --foreground: #f4f0f0;
+  --vernity-bg: #110909;
+  --vernity-surface: #180909;
+  --vernity-red: #b91c1c;
+  --vernity-muted: #c4b8b8;
+  --section-y: 4.5rem;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --section-y: 6.5rem;
+  }
 }
 
 @theme inline {
@@ -22,7 +33,20 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", Segoe UI Symbol, "Noto Color Emoji";
+  font-family: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+.section-y {
+  padding-block: var(--section-y);
+}
+
+.vernity-focus:focus-visible {
+  outline: 2px solid #f87171;
+  outline-offset: 3px;
+}
+
+details summary::-webkit-details-marker {
+  display: none;
 }
 
 /* Animações modernas para o texto do banner - OTIMIZADAS para composição */

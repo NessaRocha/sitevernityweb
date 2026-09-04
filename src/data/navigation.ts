@@ -1,42 +1,37 @@
 export const navigationItems = [
-  { 
-    href: "#hero", 
-    label: "Início",
-    description: "Página inicial"
+  {
+    href: "#solucoes",
+    label: "Soluções",
+    description: "Caminhos de solução por necessidade",
   },
-  { 
-    href: "#about", 
-    label: "Sobre",
-    description: "Sobre mim e minhas habilidades"
+  {
+    href: "#metodo",
+    label: "Como trabalhamos",
+    description: "Método Vernity",
   },
-  { 
-    href: "#services", 
-    label: "Serviços",
-    description: "Serviços de desenvolvimento web"
-  },
-  { 
-    href: "#portfolio", 
-    label: "Portfólio",
-    description: "Projetos realizados"
-  },
-  { 
-    href: "#contact", 
+  {
+    href: "#diagnostico",
     label: "Contato",
-    description: "Entre em contato"
-  }
+    description: "Falar com a Vernity",
+  },
 ];
+
+export const primaryCta = {
+  href: "#diagnostico",
+  label: "Solicitar diagnóstico",
+};
 
 export const footerLinks = {
   quickLinks: [
     { href: "#hero", label: "Início" },
-    { href: "#about", label: "Sobre" },
-    { href: "#services", label: "Serviços" },
-    { href: "#portfolio", label: "Portfólio" }
+    { href: "#solucoes", label: "Soluções" },
+    { href: "#metodo", label: "Como trabalhamos" },
+    { href: "#diagnostico", label: "Contato" },
   ],
   social: [
-    { platform: "LinkedIn", url: "#", icon: "linkedin" },
-    { platform: "GitHub", url: "#", icon: "github" },
-    { platform: "WhatsApp", url: "#", icon: "whatsapp" },
-    { platform: "Instagram", url: "#", icon: "instagram" }
-  ]
+    { platform: "Instagram", url: "https://www.instagram.com/vernityweb/", icon: "instagram" },
+    { platform: "WhatsApp", url: "https://wa.me/5551996138467?text=Ol%C3%A1.%20Gostaria%20de%20solicitar%20um%20diagn%C3%B3stico%20da%20Vernity%20Web.", icon: "whatsapp" },
+    { platform: "LinkedIn", url: "https://www.linkedin.com/in/devvanessarocha/", icon: "linkedin" },
+    { platform: "GitHub", url: "https://github.com/NessaRocha", icon: "github" },
+  ],
 };

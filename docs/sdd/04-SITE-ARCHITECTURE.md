@@ -2,18 +2,23 @@
 
 **Standard:** pilares 06, 11, 13. Código atual **não** deve ser alterado nesta etapa.
 
-## Estado confirmado (as-is)
+## Estado confirmado (as-is, após Etapa 04B)
 
-App Next.js (App Router). Homepage em `src/app/page.tsx`:
+App Next.js (App Router). Homepage comercial em `src/app/page.tsx`:
 
-1. `#hero` — `Banner`
-2. `#about` — `Profile`
-3. `#services` — `Services`
-4. `#portfolio` — `Projects`
-5. `#contact` — `Connect`
-6. `Footer`
+1. `#hero` — posicionamento
+2. `#problemas`
+3. `#para-quem`
+4. `#pilares` — Encontrar / Converter / Automatizar / Medir / Evoluir
+5. `#solucoes` — tipos + necessidades
+6. `#mensuracao`
+7. `#prova`
+8. `#metodo`
+9. `#diagnostico`
 
-Navegação âncora: Início, Sobre, Serviços, Portfólio, Contato (`src/data/navigation.ts`).
+Navegação MVP por **âncoras** (rotas `/solucoes`, `/como-trabalhamos`, `/contato` ainda não existem).
+
+Outras rotas: `/contato/sucesso/`, `/templates/a11yalt/` (fora da navegação comercial).
 
 Outras rotas confirmadas no glob: `src/app/contato/sucesso/page.tsx`, templates `a11yalt`. Mapa completo de rotas: [TO BE ANALYZED].
 

@@ -15,7 +15,16 @@ Personalização de cliente **não** é troca de paleta isolada.
 - Tema `theme-color` / tile `#180909` no layout.
 - Flags de a11y em `src/lib/config.ts`: skip to content, focus visible, reduced motion; `highContrast: false`.
 
-Tokens nomeados, escala tipográfica, grid, componentes oficiais: [TO BE ANALYZED] em CSS/componentes. Design system “empresa” (logo, voz visual, motion): [TO BE DEFINED]. Direção do site oficial (dark / vermelho / branco; evitar glow e estética gamer): [`24-INFORMATION-ARCHITECTURE.md`](24-INFORMATION-ARCHITECTURE.md) §N — **não redesenhar na 04A**.
+Tokens da Home comercial (Etapa 04B, evoluem o tema existente):
+
+- fundo `--vernity-bg` / `#110909`
+- superfície `#180909`
+- vermelho de hierarquia `red-700` / `red-800` (CTA), `red-400` (rótulos)
+- texto branco / `zinc-300`
+- `--section-y` 4.5rem (mobile) / 6.5rem (desktop)
+- foco visível `.vernity-focus`
+
+Não redesenhar as demais rotas nesta etapa.
 
 ## Requisitos futuros (sem implementação agora)
 

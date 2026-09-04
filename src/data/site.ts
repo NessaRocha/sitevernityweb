@@ -1,6 +1,6 @@
 export const siteConfig = {
   name: "Vernity Web",
-  description: "Desenvolvimento que traduz sua marca em performance, elegância e resultados",
+  description: "Tecnologia que trabalha pelo seu negócio",
   url: "https://vernityweb.com.br",
   author: "Vernity Web",
   contact: {
@@ -15,8 +15,8 @@ export const siteConfig = {
     instagram: "#"
   },
   seo: {
-    defaultTitle: "Vernity Web - Desenvolvimento Web Profissional",
-    defaultDescription: "Soluções web únicas que elevam sua marca e geram resultados excepcionais",
-    keywords: ["desenvolvimento web", "React", "Next.js", "WordPress", "acessibilidade", "performance"]
+    defaultTitle: "Vernity Web | Tecnologia que trabalha pelo seu negócio",
+    defaultDescription: "Presença digital, automações e soluções conectadas para o negócio ser encontrado, gerar oportunidades e reduzir trabalho manual.",
+    keywords: ["Vernity Web", "presença digital", "soluções digitais", "Torres RS"]
   }
 };

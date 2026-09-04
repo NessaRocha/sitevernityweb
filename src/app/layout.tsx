@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     default: "Vernity Web",
     template: "%s | Vernity Web"
   },
-  description: "Vernity Web oferece soluções digitais: desenvolvimento de sites e landing pages, com atenção a acessibilidade, performance e SEO.",
+  description: "A Vernity Web cria presença digital, automações e soluções conectadas para o negócio ser encontrado, gerar oportunidades e reduzir trabalho manual.",
   applicationName: "Vernity Web",
   authors: [{ name: "Vernity Web", url: "https://vernityweb.com.br" }],
   creator: "Vernity Web",
@@ -51,38 +51,16 @@ export default function RootLayout({
   return (
     <html lang="pt-BR">
       <head>
-        {/* Critical images preload */}
         <link rel="preload" href="/assets/icons/vernety_logo.webp" as="image" type="image/webp" />
-        <link rel="preload" href="/assets/images/hero.webp" as="image" type="image/webp" />
         <link rel="preload" href="/assets/icons/favicon.ico" as="image" />
         
-        {/* Performance and Security Meta Tags */}
-        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
-        <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
-        <meta name="format-detection" content="telephone=no" />
         <meta name="theme-color" content="#180909" />
         <meta name="msapplication-TileColor" content="#180909" />
-        <meta name="apple-mobile-web-app-capable" content="yes" />
-        <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
         
-        {/* DNS Prefetch for external resources */}
-        <link rel="dns-prefetch" href="//fonts.googleapis.com" />
-        <link rel="dns-prefetch" href="//fonts.gstatic.com" />
-        <link rel="dns-prefetch" href="//github.com" />
-        <link rel="dns-prefetch" href="//linkedin.com" />
-        <link rel="dns-prefetch" href="//instagram.com" />
         <link rel="dns-prefetch" href="//wa.me" />
-        <link rel="dns-prefetch" href="//api.leadconnectorhq.com" />
-        
-        {/* Preconnect for critical resources */}
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link rel="preconnect" href="https://github.com" crossOrigin="anonymous" />
-        <link rel="preconnect" href="https://linkedin.com" crossOrigin="anonymous" />
-        <link rel="preconnect" href="https://instagram.com" crossOrigin="anonymous" />
+        <link rel="dns-prefetch" href="//instagram.com" />
         <link rel="preconnect" href="https://wa.me" crossOrigin="anonymous" />
-        <link rel="preconnect" href="https://api.leadconnectorhq.com" crossOrigin="anonymous" />
-        
+ 
       </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}

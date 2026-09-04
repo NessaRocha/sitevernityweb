@@ -7,11 +7,9 @@ export const siteConfig = {
   email: "nessasim@hotmail.com",
   phone: "+55-51-99613-8467",
   address: {
-    street: "Porto Alegre",
-    city: "Porto Alegre",
+    city: "Torres",
     state: "RS",
     country: "Brasil",
-    zipCode: "90000-000"
   },
   coordinates: {
     latitude: -29.6868,
@@ -104,7 +102,7 @@ export const globalSEO: Metadata = {
       name: siteConfig.name,
       url: siteConfig.url,
       inLanguage: "pt-BR",
-      description: "Site da Vernity Web, empresa de soluções digitais: sites, landing pages, acessibilidade, performance e SEO.",
+      description: "Site da Vernity Web. Tecnologia que trabalha pelo seu negócio: presença digital, automações e soluções conectadas.",
       publisher: {
         "@id": `${siteConfig.url}/#organization`
       }

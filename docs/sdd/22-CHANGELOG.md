@@ -1,5 +1,14 @@
 # 22 — Changelog
 
+## Version 1.4.0
+
+**Date:** 2026-09-03
+
+- Etapa 04B: Home comercial implementada conforme [`24-INFORMATION-ARCHITECTURE.md`](24-INFORMATION-ARCHITECTURE.md) e ADR-021
+- Tokens visuais da Home em `globals.css`; navegação MVP por âncoras (sem rotas `/solucoes`, `/contato`, `/como-trabalhamos`)
+- Diagnóstico inicial comunicado como gratuito para **qualificação comercial**
+- **Sem** dashboard, analytics completo, catálogo de 13 produtos, ADR-019
+
 ## Version 1.3.0
 
 **Date:** 2026-09-03

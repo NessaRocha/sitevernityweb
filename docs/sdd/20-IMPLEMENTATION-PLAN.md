@@ -24,7 +24,11 @@ Levantamento técnico do repositório real, sem alteração funcional.
 ## Fase 3 — Information Architecture (04A, documentação concluída em 2026-09-03)
 
 - [x] [`24-INFORMATION-ARCHITECTURE.md`](24-INFORMATION-ARCHITECTURE.md) + ADR-021
-- [ ] Interface, rotas e copy no `src/` — **não nesta etapa**
+
+## Fase 4 — Home comercial (04B, 2026-09-03)
+
+- [x] Nova Home (hero aprovado, pilares, soluções por necessidade, método, diagnóstico)
+- [ ] Expansão para `/solucoes`, `/como-trabalhamos`, `/contato`, `/privacidade` — **aguarda revisão humana**
 
 ## Fases futuras (não iniciar sem pedido + ADR se conflitar com código)
 
