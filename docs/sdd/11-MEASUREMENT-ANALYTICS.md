@@ -23,7 +23,8 @@ Usar **somente** eventos aplicáveis.
 
 `click_whatsapp` · `click_phone` · `click_email` · `click_cta` · `start_form` · `submit_form` · `schedule_start` · `schedule_complete` · `appointment_confirmed` · `appointment_cancelled` · `appointment_rescheduled` · `appointment_attended` · `appointment_no_show`
 
-Eventos do site oficial Vernity (empresa): [TO BE DEFINED].  
+Eventos do site oficial Vernity (empresa): definidos na Etapa 04A — `click_cta`, `solution_interest`, `product_interest`, `click_whatsapp`, `start_form`, `submit_form`, `case_interaction`, `content_to_commercial`, `scheduling_interest`, `contact_conversion`. Detalhe e params: [`24-INFORMATION-ARCHITECTURE.md`](24-INFORMATION-ARCHITECTURE.md) §L. **Não implementados.**
+
 Implementação atual `src/lib/services/analytics.ts` e pixels: [TO BE ANALYZED]. IDs no config podem estar vazios.
 
 ## Atribuição — não prometer perfeição

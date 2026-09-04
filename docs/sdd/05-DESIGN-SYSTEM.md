@@ -15,7 +15,7 @@ Personalização de cliente **não** é troca de paleta isolada.
 - Tema `theme-color` / tile `#180909` no layout.
 - Flags de a11y em `src/lib/config.ts`: skip to content, focus visible, reduced motion; `highContrast: false`.
 
-Tokens nomeados, escala tipográfica, grid, componentes oficiais: [TO BE ANALYZED] em CSS/componentes. Design system “empresa” (logo, voz visual, motion): [TO BE DEFINED].
+Tokens nomeados, escala tipográfica, grid, componentes oficiais: [TO BE ANALYZED] em CSS/componentes. Design system “empresa” (logo, voz visual, motion): [TO BE DEFINED]. Direção do site oficial (dark / vermelho / branco; evitar glow e estética gamer): [`24-INFORMATION-ARCHITECTURE.md`](24-INFORMATION-ARCHITECTURE.md) §N — **não redesenhar na 04A**.
 
 ## Requisitos futuros (sem implementação agora)
 

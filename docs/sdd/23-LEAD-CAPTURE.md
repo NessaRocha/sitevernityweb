@@ -61,9 +61,17 @@ Valores previstos: `diagnostic` · `seo-start` · `landing` · `agenda` · `agen
 
 Fonte da lista: [`products/PRODUCT-CATALOG.md`](products/PRODUCT-CATALOG.md) (seção "Convenção de identificadores"). Valor desconhecido chegando ao servidor é rejeitado ou normalizado para `other` — nunca gravado cru.
 
-Origem do valor: seleção explícita no formulário **ou** inferência pela página de origem, quando existir página por produto. Campo opcional: contato sem produto definido continua válido.
+Origem do valor: **não** pedir ao visitante que escolha “SEO Start / Flow / Presence”. Na IA (Etapa 04A) o visitante escolhe **necessidade**; o sistema mapeia para o `id` — [`24-INFORMATION-ARCHITECTURE.md`](24-INFORMATION-ARCHITECTURE.md) §I e §K.
 
-**Não implementado.** O formulário atual não tem este campo; sua criação depende da Etapa 04 (arquitetura de informação) e da implementação da ADR-017.
+Também: inferência pela página de origem (`/solucoes/seo` → `seo-start`, etc.). Campo opcional: contato sem produto definido continua válido.
+
+### 3.2 `needInterest` (UX)
+
+Identificador da necessidade falada pelo usuário (`found`, `contacts`, `automate`, `schedule`, `results`, `complete`, `unsure`). Label pode mudar; o id de necessidade é estável para mensuração.
+
+Persistir `needInterest` **e** o `productInterest` mapeado: o mapeamento comercial pode evoluir sem apagar o que a pessoa disse. Schema: [TO BE DEFINED] na implementação (campo novo vs. só `productInterest`). Valor desconhecido → `unsure` / `other`, nunca cru.
+
+**Não implementado.** O formulário atual não tem estes campos. Implementação: ADR-017 + copy da IA.
 
 ## 4. Validação
 
@@ -165,7 +173,7 @@ Requer ADR-019 aprovada (remover `output: 'export'`).
 - Endereço comercial de destino dos leads (hoje o código legado usa e-mail pessoal).
 - Provedor de banco e provedor de e-mail (criar contas e chaves).
 - Manter ou aposentar Google Sheets e as functions Netlify.
-- Campos obrigatórios finais; se `productInterest` é seleção explícita, inferência por página ou ambos; se `serviceInterest` livre continua existindo.
+- Campos obrigatórios finais; necessidade visível (`needInterest`) + mapeamento interno `productInterest`; inferência por página; se `serviceInterest` livre continua existindo.
 - Texto de consentimento e política de privacidade.
 - Retenção e base legal.
 - Confirmar se o formulário funciona hoje em produção.

@@ -17,10 +17,12 @@
 - Certificações e métricas inventadas retiradas do Schema.org.
 - `lang="pt-BR"`; autor institucional.
 
-## Pendente (Information Architecture / conteúdo)
+## Information Architecture (Etapa 04A)
 
-Copy em primeira pessoa ("Sobre Mim", "Meu Portfólio", "Transformo ideias"), `src/data/sections.ts` duplicado e não usado, títulos duplicados na área de contato.
+Especificação de copy, Home, sitemap e tom comercial: [`24-INFORMATION-ARCHITECTURE.md`](24-INFORMATION-ARCHITECTURE.md). Comunicação: Encontrar / Converter / Automatizar / Medir / Evoluir. Visitante fala necessidade, não SKU.
 
-**Decisão humana:** LinkedIn e GitHub **pessoais** no rodapé como links institucionais; e-mail pessoal como contato comercial; cases Domma Electra e Cristian Hendler dependem de conteúdo verdadeiro e autorização, com URLs reais no lugar de `"#"`. Nada disso foi alterado.
+**Ainda no código (não alterar na 04A):** primeira pessoa ("Sobre Mim", "Meu Portfólio"); `src/data/sections.ts` duplicado; skills e serviços genéricos.
 
-Preços: **não publicar no site** nesta fase (ADR-014).
+**Decisão humana:** LinkedIn e GitHub **pessoais** no rodapé; e-mail pessoal; cases Domma Electra e Cristian Hendler (autorização + fatos). Hero: três propostas na §E da IA.
+
+Preços: **não publicar no site** nesta fase (ADR-014). Sem claims de ROI.

@@ -24,37 +24,20 @@ Rotas reais: `/`, `/contato/sucesso/`, `/templates/a11yalt/`. O `sitemap.xml` li
 
 Organização pretendida pelas regras legadas: `src/views`, `src/sections`, `src/components/ui`. Caminhos nas regras antigas citam `landingpage/src/...` — [TO BE ANALYZED] se ainda batem com a raiz atual.
 
-## Destino (to-be) — não implementar agora
+## Destino (to-be) — especificado na Etapa 04A, não implementar agora
 
-O site oficial deve comunicar **empresa de soluções digitais**, não portfólio pessoal permanente.
+O site oficial comunica **empresa de soluções digitais**, não portfólio pessoal permanente.
 
-Arquitetura de informação futura (páginas, funil, blog, área de cliente/dashboard): [TO BE DEFINED].
+Arquitetura de informação, sitemap, Home, CTAs, SEO por URL e descoberta por necessidade: [`24-INFORMATION-ARCHITECTURE.md`](24-INFORMATION-ARCHITECTURE.md) (ADR-021).
 
-IA futura deve:
+Comunicação (não taxonomia de produto): Encontrar → Converter → Automatizar → Medir → Evoluir. Catálogo ADR-020 **não** foi reorganizado.
 
-- mapear intenção de busca;
-- headings e URLs semânticos;
-- links internos;
-- sitemap / robots;
-- não keyword stuffing.
+Lançamento previsto (URLs): `/`, `/solucoes`, `/contato`, `/como-trabalhamos`, `/privacidade`. Sem 13 páginas de produto iguais; sem city pages em massa.
 
 Ver [`06-SEO-SPEC.md`](06-SEO-SPEC.md) e [`18-CONTENT-GUIDELINES.md`](18-CONTENT-GUIDELINES.md).
 
-### Catálogo de produtos na IA futura (registro, não decisão)
-
-Com o catálogo aprovado (ADR-020), a arquitetura de informação futura deverá considerar:
-
-- **produtos de entrada** — Diagnóstico, SEO Start, Landing, Agenda, Agenda+, Automate;
-- **soluções** — Presence, Growth, Flow, Custom;
-- **recorrência** — Care, Growth recorrente, Flow Care;
-- **conversão** — conversão principal por página, não CTA genérico;
-- **diagnóstico** — porta de entrada de baixo atrito, com destino próprio;
-- **formulários de interesse** — identificação de qual produto interessa, via identificadores estáveis ([`23-LEAD-CAPTURE.md`](23-LEAD-CAPTURE.md)).
-
-**URLs finais, agrupamento de páginas e hierarquia: [TO BE DEFINED] na Etapa 04, junto com SEO.** Nenhuma página foi criada ou alterada aqui. Preço não entra no site nesta fase.
-
-Catálogo: [`products/PRODUCT-CATALOG.md`](products/PRODUCT-CATALOG.md).
+Catálogo: [`products/PRODUCT-CATALOG.md`](products/PRODUCT-CATALOG.md). Preço não entra no site nesta fase. **Nenhuma página foi criada ou alterada na 04A.**
 
 ## Conflito explícito
 
-Spec de posicionamento (empresa) **≠** copy e IA atuais (pessoa). Resolução = ADR de implementação futura, **não** mudança silenciosa.
+Spec de posicionamento e IA (empresa, ADR-021) **≠** copy e rotas atuais (pessoa). Resolução = etapa de implementação, **não** mudança silenciosa.

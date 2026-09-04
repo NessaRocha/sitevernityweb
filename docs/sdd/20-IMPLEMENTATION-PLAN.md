@@ -21,17 +21,22 @@ Levantamento técnico do repositório real, sem alteração funcional.
 - [x] Mapa LGPD e achados de segurança
 - [x] [`23-LEAD-CAPTURE.md`](23-LEAD-CAPTURE.md)
 
+## Fase 3 — Information Architecture (04A, documentação concluída em 2026-09-03)
+
+- [x] [`24-INFORMATION-ARCHITECTURE.md`](24-INFORMATION-ARCHITECTURE.md) + ADR-021
+- [ ] Interface, rotas e copy no `src/` — **não nesta etapa**
+
 ## Fases futuras (não iniciar sem pedido + ADR se conflitar com código)
 
 Ordem sugerida; datas e esforço: [TO BE DEFINED].
 
-1. Confirmar se o formulário funciona em produção; aprovar ADR-019 e implementar leads (endpoint, persistência, notificação, consentimento).
-2. Política de privacidade pública + consentimento no formulário.
-3. Aposentar Netlify e o código de contato duplicado depois que os leads estiverem no ar.
-4. Information Architecture e copy institucional (fim do tom de portfólio).
-5. Design System (tokens, botão, formulário, contraste, foco).
-6. SEO de conteúdo e páginas institucionais.
-7. Measurement plan (eventos aplicáveis) + contas próprias.
+1. Decisões humanas da IA (hero, nav, diagnóstico pago/grátis) — [`24-INFORMATION-ARCHITECTURE.md`](24-INFORMATION-ARCHITECTURE.md) §R.
+2. Copy institucional segundo a IA; política de privacidade.
+3. Implementar sitemap de lançamento (`/`, `/solucoes`, `/contato`, `/como-trabalhamos`, `/privacidade`) sem 13 páginas de produto.
+4. Confirmar formulário em produção; aprovar ADR-019; leads (ADR-017) com necessidade → `productInterest`.
+5. Aposentar Netlify e contato duplicado depois que os leads estiverem no ar.
+6. Design System (tokens, botão, formulário, contraste, foco).
+7. Segunda onda de URLs + SEO de conteúdo; measurement plan do site (§L da IA).
 8. Dashboard (arquitetura de dados, custo, ownership).
 9. Scheduling Core (Calendar do cliente).
 10. Starter / modularização; Academy + Client Guide; Care comercial.

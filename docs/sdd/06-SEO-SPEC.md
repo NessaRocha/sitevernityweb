@@ -26,8 +26,8 @@ SEO by Design. Beneficia **primeiro** o usuário. Sem keyword stuffing.
 - `src/app/seo.config.ts` e `src/views/homepage/seo.ts` existem (regras antigas descrevem dois níveis).
 - `siteConfig.seo` em `src/data/site.ts` (title/description/keywords atuais ainda no tom de desenvolvimento web / portfólio).
 - JSON-LD na homepage via `next/script`.
-- `layout.tsx` `lang="en"` vs. conteúdo PT — **não corrigir agora**; registrar antes de mudar.
-- Keywords no config incluem tecnologias (React, Next.js, WordPress): revisar na futura copy empresarial sem stuffing. [TO BE DEFINED] conjunto de intenções da empresa.
+- `layout.tsx` `lang="pt-BR"` (Etapa 03).
+- Keywords no config incluem tecnologias (React, Next.js, WordPress): substituir na implementação da IA — temas em [`24-INFORMATION-ARCHITECTURE.md`](24-INFORMATION-ARCHITECTURE.md) §G–H. Sem inventar volume de busca. [RESEARCH REQUIRED] serps da segunda onda de URLs.
 
 ## Etapa 03 — o que foi resolvido
 
@@ -36,7 +36,9 @@ SEO by Design. Beneficia **primeiro** o usuário. Sem keyword stuffing.
 - Schema.org: removidos certificações, avaliações e produto inexistentes; substituído por dados factuais.
 - Sitemap: removida rota inexistente `/faq`.
 
-Pendente: OG image real (`config.seo.ogImage` aponta para `/assets/images/og-image.jpg`, arquivo que **não existe** em `public/`), redirect `www` → apex, verificação no Search Console (**HUMAN ACTION REQUIRED**), revisão da `description` da homepage (lista longa de cidades, risco de keyword stuffing) e arquitetura de informação institucional.
+Pendente: OG image real (`config.seo.ogImage` aponta para `/assets/images/og-image.jpg`, arquivo que **não existe** em `public/`), redirect `www` → apex, verificação no Search Console (**HUMAN ACTION REQUIRED**), revisão da `description` da homepage (lista longa de cidades, risco de keyword stuffing).
+
+Arquitetura de informação institucional: definida na Etapa 04A ([`24-INFORMATION-ARCHITECTURE.md`](24-INFORMATION-ARCHITECTURE.md)). Local SEO: NAP Torres/RS + remoto; **sem** páginas de cidade em massa.
 
 ## Projetos de cliente
 

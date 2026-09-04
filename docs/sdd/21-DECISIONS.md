@@ -252,7 +252,7 @@ Formato: Context · Decision · Reason · Consequences · Status.
 
 **Reason:** Coerência com o Standard e com a oferta de ecossistemas digitais.
 
-**Consequences:** Nesta etapa foram removidos apenas dados mortos e claims falsos; a reescrita de copy e a nova arquitetura de informação ficam para a etapa de Information Architecture / conteúdo. LinkedIn e GitHub pessoais no rodapé permanecem até decisão humana ([`18-CONTENT-GUIDELINES.md`](18-CONTENT-GUIDELINES.md)).
+**Consequences:** Etapa 03 removeu dados mortos e claims falsos. IA e copy **especificadas** na 04A ([`24-INFORMATION-ARCHITECTURE.md`](24-INFORMATION-ARCHITECTURE.md), ADR-021); `src/` ainda não reescrito. LinkedIn e GitHub pessoais no rodapé permanecem até decisão humana ([`18-CONTENT-GUIDELINES.md`](18-CONTENT-GUIDELINES.md)).
 
 **Status:** ACCEPTED (2026-09-03)
 
@@ -294,3 +294,24 @@ Regras que acompanham a decisão:
 **Correção de governança (2026-09-03, autorizada):** `.cursor/rules/vernity-core.mdc` citava o piso de R$ 4.500 como regra permanente. O valor foi removido da regra e substituído pelo princípio "preço é decisão comercial variável, não regra técnica". Nenhuma outra regra em `.cursor/rules/` cita valor. Referências em `docs/sdd/` e em `VERNITY-STANDARD.md` permanecem — ali o preço é registro comercial, não regra de engenharia.
 
 **Status:** ACCEPTED (2026-09-03)
+
+---
+
+## ADR-021 — Information Architecture do site oficial (aquisição empresarial)
+
+**Context:** O site ainda é um portfólio em âncoras (Sobre / Serviços / Portfólio / Contato). O catálogo tem 13 produtos (ADR-020). Sem IA, a tentação é listar os 13 com peso igual ou criar uma URL por SKU — ruim para o visitante não técnico, para SEO (thin/canibalização) e para conversão.
+
+**Decision:** A arquitetura pública do `vernityweb.com.br` é de **aquisição empresarial**, especificada em [`24-INFORMATION-ARCHITECTURE.md`](24-INFORMATION-ARCHITECTURE.md):
+
+- Comunicação: Encontrar → Converter → Automatizar → Medir → Evoluir (não é nova taxonomia de produto).
+- Home responde o quê / problema / para quem / resultado / método / tipos de solução / medição / prova / próximo passo — **sem** 13 cards equivalentes.
+- Descoberta por **necessidade**; `productInterest` é mapeamento interno.
+- Sitemap: lançamento enxuto (`/`, `/solucoes`, `/contato`, `/como-trabalhamos`, `/privacidade`); filhas de produto só com conteúdo e intenção; sem city pages em massa; blog só com estoque.
+- CTA primário: diagnóstico / conversa. Sem preço no site. Sem ROI inventado.
+- **Nenhuma interface nesta etapa.**
+
+**Reason:** Alinha ADR-018 (marca empresa) com ADR-020 (produtos) sem forçar o catálogo na UI e sem stuffing.
+
+**Consequences:** Copy e rotas atuais **divergem** desta spec até a etapa de implementação. Hero e algumas URLs da segunda onda dependem de decisão humana (§R da IA). Pesquisa de volume de busca: [RESEARCH REQUIRED] antes de expandir o sitemap.
+
+**Status:** ACCEPTED (especificação) — implementação PENDING (2026-09-03)

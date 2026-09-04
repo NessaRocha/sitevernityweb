@@ -1,5 +1,15 @@
 # 22 — Changelog
 
+## Version 1.3.0
+
+**Date:** 2026-09-03
+
+- Etapa 04A: [`24-INFORMATION-ARCHITECTURE.md`](24-INFORMATION-ARCHITECTURE.md) — IA e arquitetura comercial (Home, hero, sitemap, SEO, CTAs, qualificação, mensuração, prova)
+- ADR-021 ACCEPTED (especificação); implementação de interface PENDING
+- Índice, site architecture, SEO, measurement, conteúdo, leads, plano e posicionamento atualizados para apontar à IA
+- Product Catalog **não** alterado (comunicação ≠ taxonomia)
+- **Somente documentação SDD.** Nenhuma alteração em `src/`, `public/`, configuração ou dependências
+
 ## Version 1.2.2
 
 **Date:** 2026-09-03
