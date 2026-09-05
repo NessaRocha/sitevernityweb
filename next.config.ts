@@ -23,14 +23,6 @@ const nextConfig: NextConfig = {
   generateEtags: false,
   reactStrictMode: true,
   webpack: (config, { isServer, dev }) => {
-    // Desabilitar DevTools webpack
-    if (dev) {
-      config.resolve.alias = {
-        ...config.resolve.alias,
-        'next/dist/compiled/next-devtools': false,
-      };
-    }
-    
     if (process.env.ANALYZE === 'true' && !isServer) {
       const { BundleAnalyzerPlugin } = require('webpack-bundle-analyzer');
       config.plugins.push(
