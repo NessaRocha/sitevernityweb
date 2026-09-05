@@ -4,19 +4,17 @@ function ConnectionPath() {
   return (
     <svg className={styles.spline} viewBox="0 0 520 420" aria-hidden="true">
       <path
-        className={styles.arc}
-        d="M70 310 C 140 360, 260 372, 400 328"
-        fill="none"
-        stroke="rgba(185, 28, 28, 0.22)"
-        strokeWidth="1"
-      />
-      <path
         className={styles.dash}
         d="M72 78 C 128 52, 188 96, 248 128 C 318 164, 392 118, 430 168 C 468 226, 360 248, 292 278 C 228 306, 268 338, 392 352"
         fill="none"
         stroke="#9f1239"
-        strokeWidth="1.35"
+        strokeWidth="1"
       />
+      <circle className={styles.node} cx="72" cy="78" r="2.2" />
+      <circle className={styles.node} cx="248" cy="128" r="2.2" />
+      <circle className={`${styles.node} ${styles.nodeFront}`} cx="430" cy="168" r="2.4" />
+      <circle className={styles.node} cx="292" cy="278" r="2.2" />
+      <circle className={styles.node} cx="392" cy="352" r="2.2" />
     </svg>
   );
 }
@@ -25,7 +23,6 @@ function SearchLayer() {
   return (
     <div className={`${styles.slot} ${styles.searchSlot}`}>
       <div className={`${styles.face} ${styles.search}`}>
-        <p className={styles.caption}>Descoberta</p>
         <div className={styles.searchRow}>
           <svg className={styles.searchIcon} viewBox="0 0 16 16" aria-hidden="true">
             <circle cx="6.5" cy="6.5" r="4.2" fill="none" stroke="currentColor" strokeWidth="1.2" />
@@ -50,14 +47,27 @@ function WebsiteLayer() {
           <span className={styles.dot} />
           <span className={styles.dot} />
           <span className={styles.dot} />
+          <span className={styles.address} />
+        </div>
+        <div className={styles.siteNav}>
           <span className={styles.navBar} />
           <span className={`${styles.navBar} ${styles.navBarShort}`} />
+          <span className={`${styles.navBar} ${styles.navBarTiny}`} />
         </div>
-        <p className={styles.siteKicker}>Presença digital</p>
-        <p className={styles.siteTitle}>Encontrado. Claro. Operável.</p>
-        <p className={styles.siteCopy}>O próximo passo visível — sem ruído de produto.</p>
-        <span className={styles.cta}>Contato</span>
-        <div className={styles.siteVisual} />
+        <div className={styles.siteHero}>
+          <p className={styles.siteTitle}>Presença digital</p>
+          <p className={styles.siteCopy}>O próximo passo visível.</p>
+          <span className={styles.cta}>Contato</span>
+        </div>
+        <div className={styles.siteVisual}>
+          <span className={styles.visualPane} />
+          <span className={styles.visualStack}>
+            <span className={styles.visualLine} />
+            <span className={styles.visualLineShort} />
+            <span className={styles.visualLine} />
+          </span>
+        </div>
+        <div className={styles.siteContinue} />
       </div>
     </div>
   );
@@ -68,10 +78,7 @@ function ContactLayer() {
     <div className={`${styles.slot} ${styles.contactSlot}`}>
       <div className={`${styles.face} ${styles.contact}`}>
         <span className={styles.eventDot} />
-        <div>
-          <p className={styles.caption}>Conversão</p>
-          <p className={styles.eventTitle}>Contato iniciado</p>
-        </div>
+        <p className={styles.eventTitle}>Contato iniciado</p>
       </div>
     </div>
   );
@@ -81,7 +88,6 @@ function ScheduleLayer() {
   return (
     <div className={`${styles.slot} ${styles.scheduleSlot}`}>
       <div className={`${styles.face} ${styles.schedule}`}>
-        <p className={styles.caption}>Rotina</p>
         <p className={styles.eventTitle}>Agendamento confirmado</p>
         <div className={styles.days}>
           <span className={styles.dayLabel}>S</span>
@@ -106,8 +112,8 @@ function MeasurementLayer() {
   return (
     <div className={`${styles.slot} ${styles.measureSlot}`}>
       <div className={`${styles.face} ${styles.measure}`}>
-        <p className={styles.caption}>Mensuração</p>
         <ol className={styles.trail}>
+          <li>origem</li>
           <li>visita</li>
           <li>contato</li>
           <li>agendamento</li>
@@ -136,7 +142,6 @@ export function HeroProductExperienceMobile() {
   return (
     <div className={styles.compact} aria-hidden="true">
       <div className={`${styles.face} ${styles.search}`}>
-        <p className={styles.caption}>Descoberta</p>
         <div className={styles.searchRow}>
           <svg className={styles.searchIcon} viewBox="0 0 16 16" aria-hidden="true">
             <circle cx="6.5" cy="6.5" r="4.2" fill="none" stroke="currentColor" strokeWidth="1.2" />
@@ -154,14 +159,21 @@ export function HeroProductExperienceMobile() {
           <span className={styles.dot} />
           <span className={styles.dot} />
           <span className={styles.dot} />
+          <span className={styles.address} />
         </div>
-        <p className={styles.siteKicker}>Presença digital</p>
-        <p className={styles.siteTitle}>Encontrado. Claro. Operável.</p>
+        <p className={styles.siteTitle}>Presença digital</p>
+        <p className={styles.siteCopy}>O próximo passo visível.</p>
         <span className={styles.cta}>Contato</span>
+        <div className={styles.siteVisual}>
+          <span className={styles.visualPane} />
+          <span className={styles.visualStack}>
+            <span className={styles.visualLine} />
+            <span className={styles.visualLineShort} />
+          </span>
+        </div>
       </div>
       <div className={styles.compactRow}>
         <div className={`${styles.face} ${styles.schedule}`}>
-          <p className={styles.caption}>Rotina</p>
           <p className={styles.eventTitle}>Agendamento confirmado</p>
           <div className={styles.days}>
             <span className={styles.day} />
@@ -173,17 +185,14 @@ export function HeroProductExperienceMobile() {
         </div>
         <div className={`${styles.face} ${styles.contact}`}>
           <span className={styles.eventDot} />
-          <div>
-            <p className={styles.caption}>Conversão</p>
-            <p className={styles.eventTitle}>Contato iniciado</p>
-          </div>
+          <p className={styles.eventTitle}>Contato iniciado</p>
         </div>
       </div>
       <div className={`${styles.face} ${styles.measure}`}>
         <ol className={styles.trail}>
+          <li>origem</li>
           <li>visita</li>
           <li>contato</li>
-          <li>agendamento</li>
         </ol>
       </div>
     </div>

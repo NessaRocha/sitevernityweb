@@ -1,5 +1,12 @@
 # 22 — Changelog
 
+## Version 1.5.2
+
+**Date:** 2026-09-05
+
+- Etapa 04C.2: polimento do Hero Product Experience — materiais, profundidade, microinterface e spline
+- Sem alteração de H1, copy comercial, CTAs reais, rotas ou dependências
+
 ## Version 1.5.1
 
 **Date:** 2026-09-05
