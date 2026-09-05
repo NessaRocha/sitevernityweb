@@ -1,5 +1,12 @@
 # 22 — Changelog
 
+## Version 1.5.1
+
+**Date:** 2026-09-05
+
+- Etapa 04C.1: Hero Product Experience em camadas (sistema vivo) — CSS/SVG, sem biblioteca nova de animação ou 3D
+- Sem alteração de H1, copy comercial, rotas, needInterest ou Product Catalog
+
 ## Version 1.5.0
 
 **Date:** 2026-09-04

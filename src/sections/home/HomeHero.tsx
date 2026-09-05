@@ -47,7 +47,7 @@ export default function HomeHero() {
               </CtaLink>
             </div>
           </div>
-          <div className="hidden lg:flex lg:col-span-7 justify-end pt-2">
+          <div className="hidden lg:flex lg:col-span-7 justify-end pt-2 w-full">
             <HeroProductExperience />
           </div>
           <div className="lg:hidden mt-12 max-w-md pb-16">
