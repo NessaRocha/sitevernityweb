@@ -1,17 +1,28 @@
 import Container from "@/components/ui/Container";
+import styles from "./HomeMeasurement.module.css";
 import { homepageContent } from "@/views/homepage/data";
+
+const stages = [
+  { name: "Origem", hint: "Busca, social e acesso direto — de onde a visita começa." },
+  { name: "Visita", hint: "A pessoa chega à presença digital." },
+  { name: "Interesse", hint: "Há movimento na página: leitura e intenção." },
+  { name: "Contato", hint: "O próximo passo visível é acionado." },
+  { name: "Conversão digital", hint: "O contato combinado acontece — sem inferir receita." },
+] as const;
 
 export default function HomeMeasurement() {
   const { eyebrow, title, intro, canShow, cannotClaim } = homepageContent.measurement;
+  const principle = "Definimos o que acompanhar antes de construir.";
+  const rest = intro.startsWith(principle) ? intro.slice(principle.length).trim() : intro;
 
   return (
     <section
       id="mensuracao"
       aria-labelledby="home-measurement-heading"
-      className="section-y bg-[#140a0a] border-t border-white/10"
+      className={`section-y ${styles.section}`}
     >
       <Container>
-        <div className="grid lg:grid-cols-12 gap-10 lg:gap-16">
+        <div className="grid lg:grid-cols-12 gap-12 lg:gap-16 lg:items-start">
           <div className="lg:col-span-5">
             <p className="text-xs font-semibold tracking-[0.16em] uppercase text-red-400 mb-3">
               {eyebrow}
@@ -22,35 +33,55 @@ export default function HomeMeasurement() {
             >
               {title}
             </h2>
-            <p className="mt-4 text-base text-zinc-300 leading-relaxed">{intro}</p>
-            <p className="mt-4 text-sm text-zinc-400 leading-relaxed">
-              Construímos já sabendo o que precisa ser medido. Abaixo, a estrutura — sem números de exemplo.
+            <p className={styles.principle}>{principle}</p>
+            {rest ? <p className={styles.rest}>{rest}</p> : null}
+            <p className={styles.note}>
+              Não entregamos só a página. Definimos também como observar se as
+              pessoas chegam e entram em contato.
             </p>
           </div>
           <div className="lg:col-span-7">
             <div
-              className="border border-white/12 bg-[#161010] p-6 md:p-8"
-              aria-label="Estrutura do que pode ser acompanhado, sem dados simulados"
+              className={styles.frame}
+              aria-label="Estrutura do que acompanhamos, sem dados simulados"
             >
-              <ol className="space-y-0">
-                {canShow.map((item, index) => (
-                  <li
-                    key={item}
-                    className="flex items-center gap-4 border-b border-white/10 py-3 last:border-b-0"
-                  >
-                    <span className="font-mono text-xs text-red-400 w-8">
-                      {String(index + 1).padStart(2, "0")}
-                    </span>
-                    <span className="text-zinc-100 text-sm">{item}</span>
-                    <span
-                      className="ml-auto h-px flex-1 max-w-24 bg-white/15"
-                      aria-hidden="true"
-                    />
+              <div className={styles.chrome}>
+                <p className={styles.chromeLabel}>Estrutura do que acompanhamos</p>
+                <p className={styles.sources} aria-hidden="true">
+                  <span className={styles.source}>Busca</span>
+                  <span className={styles.source}>Social</span>
+                  <span className={styles.source}>Direto</span>
+                </p>
+              </div>
+              <ol className={styles.trail}>
+                {stages.map((stage, index) => (
+                  <li key={stage.name} className={styles.step}>
+                    <div className={styles.rail} aria-hidden="true">
+                      <span className={styles.dot} />
+                      {index < stages.length - 1 ? <span className={styles.connector} /> : null}
+                    </div>
+                    <div className={styles.body}>
+                      <p className={styles.name}>{stage.name}</p>
+                      <p className={styles.hint}>{stage.hint}</p>
+                      <div className={styles.bars} aria-hidden="true">
+                        <span />
+                        <span />
+                        <span />
+                      </div>
+                    </div>
                   </li>
                 ))}
               </ol>
+              <div className={styles.observed}>
+                <p className={styles.observedTitle}>O que pode aparecer no acompanhamento</p>
+                <ul className={styles.observedList}>
+                  {canShow.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </div>
             </div>
-            <p className="mt-6 text-zinc-400 text-sm leading-relaxed">{cannotClaim}</p>
+            <p className={styles.disclaimer}>{cannotClaim}</p>
           </div>
         </div>
       </Container>

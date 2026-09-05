@@ -3,54 +3,112 @@ import { homepageContent } from "@/views/homepage/data";
 
 function FindMark() {
   return (
-    <div className={styles.find} aria-hidden="true">
-      <span className={styles.searchBar}>serviço especializado</span>
-      <span className={styles.hit} />
+    <div className={styles.stage} aria-hidden="true">
+      <div className={styles.findField}>
+        <span className={styles.findCaret} />
+        <span>serviço especializado</span>
+      </div>
+      <div className={styles.findResult}>
+        <span className={styles.findOrigin}>Busca</span>
+        <span className={styles.findTitle}>Presença preparada</span>
+        <span className={styles.findUrl}>página do negócio</span>
+      </div>
+      <div className={styles.findPage}>
+        <span className={styles.findPageBar} />
+        <span className={styles.findPageBody} />
+        <span className={styles.findPageCta} />
+      </div>
     </div>
   );
 }
 
 function ConvertMark() {
   return (
-    <div className={styles.convert} aria-hidden="true">
-      <span className={styles.pageLine} />
-      <span className={styles.pageLineShort} />
-      <span className={styles.pageCta}>Contato</span>
+    <div className={styles.stage} aria-hidden="true">
+      <div className={styles.convertPage}>
+        <span className={styles.convertHead} />
+        <span className={styles.convertSupport} />
+        <span className={styles.convertCta}>Contato</span>
+      </div>
+      <p className={styles.trail}>
+        <span>Visita</span>
+        <span className={styles.trailLine} />
+        <span>Ação</span>
+        <span className={styles.trailLine} />
+        <span className={styles.trailNow}>Contato</span>
+      </p>
     </div>
   );
 }
 
 function AutomateMark() {
   return (
-    <div className={styles.automate} aria-hidden="true">
-      <span className={styles.node} />
-      <span className={styles.pipe} />
-      <span className={styles.nodeActive} />
-      <span className={styles.pipe} />
-      <span className={styles.node} />
+    <div className={styles.stage} aria-hidden="true">
+      <ol className={styles.flow}>
+        <li>
+          <span className={styles.flowDot} />
+          Agendamento
+        </li>
+        <li>
+          <span className={`${styles.flowDot} ${styles.flowDotMid}`} />
+          Lembrete
+        </li>
+        <li>
+          <span className={`${styles.flowDot} ${styles.flowDotOn}`} />
+          Confirmado
+        </li>
+      </ol>
     </div>
   );
 }
 
 function MeasureMark() {
   return (
-    <div className={styles.measure} aria-hidden="true">
-      <span className={styles.station}>Origem</span>
-      <span className={styles.arrow}>→</span>
-      <span className={styles.station}>Visita</span>
-      <span className={styles.arrow}>→</span>
-      <span className={styles.station}>Evento</span>
+    <div className={styles.stage} aria-hidden="true">
+      <ol className={styles.eventTrail}>
+        <li>
+          <span />
+          Origem
+        </li>
+        <li>
+          <span />
+          Visita
+        </li>
+        <li>
+          <span />
+          Contato
+        </li>
+        <li className={styles.eventNow}>
+          <span />
+          Ação
+        </li>
+      </ol>
+      <div className={styles.bars}>
+        <span />
+        <span />
+        <span />
+      </div>
     </div>
   );
 }
 
 function EvolveMark() {
   return (
-    <svg className={styles.evolve} viewBox="0 0 120 48" aria-hidden="true">
-      <circle cx="36" cy="24" r="14" fill="none" stroke="rgba(255,255,255,0.2)" />
-      <circle cx="84" cy="24" r="14" fill="none" stroke="#b91c1c" />
-      <path d="M50 24 H70" stroke="#b91c1c" strokeWidth="1.2" />
-    </svg>
+    <div className={styles.stage} aria-hidden="true">
+      <div className={styles.evolvePair}>
+        <div className={styles.evolvePane}>
+          <span className={styles.evolveLabel}>Atual</span>
+          <span className={styles.evolveBlock} />
+          <span className={styles.evolveBlockShort} />
+        </div>
+        <span className={styles.evolveArrow} />
+        <div className={`${styles.evolvePane} ${styles.evolvePaneNext}`}>
+          <span className={styles.evolveLabel}>Ajuste</span>
+          <span className={styles.evolveBlock} />
+          <span className={styles.evolveBlockAccent} />
+        </div>
+      </div>
+    </div>
   );
 }
 
@@ -70,7 +128,7 @@ export default function CapabilityShowcase() {
       {items.map((item) => {
         const Mark = marks[item.id as keyof typeof marks];
         return (
-          <li key={item.id} className={styles.item}>
+          <li key={item.id} className={`${styles.item} ${styles[item.id]}`}>
             <a
               href="#solucoes"
               data-event="solution_interest"

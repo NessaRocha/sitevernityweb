@@ -9,7 +9,7 @@ export default function HomeJourneys() {
     <section
       id="pilares"
       aria-labelledby="home-journeys-heading"
-      className="section-y bg-[#140a0a] border-t border-white/10"
+      className="section-y bg-[#110909] border-t border-white/10"
     >
       <Container>
         <p className="text-xs font-semibold tracking-[0.16em] uppercase text-red-400 mb-3">
@@ -22,7 +22,7 @@ export default function HomeJourneys() {
           {title}
         </h2>
         <p className="mt-4 text-base text-zinc-300 max-w-xl leading-relaxed">{intro}</p>
-        <div className="mt-12">
+        <div className="mt-14 md:mt-16">
           <CapabilityShowcase />
         </div>
       </Container>

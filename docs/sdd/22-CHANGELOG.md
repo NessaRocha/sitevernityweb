@@ -1,5 +1,12 @@
 # 22 — Changelog
 
+## Version 1.5.3
+
+**Date:** 2026-09-05
+
+- Etapa 04C.3: product showcase das capacidades, instrumento de mensuração e clímax do diagnóstico
+- Sem métricas fictícias, sem nova biblioteca de animação ou gráficos, sem alteração de Hero/H1/SEO
+
 ## Version 1.5.2
 
 **Date:** 2026-09-05

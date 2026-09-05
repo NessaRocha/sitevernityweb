@@ -41,14 +41,14 @@ export default function DiagnosisActions() {
           Você indicou: <span className="text-zinc-100">{need.label}</span>
         </p>
       ) : null}
-      <div className="flex flex-col sm:flex-row gap-3">
+      <div className="flex flex-col sm:flex-row sm:items-center gap-3">
         <CtaLink
           href={href}
           placement={primaryCta.placement}
           eventName="click_whatsapp"
           needId={needId ?? undefined}
           external={primaryCta.external}
-          className="w-full sm:w-auto min-h-12 px-8 text-lg"
+          className="w-full sm:w-auto min-h-14 px-10 text-xl"
         >
           {primaryCta.label}
         </CtaLink>
@@ -57,6 +57,7 @@ export default function DiagnosisActions() {
           variant="secondary"
           placement={secondaryCta.placement}
           needId={needId ?? undefined}
+          className="w-full sm:w-auto min-h-11 px-5 text-sm font-medium text-zinc-300 border-white/15"
         >
           {secondaryCta.label}
         </CtaLink>
