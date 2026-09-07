@@ -1,5 +1,12 @@
 # 22 — Changelog
 
+## Version 1.5.4
+
+**Date:** 2026-09-06
+
+- Next.js 15.5.18 (e `eslint-config-next` alinhado) para desbloquear deploy na Vercel (versão 15.4.6 bloqueada por vulnerabilidade conhecida)
+- Sem alteração de copy, rotas ou direção visual da Home
+
 ## Version 1.5.3
 
 **Date:** 2026-09-05
