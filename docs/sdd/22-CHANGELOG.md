@@ -1,5 +1,12 @@
 # 22 — Changelog
 
+## Version 1.5.5
+
+**Date:** 2026-09-06
+
+- Rodapé: assinatura © 2025; alcance “De Torres/RS, com projetos digitais para todo o Brasil”
+- Cabeçalho desktop: vidro transparente, hover visível nos links, permanece fixo no topo
+
 ## Version 1.5.4
 
 **Date:** 2026-09-06

@@ -22,7 +22,9 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-zinc-300 text-base leading-relaxed max-w-sm">
-              Tecnologia que trabalha pelo seu negócio. Torres/RS e atendimento remoto.
+              Tecnologia que trabalha pelo seu negócio.
+              <br />
+              De Torres/RS, com projetos digitais para todo o Brasil.
             </p>
           </div>
 
@@ -85,7 +87,7 @@ export default function Footer() {
 
         <div className="border-t border-white/10 pt-8">
           <p className="text-center text-zinc-400 text-sm">
-            © 2026 Vernity Web. Todos os direitos reservados.
+            © 2025 Vernity Web. Todos os direitos reservados.
           </p>
         </div>
       </Container>

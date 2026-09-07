@@ -1,23 +1,39 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import Container from "@/components/ui/Container";
 import { navigationItems, primaryCta } from "@/data/navigation";
+import styles from "./Navigation.module.css";
 
 export default function Navigation() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
 
   const closeMobileMenu = () => setIsMobileMenuOpen(false);
 
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 16);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  const barClass = [
+    styles.bar,
+    isMobileMenuOpen ? styles.barOpen : scrolled ? styles.barScrolled : "",
+  ]
+    .filter(Boolean)
+    .join(" ");
+
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 border-b border-white/10 bg-[#110909]/95 backdrop-blur-sm">
+    <header className={barClass}>
       <Container>
         <div className="flex items-center justify-between h-16">
           <Link
             href="/"
-            className="flex items-center gap-2 min-h-11 vernity-focus rounded-md"
+            className={`${styles.brand} vernity-focus`}
             onClick={closeMobileMenu}
           >
             <Image
@@ -37,10 +53,7 @@ export default function Navigation() {
             <ul className="flex items-center gap-8">
               {navigationItems.map((item) => (
                 <li key={item.href}>
-                  <a
-                    href={item.href}
-                    className="text-zinc-100 hover:text-white vernity-focus rounded-sm py-1"
-                  >
+                  <a href={item.href} className={`${styles.navLink} vernity-focus`}>
                     {item.label}
                   </a>
                 </li>
@@ -50,7 +63,7 @@ export default function Navigation() {
                   href={primaryCta.href}
                   data-event="click_cta"
                   data-placement="nav"
-                  className="inline-flex min-h-11 items-center bg-red-700 text-white px-4 py-2 rounded-md font-semibold hover:bg-red-800 vernity-focus"
+                  className={`${styles.cta} inline-flex min-h-11 items-center bg-red-700 text-white px-4 py-2 rounded-md font-semibold hover:bg-red-800 vernity-focus`}
                 >
                   {primaryCta.label}
                 </a>
@@ -95,7 +108,7 @@ export default function Navigation() {
                   href={primaryCta.href}
                   data-event="click_cta"
                   data-placement="nav-mobile"
-                  className="mt-2 flex min-h-11 items-center justify-center bg-red-700 text-white px-4 py-2 rounded-md font-semibold"
+                  className="mt-2 flex min-h-11 items-center justify-center bg-red-700 text-white px-4 py-2 rounded-md font-semibold hover:bg-red-800 vernity-focus"
                   onClick={closeMobileMenu}
                 >
                   {primaryCta.label}
