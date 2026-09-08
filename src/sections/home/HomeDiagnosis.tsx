@@ -1,5 +1,6 @@
 import Container from "@/components/ui/Container";
 import DiagnosisActions from "@/sections/home/DiagnosisActions";
+import HomeReveal from "@/sections/home/HomeReveal";
 import styles from "./HomeDiagnosis.module.css";
 import { homepageContent } from "@/views/homepage/data";
 
@@ -13,43 +14,55 @@ export default function HomeDiagnosis() {
       aria-labelledby="home-diagnosis-heading"
       className={styles.section}
     >
-      <svg className={styles.curve} viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true">
-        <path
-          className={styles.path}
-          d="M0 28 C 220 28, 280 92, 520 86 S 860 24, 1100 48 S 1320 120, 1440 96"
-          fill="none"
-          stroke="#b91c1c"
-          strokeWidth="1.1"
-        />
-      </svg>
-      <Container>
-        <div className={styles.inner}>
-          <ol className={styles.journey} aria-label="Percurso até o diagnóstico">
-            {steps.map((label, index) => (
-              <li key={label}>
-                {index > 0 ? <span className={styles.seg} aria-hidden="true" /> : null}
-                {label}
-              </li>
-            ))}
-          </ol>
-          <p className={`${styles.eyebrow} text-xs font-semibold tracking-[0.16em] uppercase text-red-400`}>
-            {eyebrow}
-          </p>
-          <h2
-            id="home-diagnosis-heading"
-            tabIndex={-1}
-            className={`${styles.title} font-sans font-semibold text-white tracking-tight leading-tight text-[clamp(1.85rem,4vw,3.1rem)] outline-none`}
-          >
-            {title}
-          </h2>
-          <p className={`${styles.body} text-base md:text-lg text-zinc-300 leading-relaxed`}>
-            {body}
-          </p>
-          <div className={styles.actions}>
-            <DiagnosisActions />
+      <HomeReveal className={styles.reveal}>
+        <svg className={styles.curve} viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true">
+          <path
+            className={`${styles.path} home-motion`}
+            d="M80 48 C 280 48, 360 110, 620 96 S 980 36, 1180 72 S 1320 108, 1400 88"
+            fill="none"
+            stroke="#b91c1c"
+            strokeWidth="1.15"
+            pathLength={1}
+          />
+        </svg>
+        <Container>
+          <div className={styles.inner}>
+            <ol className={styles.journey} aria-label="Percurso até o diagnóstico">
+              {steps.map((label, index) => (
+                <li key={label} className={`${styles.step} home-motion`}>
+                  {index > 0 ? <span className={`${styles.seg} home-motion`} aria-hidden="true" /> : null}
+                  {label}
+                </li>
+              ))}
+            </ol>
+            <p className={`${styles.eyebrow} text-xs font-semibold tracking-[0.16em] uppercase text-red-400`}>
+              {eyebrow}
+            </p>
+            <h2
+              id="home-diagnosis-heading"
+              tabIndex={-1}
+              className={`${styles.title} font-sans font-semibold text-white tracking-tight leading-tight text-[clamp(1.85rem,4vw,3.1rem)] outline-none`}
+            >
+              {title}
+            </h2>
+            <p className={`${styles.body} text-base md:text-lg text-zinc-300 leading-relaxed`}>
+              {body}
+            </p>
+            <div className={styles.leadWrap} aria-hidden="true">
+              <svg className={styles.lead} viewBox="0 0 200 16">
+                <path
+                  className={`${styles.leadPath} home-motion`}
+                  d="M2 8 H168 L186 8 M178 3 L188 8 L178 13"
+                  pathLength={1}
+                />
+              </svg>
+            </div>
+            <div className={styles.actions}>
+              <DiagnosisActions />
+            </div>
           </div>
-        </div>
-      </Container>
+        </Container>
+      </HomeReveal>
     </section>
   );
 }

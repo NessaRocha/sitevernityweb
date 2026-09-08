@@ -195,7 +195,7 @@ link[rel="apple-touch-icon"] {
 }
 
 /* Prevenir apenas animações não intencionais - PERMITIR transições CSS */
-*:not(.banner-render-fade):not(.banner-render-zoom):not(.animate-fade-in-up):not(.animate-slide-in-left):not(.animate-slide-in-right) {
+*:not(.banner-render-fade):not(.banner-render-zoom):not(.animate-fade-in-up):not(.animate-slide-in-left):not(.animate-slide-in-right):not(.hero-enter):not(.hero-motion):not(.home-motion) {
   /* Permitir transições CSS normais */
   transition: all 0.3s ease-out;
   /* Bloquear apenas animações não intencionais */
@@ -210,6 +210,17 @@ link[rel="apple-touch-icon"] {
   animation-delay: inherit;
   animation-fill-mode: forwards;
   animation-timing-function: inherit;
+}
+
+.hero-enter {
+  animation-duration: 0.5s;
+  animation-delay: inherit;
+  animation-fill-mode: forwards;
+}
+
+.hero-motion,
+.home-motion {
+  animation-fill-mode: forwards;
 }
 
 /* Permitir transições em elementos interativos */

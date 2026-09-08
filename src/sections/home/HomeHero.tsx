@@ -1,39 +1,38 @@
 import Container from "@/components/ui/Container";
 import CtaLink from "@/components/ui/CtaLink";
-import HeroProductExperience, {
-  HeroProductExperienceMobile,
-} from "@/sections/home/HeroProductExperience";
+import HeroMotionVisual from "@/sections/home/HeroMotionVisual";
 import { homepageContent } from "@/views/homepage/data";
+import styles from "./HomeHero.module.css";
 
 export default function HomeHero() {
-  const { h1, supporting, primaryCta, secondaryCta } = homepageContent.hero;
+  const { primaryCta, secondaryCta, supporting } = homepageContent.hero;
 
   return (
     <section
       id="hero"
       aria-labelledby="home-hero-heading"
-      className="relative overflow-x-hidden bg-[#110909] border-b border-white/10"
+      className={styles.hero}
+      data-hero-identity="tecnologia-em-movimento"
     >
-      <p className="sr-only">
-        Ilustração da jornada digital: ser encontrado, visita, contato, rotina e
-        acompanhamento — demonstração visual, não um software da Vernity.
-      </p>
       <Container>
-        <div className="grid lg:grid-cols-12 lg:gap-8 lg:items-center min-h-[calc(100svh-5.5rem)] py-14 md:py-16">
-          <div className="lg:col-span-5 max-w-xl">
-            <p className="text-xs font-semibold tracking-[0.18em] uppercase text-red-400 mb-4">
-              Vernity Web
+        <div className={styles.stage}>
+          <div className={styles.copy}>
+            <p className={`${styles.eyebrow} ${styles.enter} ${styles.enterEyebrow} hero-enter`}>
+              VERNITY WEB
             </p>
             <h1
               id="home-hero-heading"
-              className="font-sans font-semibold tracking-tight text-white leading-[1.12] text-[clamp(1.75rem,4.2vw,3.4rem)]"
+              className={`${styles.title} ${styles.enter} ${styles.enterTitle} hero-enter`}
             >
-              {h1}
+              <span className={styles.line}>Tecnologia que trabalha</span>
+              <span className={styles.line}>
+                pelo <span className={styles.accent}>seu negócio.</span>
+              </span>
             </h1>
-            <p className="mt-6 text-base sm:text-lg text-zinc-300 leading-relaxed">
+            <p className={`${styles.support} ${styles.enter} ${styles.enterSupport} hero-enter`}>
               {supporting}
             </p>
-            <div className="mt-10 flex flex-col sm:flex-row gap-3">
+            <div className={`${styles.actions} ${styles.enter} ${styles.enterActions} hero-enter`}>
               <CtaLink href={primaryCta.href} placement={primaryCta.placement} className="w-full sm:w-auto">
                 {primaryCta.label}
               </CtaLink>
@@ -47,12 +46,7 @@ export default function HomeHero() {
               </CtaLink>
             </div>
           </div>
-          <div className="hidden lg:flex lg:col-span-7 justify-end pt-2 w-full">
-            <HeroProductExperience />
-          </div>
-          <div className="lg:hidden mt-12 max-w-md pb-16">
-            <HeroProductExperienceMobile />
-          </div>
+          <HeroMotionVisual />
         </div>
       </Container>
     </section>

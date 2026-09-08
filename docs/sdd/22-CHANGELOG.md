@@ -1,5 +1,34 @@
 # 22 — Changelog
 
+## Version 1.5.9
+
+**Date:** 2026-09-08
+
+- Home abaixo do Hero: vocabulário de movimento (viewport, CSS/SVG, sem linha contínua, sem loop)
+- Problemas entram por item no viewport; CTA final conduz com a linha, sem repetir o Hero
+- Hero, copy, rotas, `needInterest` e assets preservados
+
+## Version 1.5.8
+
+**Date:** 2026-09-07
+
+- Home abaixo do Hero: vocabulário de movimento da linha vermelha (viewport, CSS/SVG, sem loop)
+- Hero, copy, rotas, `needInterest` e assets preservados
+
+## Version 1.5.7
+
+**Date:** 2026-09-07
+
+- Hero: acendimento da linha vermelha (SVG/CSS, sem loop) sobre a imagem aprovada
+- Sem alteração de copy, CTAs, rotas, header ou asset
+
+## Version 1.5.6
+
+**Date:** 2026-09-07
+
+- Hero “Tecnologia em movimento”: composição editorial, copy enxuta, imagem arquitetônica e slot para linha animada
+- H1, rotas, CTAs e SEO de metadata preservados; microinterface do Hero anterior desacoplada desta seção
+
 ## Version 1.5.5
 
 **Date:** 2026-09-06

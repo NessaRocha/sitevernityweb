@@ -4,7 +4,7 @@ export const homepageContent = {
   hero: {
     h1: "Tecnologia que trabalha pelo seu negócio.",
     supporting:
-      "Criamos presença digital, automações e soluções conectadas para o seu negócio ser encontrado, gerar oportunidades e reduzir trabalho manual — com as contas no seu nome.",
+      "Presença digital e automação para gerar oportunidades e simplificar sua rotina.",
     primaryCta: { href: "#diagnostico", label: "Solicitar diagnóstico", placement: "hero" },
     secondaryCta: { href: "#solucoes", label: "Conhecer soluções", placement: "hero" },
   },
