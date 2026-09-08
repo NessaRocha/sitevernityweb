@@ -1,0 +1,33 @@
+.specialty {
+  position: relative;
+}
+
+.specialty::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 1px;
+  background: #b91c1c;
+  transform: scaleX(0);
+  transform-origin: left;
+  pointer-events: none;
+  box-shadow: none;
+  transition:
+    transform 0.45s cubic-bezier(0.4, 0, 0.2, 1),
+    box-shadow 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .specialty:hover::after {
+    transform: scaleX(1);
+    box-shadow: 0 0 5px 0 rgba(185, 28, 28, 0.32);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .specialty::after {
+    transition: none;
+  }
+}

@@ -1,6 +1,7 @@
 import Container from "@/components/ui/Container";
 import HomeReveal from "@/sections/home/HomeReveal";
 import styles from "./homeReveal.module.css";
+import method from "./HomeMethod.module.css";
 import { homepageContent } from "@/views/homepage/data";
 
 export default function HomeMethod() {
@@ -34,10 +35,7 @@ export default function HomeMethod() {
             />
             {steps.map((step, index) => (
               <li key={step.title} className={`${styles.item} home-motion relative pb-8 md:pb-0 md:pr-4`}>
-                <span
-                  className="relative z-10 block w-2.5 h-2.5 rounded-full bg-red-700 mb-4"
-                  aria-hidden="true"
-                />
+                <span className={`${method.node} home-motion`} aria-hidden="true" />
                 <p className="text-red-400 font-mono text-xs tracking-widest mb-2">
                   {String(index + 1).padStart(2, "0")}
                 </p>

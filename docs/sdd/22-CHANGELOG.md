@@ -1,5 +1,15 @@
 # 22 — Changelog
 
+## Version 1.5.10
+
+**Date:** 2026-09-08
+
+- Método Vernity: pulso de luz nas bolinhas, da esquerda para a direita
+- Rodapé: fio pontilhado com acendimento LED
+- CTA final: seta substituída por percurso pontilhado com LED único (uma passagem)
+- Para quem: linha inferior dos itens acende em vermelho no hover
+- Sem alteração de copy, rotas ou Hero
+
 ## Version 1.5.9
 
 **Date:** 2026-09-08

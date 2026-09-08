@@ -1,6 +1,7 @@
 import Container from "@/components/ui/Container";
 import HomeReveal from "@/sections/home/HomeReveal";
 import styles from "./homeReveal.module.css";
+import audience from "./HomeAudience.module.css";
 import { homepageContent } from "@/views/homepage/data";
 
 export default function HomeAudience() {
@@ -32,7 +33,7 @@ export default function HomeAudience() {
               {specialties.map((name) => (
                 <li
                   key={name}
-                  className={`${styles.calm} home-motion text-white text-lg sm:text-xl font-medium py-2 border-b border-white/10 break-inside-avoid`}
+                  className={`${styles.calm} ${audience.specialty} home-motion text-white text-lg sm:text-xl font-medium py-2 border-b border-white/10 break-inside-avoid`}
                 >
                   {name}
                 </li>

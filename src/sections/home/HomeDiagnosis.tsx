@@ -4,6 +4,9 @@ import HomeReveal from "@/sections/home/HomeReveal";
 import styles from "./HomeDiagnosis.module.css";
 import { homepageContent } from "@/views/homepage/data";
 
+const CTA_LINE =
+  "M6 10 C 54 8.6, 108 12.2, 162 10.1 C 196 8.8, 218 10.4, 234 10";
+
 export default function HomeDiagnosis() {
   const { id, eyebrow, title, body } = homepageContent.diagnosis;
   const steps = [...homepageContent.journeys.items.map((item) => item.title), "Falar com a Vernity"];
@@ -49,11 +52,31 @@ export default function HomeDiagnosis() {
               {body}
             </p>
             <div className={styles.leadWrap} aria-hidden="true">
-              <svg className={styles.lead} viewBox="0 0 200 16">
+              <svg
+                className={styles.lead}
+                viewBox="0 0 240 18"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path className={styles.circuit} d={CTA_LINE} />
                 <path
-                  className={`${styles.leadPath} home-motion`}
-                  d="M2 8 H168 L186 8 M178 3 L188 8 L178 13"
+                  className={`${styles.wake} home-motion`}
+                  d={CTA_LINE}
                   pathLength={1}
+                />
+                <circle
+                  className={`${styles.ledHalo} home-motion`}
+                  r="3.8"
+                  cx="0"
+                  cy="0"
+                  style={{ offsetPath: `path('${CTA_LINE}')` }}
+                />
+                <circle
+                  className={`${styles.ledCore} home-motion`}
+                  r="1.45"
+                  cx="0"
+                  cy="0"
+                  style={{ offsetPath: `path('${CTA_LINE}')` }}
                 />
               </svg>
             </div>

@@ -1,12 +1,24 @@
 import Image from "next/image";
 import Container from "@/components/ui/Container";
+import HomeReveal from "@/sections/home/HomeReveal";
 import { vernityWhatsAppDiagnosticoUrl } from "@/data/site";
 import { footerLinks } from "@/data/navigation";
+import styles from "./Footer.module.css";
 
 export default function Footer() {
   return (
-    <footer className="text-white py-16 bg-[#180909] border-t border-white/10">
-      <Container>
+    <footer className={`text-white py-16 bg-[#180909] ${styles.footer}`}>
+      <HomeReveal className={styles.reveal}>
+        <svg
+          className={styles.wire}
+          viewBox="0 0 1200 12"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+        >
+          <path className={styles.dots} d="M0 6 H1200" />
+          <path className={`${styles.led} home-motion`} d="M0 6 H1200" />
+        </svg>
+        <Container>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
           <div className="space-y-4">
             <div className="flex items-center gap-3">
@@ -85,12 +97,13 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="border-t border-white/10 pt-8">
+        <div className={styles.credit}>
           <p className="text-center text-zinc-400 text-sm">
             © 2025 Vernity Web. Todos os direitos reservados.
           </p>
         </div>
-      </Container>
+        </Container>
+      </HomeReveal>
     </footer>
   );
 }
