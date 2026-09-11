@@ -11,7 +11,7 @@ export default function ContactButtons() {
   };
 
   const handleEmailClick = () => {
-    const email = "nessasim@hotmail.com";
+    const email = siteConfig.contact.email;
     const subject = "Projeto Web - Consulta";
     const body = "Olá! Gostaria de conversar sobre um projeto web.";
     const mailtoUrl = `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;

@@ -1,7 +1,11 @@
 import Image from "next/image";
 import Container from "@/components/ui/Container";
 import HomeReveal from "@/sections/home/HomeReveal";
-import { vernityWhatsAppDiagnosticoUrl } from "@/data/site";
+import {
+  siteConfig,
+  vernityGoogleBusinessUrl,
+  vernityWhatsAppDiagnosticoUrl,
+} from "@/data/site";
 import { footerLinks } from "@/data/navigation";
 import styles from "./Footer.module.css";
 
@@ -44,13 +48,10 @@ export default function Footer() {
             <h2 className="text-sm font-semibold tracking-wide uppercase text-zinc-400 mb-4">
               Navegação
             </h2>
-            <ul className="space-y-3">
+            <ul>
               {footerLinks.quickLinks.map((link) => (
                 <li key={link.href}>
-                  <a
-                    href={link.href}
-                    className="text-zinc-300 hover:text-white vernity-focus rounded-sm"
-                  >
+                  <a href={link.href} className={`${styles.link} vernity-focus`}>
                     {link.label}
                   </a>
                 </li>
@@ -62,11 +63,11 @@ export default function Footer() {
             <h2 className="text-sm font-semibold tracking-wide uppercase text-zinc-400 mb-4">
               Contato
             </h2>
-            <ul className="space-y-3 text-zinc-300">
+            <ul>
               <li>
                 <a
                   href="https://www.instagram.com/vernityweb/"
-                  className="hover:text-white vernity-focus rounded-sm"
+                  className={`${styles.link} vernity-focus`}
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -76,7 +77,7 @@ export default function Footer() {
               <li>
                 <a
                   href={vernityWhatsAppDiagnosticoUrl}
-                  className="hover:text-white vernity-focus rounded-sm"
+                  className={`${styles.link} vernity-focus`}
                   rel="noopener noreferrer"
                   target="_blank"
                   data-event="click_whatsapp"
@@ -87,8 +88,18 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href="mailto:nessasim@hotmail.com"
-                  className="hover:text-white vernity-focus rounded-sm"
+                  href={vernityGoogleBusinessUrl}
+                  className={`${styles.link} vernity-focus`}
+                  rel="noopener noreferrer"
+                  target="_blank"
+                >
+                  Avaliações no Google
+                </a>
+              </li>
+              <li>
+                <a
+                  href={`mailto:${siteConfig.contact.email}`}
+                  className={`${styles.link} vernity-focus`}
                 >
                   E-mail
                 </a>
@@ -99,7 +110,7 @@ export default function Footer() {
 
         <div className={styles.credit}>
           <p className="text-center text-zinc-400 text-sm">
-            © 2025 Vernity Web. Todos os direitos reservados.
+            © 2026 Vernity Web. Todos os direitos reservados.
           </p>
         </div>
         </Container>

@@ -237,7 +237,7 @@ async function sendNotificationEmail(contactData) {
     sgMail.setApiKey(process.env.SENDGRID_API_KEY);
 
     const msg = {
-      to: 'nessasim@hotmail.com', // Email de destino
+      to: 'contato@vernityweb.com.br', // Email de destino
       from: {
         email: 'noreply@vernityweb.com', // Email de origem (deve ser verificado no SendGrid)
         name: 'Vernity Web'
@@ -330,7 +330,7 @@ async function sendNotificationEmail(contactData) {
     };
 
     await sgMail.send(msg);
-    console.log('✅ Email enviado com sucesso para nessasim@hotmail.com');
+    console.log('✅ Email enviado com sucesso para contato@vernityweb.com.br');
     return true;
 
   } catch (error) {

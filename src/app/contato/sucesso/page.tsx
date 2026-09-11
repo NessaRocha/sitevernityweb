@@ -1,5 +1,11 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Container } from '@/components/ui';
+
+export const metadata: Metadata = {
+  title: 'Mensagem enviada',
+  robots: { index: false, follow: true },
+};
 
 export default function ContatoSucesso() {
   return (
@@ -32,7 +38,7 @@ export default function ContatoSucesso() {
             </Link>
             
             <Link 
-              href="/#contato"
+              href="/#diagnostico"
               className="inline-block w-full bg-gray-700 hover:bg-gray-600 text-white font-semibold py-3 px-6 rounded-lg transition-colors duration-200"
             >
               Enviar Outra Mensagem

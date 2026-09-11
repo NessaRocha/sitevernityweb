@@ -1,11 +1,12 @@
 import type { Metadata, Viewport } from "next";
 import { siteConfig as identity } from "@/data/site";
+import { siteOgImagePath } from "@/lib/entity-schema";
 
 export const siteConfig = {
   name: "Vernity Web",
   orgName: "Vernity Web",
   url: "https://vernityweb.com.br",
-  email: "nessasim@hotmail.com",
+  email: identity.contact.email,
   phone: identity.contact.phoneSchema,
   address: {
     city: "Torres",
@@ -54,59 +55,31 @@ export const globalSEO: Metadata = {
     },
   },
 
-  // Performance optimizations and Structured Data
+  openGraph: {
+    type: "website",
+    locale: "pt_BR",
+    siteName: siteConfig.name,
+    url: siteConfig.url,
+    images: [
+      {
+        url: siteOgImagePath,
+        width: 1200,
+        height: 630,
+        alt: "Vernity Web",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    images: [siteOgImagePath],
+  },
+
   other: {
     "X-DNS-Prefetch-Control": "on",
     "X-Frame-Options": "DENY",
     "X-Content-Type-Options": "nosniff",
     "Referrer-Policy": "strict-origin-when-cross-origin",
     "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
-
-    // Global Structured Data
-    "schema:organization": JSON.stringify({
-      "@context": "https://schema.org",
-      "@type": "Organization",
-      "@id": `${siteConfig.url}/#organization`,
-      name: siteConfig.orgName,
-      url: siteConfig.url,
-      logo: `${siteConfig.url}/assets/icons/vernety_logo.webp`,
-      email: siteConfig.email,
-      telephone: siteConfig.phone,
-      sameAs: [
-        "https://www.instagram.com/vernityweb/"
-      ],
-      areaServed: "BR",
-      knowsAbout: [
-        "Desenvolvimento web",
-        "Landing pages",
-        "Acessibilidade digital",
-        "Performance web",
-        "SEO"
-      ],
-      offers: {
-        "@type": "Offer",
-        itemOffered: [
-          {
-            "@type": "Service",
-            name: "Desenvolvimento de sites e landing pages",
-            description: "Sites e landing pages sob medida, com atenção a acessibilidade, performance e SEO"
-          }
-        ]
-      }
-    }),
-
-    // Global Website Schema
-    "schema:website": JSON.stringify({
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "@id": `${siteConfig.url}/#website`,
-      name: siteConfig.name,
-      url: siteConfig.url,
-      inLanguage: "pt-BR",
-      description: "Site da Vernity Web. Tecnologia que trabalha pelo seu negócio: presença digital, automações e soluções conectadas.",
-      publisher: {
-        "@id": `${siteConfig.url}/#organization`
-      }
-    }),
   },
 };

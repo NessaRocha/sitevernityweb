@@ -66,10 +66,10 @@ Conflito código × spec aprovada → registrar em [`21-DECISIONS.md`](21-DECISI
 | URL canônica | `https://vernityweb.com.br` | Decidido em ADR-015 (2026-09-03); referências internas corrigidas |
 | Hosting | Vercel | Decidido em ADR-016; DNS confirmado externamente |
 | Autor no config | `Vernity Web` | Institucional por ADR-018 |
-| E-mail | `nessasim@hotmail.com` | [TO BE DEFINED] endereço comercial institucional |
+| E-mail | `contato@vernityweb.com.br` | Endereço comercial institucional (substitui o Hotmail público) |
 | Telefone / WhatsApp | `+55 (51) 98220-2895` / `5551982202895` | Fonte: `src/data/site.ts` |
-| Local | Torres, Brasil | Confirmado no config; `seo.config.ts` ainda cita Porto Alegre — [TO BE DEFINED] |
-| Redes | Instagram `@vernityweb` institucional; LinkedIn e GitHub pessoais no rodapé | [TO BE DEFINED] o que fica no site empresa |
+| Local | Torres/RS (NAP); alcance Torres, Rio Grande do Sul e Brasil | Schema `areaServed` alinhado ao copy; sem páginas de cidade |
+| Redes | Instagram `@vernityweb`; perfil Google Meu Negócio no rodapé e no schema `sameAs` | LinkedIn e GitHub pessoais ainda no `footerLinks.social` legado, não no rodapé visível |
 
 Razão social, CNPJ, marca registrada: [TO BE DEFINED].
 

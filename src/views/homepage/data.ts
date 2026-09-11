@@ -1,4 +1,4 @@
-import { vernityWhatsAppDiagnosticoUrl } from "@/data/site";
+import { siteConfig, vernityWhatsAppDiagnosticoUrl } from "@/data/site";
 
 export const homepageContent = {
   hero: {
@@ -141,6 +141,6 @@ export const homepageContent = {
     title: "Vamos entender o que seu negócio precisa.",
     body: "Conte como sua presença digital funciona hoje e o que você gostaria de melhorar. A conversa inicial nos ajuda a identificar o caminho mais adequado para o seu momento.",
     primaryCta: { href: vernityWhatsAppDiagnosticoUrl, label: "Falar com a Vernity", placement: "home_end", external: true },
-    secondaryCta: { href: "mailto:nessasim@hotmail.com?subject=Diagnostico%20Vernity%20Web", label: "Enviar e-mail", placement: "home_end" },
+    secondaryCta: { href: `mailto:${siteConfig.contact.email}?subject=Diagnostico%20Vernity%20Web`, label: "Enviar e-mail", placement: "home_end" },
   },
 } as const;

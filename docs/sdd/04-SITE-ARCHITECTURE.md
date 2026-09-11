@@ -22,10 +22,10 @@ Outras rotas: `/contato/sucesso/`, `/templates/a11yalt/` (fora da navegação co
 
 Outras rotas confirmadas no glob: `src/app/contato/sucesso/page.tsx`, templates `a11yalt`. Mapa completo de rotas: [TO BE ANALYZED].
 
-SEO: `src/app/seo.config.ts`, `src/views/homepage/seo.ts`, `src/data/site.ts`.  
+SEO: `src/app/seo.config.ts`, `src/views/homepage/seo.ts`, `src/data/site.ts`, JSON-LD em `src/lib/entity-schema.ts`.  
 `layout.tsx`: `lang` corrigido para `pt-BR` na Etapa 03 (conteúdo é PT-BR).
 
-Rotas reais: `/`, `/contato/sucesso/`, `/templates/a11yalt/`. O `sitemap.xml` listava `/faq` (rota inexistente) — removido na Etapa 03. A permanência pública de `/templates/a11yalt/` (conteúdo legado em inglês sobre ADA) é decisão humana pendente; a URL saiu do sitemap, mas a rota continua existindo.
+Rotas reais: `/`, `/contato/sucesso/`, `/templates/a11yalt/`. O `sitemap.xml` listava `/faq` (rota inexistente) — removido na Etapa 03. A permanência pública de `/templates/a11yalt/` (conteúdo legado em inglês sobre ADA) é decisão humana pendente; a URL saiu do sitemap; a rota existe com `noindex`. 404 custom (`src/app/not-found.tsx`) em PT-BR; `/servicos` e city pages continuam inexistentes.
 
 Organização pretendida pelas regras legadas: `src/views`, `src/sections`, `src/components/ui`. Caminhos nas regras antigas citam `landingpage/src/...` — [TO BE ANALYZED] se ainda batem com a raiz atual.
 

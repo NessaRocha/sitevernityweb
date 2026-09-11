@@ -75,7 +75,7 @@ export default async function handler(req, res) {
       // 2. Enviar email
       await sendEmail(contactData);
       results.email = true;
-      console.log('✅ Email enviado para nessasim@hotmail.com');
+      console.log('✅ Email enviado para contato@vernityweb.com.br');
     } catch (error) {
       console.error('❌ Erro ao enviar email:', error);
     }
@@ -170,7 +170,7 @@ async function sendEmail(contactData) {
     sgMail.setApiKey(process.env.SENDGRID_API_KEY);
 
     const msg = {
-      to: 'nessasim@hotmail.com',
+      to: 'contato@vernityweb.com.br',
       from: {
         email: 'noreply@vernityweb.com',
         name: 'Vernity Web'

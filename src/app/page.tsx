@@ -10,7 +10,6 @@ import HomeDiagnosis from "@/sections/home/HomeDiagnosis";
 import Footer from "@/components/ui/Footer";
 import WhatsAppSticky from "@/components/ui/WhatsAppSticky";
 import { homepageSEO } from "@/views/homepage/seo";
-import Script from "next/script";
 
 export const metadata: Metadata = {
   title: {
@@ -40,10 +39,8 @@ export default function HomePage() {
       </main>
       <Footer />
       <WhatsAppSticky />
-      <Script
-        id="structured-data"
+      <script
         type="application/ld+json"
-        strategy="afterInteractive"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(homepageSEO.jsonLd),
         }}

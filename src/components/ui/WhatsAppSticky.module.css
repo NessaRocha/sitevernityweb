@@ -1,0 +1,13 @@
+.fab {
+  position: fixed;
+  z-index: 40;
+  right: max(1rem, env(safe-area-inset-right, 0px));
+  bottom: max(1rem, env(safe-area-inset-bottom, 0px));
+}
+
+@media (max-width: 1023px) and (max-height: 520px) {
+  .fab {
+    bottom: auto;
+    top: calc(4.5rem + env(safe-area-inset-top, 0px));
+  }
+}

@@ -3,10 +3,10 @@
 import React from 'react';
 import { Container } from '@/components/ui';
 import { SimpleContactForm } from '@/components/ui/SimpleContactForm';
-import { siteConfig } from '@/data/site';
+import { siteAreaServedJsonLd, siteConfig, sitePostalAddress } from '@/data/site';
 
 export default function Connect() {
-  // Formulário customizado integrado com Google Sheets e envio de email para nessasim@hotmail.com
+  // Formulário customizado integrado com Google Sheets e envio de email para o endereço institucional.
 
   return (
     <>
@@ -27,16 +27,12 @@ export default function Connect() {
                   "@type": "ContactPoint",
                   "telephone": siteConfig.contact.phoneSchema,
                   "contactType": "customer service",
-                  "email": "nessasim@hotmail.com",
-                  "areaServed": "BR",
+                  "email": siteConfig.contact.email,
+                  "areaServed": siteAreaServedJsonLd,
                   "availableLanguage": "Portuguese"
                 }
               ],
-              "address": {
-                "@type": "PostalAddress",
-                "addressLocality": "Torres",
-                "addressCountry": "BR"
-              }
+              "address": sitePostalAddress
             }
           })
         }}
@@ -132,11 +128,11 @@ export default function Connect() {
                     </svg>
                   </div>
                   <a 
-                    href="mailto:nessasim@hotmail.com" 
+                    href={`mailto:${siteConfig.contact.email}`} 
                     className="text-white hover:text-red-400 transition-colors duration-200"
-                    aria-label="Enviar email para nessasim@hotmail.com"
+                    aria-label={`Enviar email para ${siteConfig.contact.email}`}
                   >
-                    nessasim@hotmail.com
+                    {siteConfig.contact.email}
                   </a>
                 </div>
 
@@ -185,7 +181,7 @@ export default function Connect() {
 
               {/* Email */}
               <a 
-                href="mailto:nessasim@hotmail.com"
+                href={`mailto:${siteConfig.contact.email}`}
                 className="inline-flex items-center justify-center w-full bg-white hover:bg-gray-100 text-gray-900 font-semibold py-3 px-6 rounded-lg transition-colors duration-200"
               >
                 <svg className="w-5 h-5 mr-3" fill="currentColor" viewBox="0 0 20 20">

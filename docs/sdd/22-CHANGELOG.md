@@ -1,5 +1,34 @@
 # 22 — Changelog
 
+## Version 1.5.14
+
+**Date:** 2026-09-11
+
+- Entidade Vernity Web: JSON-LD real na Home (`Organization` + `WebSite` + `ProfessionalService` com `@id` estáveis); schema removido de `metadata.other`
+- Open Graph: imagem institucional `/assets/images/og-image.png`; `siteName` Vernity Web
+- Sem alteração de Hero, copy comercial, canonical apex, rotas ou `sameAs` inventado
+
+## Version 1.5.13
+
+**Date:** 2026-09-10
+
+- Perfil Google Meu Negócio no rodapé (“Avaliações no Google”) e em `sameAs` do schema
+- Sem widget de avaliações e sem city page
+
+## Version 1.5.12
+
+**Date:** 2026-09-10
+
+- 404 em português, com volta à Home e à âncora `#solucoes` — sem criar `/servicos` nem city page
+- `noindex` em `/contato/sucesso/` e `/templates/a11yalt/`
+
+## Version 1.5.11
+
+**Date:** 2026-09-10
+
+- SEO: `areaServed` alinhado ao copy — Torres (NAP), Rio Grande do Sul e Brasil remoto
+- Meta description da Home igual ao alcance público; sem páginas de cidade
+
 ## Version 1.5.10
 
 **Date:** 2026-09-08

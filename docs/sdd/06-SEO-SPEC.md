@@ -25,7 +25,7 @@ SEO by Design. Beneficia **primeiro** o usuário. Sem keyword stuffing.
 
 - `src/app/seo.config.ts` e `src/views/homepage/seo.ts` existem (regras antigas descrevem dois níveis).
 - `siteConfig.seo` em `src/data/site.ts` (title/description/keywords atuais ainda no tom de desenvolvimento web / portfólio).
-- JSON-LD na homepage via `next/script`.
+- JSON-LD da entidade na homepage: grafo `Organization` (`#organization`) + `WebSite` (`#website`) + `ProfessionalService` (`#business`) em `<script type="application/ld+json">` (`src/lib/entity-schema.ts`). Sem `MarketingAgency`. Sem schema em `metadata.other`.
 - `layout.tsx` `lang="pt-BR"` (Etapa 03).
 - Keywords no config incluem tecnologias (React, Next.js, WordPress): substituir na implementação da IA — temas em [`24-INFORMATION-ARCHITECTURE.md`](24-INFORMATION-ARCHITECTURE.md) §G–H. Sem inventar volume de busca. [RESEARCH REQUIRED] serps da segunda onda de URLs.
 
@@ -36,9 +36,9 @@ SEO by Design. Beneficia **primeiro** o usuário. Sem keyword stuffing.
 - Schema.org: removidos certificações, avaliações e produto inexistentes; substituído por dados factuais.
 - Sitemap: removida rota inexistente `/faq`.
 
-Pendente: OG image real (`config.seo.ogImage` aponta para `/assets/images/og-image.jpg`, arquivo que **não existe** em `public/`), redirect `www` → apex, verificação no Search Console (**HUMAN ACTION REQUIRED**), revisão da `description` da homepage (lista longa de cidades, risco de keyword stuffing).
+OG image institucional: `/assets/images/og-image.png` (Open Graph e Twitter). Canonical permanece apex (`https://vernityweb.com.br`, ADR-015). Pendente: host de produção `www` vs apex (não alterar canonical automaticamente), verificação no Search Console (**HUMAN ACTION REQUIRED**). Description da Home alinhada ao alcance Torres/RS + Brasil, sem lista de cidades.
 
-Arquitetura de informação institucional: definida na Etapa 04A; ICP e aquisição SEO refinados na **04A.1** ([`24-INFORMATION-ARCHITECTURE.md`](24-INFORMATION-ARCHITECTURE.md)). Local SEO: NAP Torres/RS (real); alcance nacional **sem** páginas de cidade artificiais; páginas por profissão só após pesquisa. Clusters futuros: **RESEARCH REQUIRED**.
+Arquitetura de informação institucional: definida na Etapa 04A; ICP e aquisição SEO refinados na **04A.1** ([`24-INFORMATION-ARCHITECTURE.md`](24-INFORMATION-ARCHITECTURE.md)). Local SEO: NAP Torres/RS (real). `areaServed` no JSON-LD da Home: Torres, Rio Grande do Sul e Brasil — mesmo alcance do copy (“De Torres/RS, com projetos digitais para todo o Brasil”). Sem páginas de cidade artificiais; páginas por profissão só após pesquisa. Clusters futuros: **RESEARCH REQUIRED**.
 
 ## Projetos de cliente
 

@@ -20,7 +20,7 @@ export const config = {
     siteUrl: siteConfig.url,
     author: siteConfig.author,
     twitterHandle: '@vernityweb',
-    ogImage: '/assets/images/og-image.jpg'
+    ogImage: '/assets/images/og-image.png'
   },
 
   // Configurações de analytics

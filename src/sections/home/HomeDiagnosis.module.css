@@ -18,10 +18,15 @@
   }
 }
 
-.curve {
-  position: absolute;
-  inset: 0;
+.curveSlot {
+  height: 2.75rem;
   pointer-events: none;
+}
+
+.curve {
+  display: block;
+  width: 100%;
+  height: 2.75rem;
 }
 
 .path {
@@ -233,13 +238,14 @@
 
 .inner {
   position: relative;
-  padding-top: 4rem;
+  z-index: 1;
+  padding-top: 1.75rem;
   padding-bottom: 1rem;
 }
 
 @media (min-width: 768px) {
   .inner {
-    padding-top: 5.5rem;
+    padding-top: 2.25rem;
     padding-bottom: 2rem;
   }
 }

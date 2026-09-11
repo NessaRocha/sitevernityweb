@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { siteConfig } from '@/data/site';
 
 export function SimpleContactForm() {
   const [formData, setFormData] = useState({
@@ -167,10 +168,10 @@ export function SimpleContactForm() {
         <p className="text-sm text-gray-500">
           Ou entre em contato diretamente:{' '}
           <a 
-            href="mailto:nessasim@hotmail.com" 
+            href={`mailto:${siteConfig.contact.email}`} 
             className="text-red-600 hover:text-red-700 font-medium"
           >
-            nessasim@hotmail.com
+            {siteConfig.contact.email}
           </a>
         </p>
       </div>

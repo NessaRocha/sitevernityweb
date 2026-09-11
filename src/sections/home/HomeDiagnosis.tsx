@@ -18,16 +18,18 @@ export default function HomeDiagnosis() {
       className={styles.section}
     >
       <HomeReveal className={styles.reveal}>
-        <svg className={styles.curve} viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true">
-          <path
-            className={`${styles.path} home-motion`}
-            d="M80 48 C 280 48, 360 110, 620 96 S 980 36, 1180 72 S 1320 108, 1400 88"
-            fill="none"
-            stroke="#b91c1c"
-            strokeWidth="1.15"
-            pathLength={1}
-          />
-        </svg>
+        <div className={styles.curveSlot} aria-hidden="true">
+          <svg className={styles.curve} viewBox="0 0 1440 48" preserveAspectRatio="none">
+            <path
+              className={`${styles.path} home-motion`}
+              d="M0 22 C 240 10, 480 36, 720 20 S 1080 8, 1440 26"
+              fill="none"
+              stroke="#b91c1c"
+              strokeWidth="1.15"
+              pathLength={1}
+            />
+          </svg>
+        </div>
         <Container>
           <div className={styles.inner}>
             <ol className={styles.journey} aria-label="Percurso até o diagnóstico">
