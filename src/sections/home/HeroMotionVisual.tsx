@@ -1,34 +1,14 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
-import Image from "next/image";
+import { useEffect, useRef, type ReactNode } from "react";
 import styles from "./HomeHero.module.css";
 
-const HERO_IMAGE = "/assets/images/hero-motion.png";
+/** Quina da massa escura: sobe a aresta, vértice, dissipa à esquerda. */
 const LINE_D =
-  "M1536 856 C1450 832 1360 812 1260 787 C1160 762 1088 746 1028 732 C1008 726 1000 720 999 700 C998 560 999 280 999 12";
+  "M1004 798 C1002 640 1001 420 1000 156 C1000 104 992 76 930 70 C820 62 700 68 548 92";
 
-export default function HeroMotionVisual() {
+export default function HeroMotionVisual({ children }: { children: ReactNode }) {
   const visualRef = useRef<HTMLDivElement>(null);
-  const [showPhoto, setShowPhoto] = useState(true);
-
-  useEffect(() => {
-    const node = visualRef.current;
-    if (!node) return;
-
-    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reduce) {
-      node.dataset.state = "settled";
-      return;
-    }
-
-    node.dataset.state = "play";
-    const settle = window.setTimeout(() => {
-      node.dataset.state = "settled";
-    }, 2800);
-
-    return () => window.clearTimeout(settle);
-  }, []);
 
   useEffect(() => {
     const node = visualRef.current;
@@ -40,7 +20,6 @@ export default function HeroMotionVisual() {
     if (!fine || !desktop || reduce) return;
 
     const onMove = (event: PointerEvent) => {
-      if (node.dataset.state !== "settled") return;
       const box = node.getBoundingClientRect();
       const x = (event.clientX - box.left) / box.width - 0.5;
       const y = (event.clientY - box.top) / box.height - 0.5;
@@ -65,17 +44,7 @@ export default function HeroMotionVisual() {
     <div ref={visualRef} className={styles.visual} data-hero-visual>
       <div className={styles.frame}>
         <div className={`${styles.photoFallback} hero-motion`} aria-hidden="true" />
-        {showPhoto ? (
-          <Image
-            src={HERO_IMAGE}
-            alt=""
-            fill
-            priority
-            sizes="(max-width: 1023px) 100vw, 58vw"
-            className={`${styles.photo} hero-motion`}
-            onError={() => setShowPhoto(false)}
-          />
-        ) : null}
+        {children}
         <div className={`${styles.wake} hero-motion`} aria-hidden="true" />
         <svg
           className={styles.trace}
@@ -91,16 +60,48 @@ export default function HeroMotionVisual() {
               <stop offset="55%" stopColor="#e8b089" stopOpacity="0.16" />
               <stop offset="100%" stopColor="#110909" stopOpacity="0" />
             </radialGradient>
+            <linearGradient
+              id="hero-energy-fade"
+              gradientUnits="userSpaceOnUse"
+              x1="1000"
+              y1="80"
+              x2="540"
+              y2="92"
+            >
+              <stop offset="0" stopColor="#fff" stopOpacity="1" />
+              <stop offset="0.48" stopColor="#fff" stopOpacity="0.72" />
+              <stop offset="1" stopColor="#fff" stopOpacity="0" />
+            </linearGradient>
+            <mask id="hero-energy-mask" maskUnits="userSpaceOnUse">
+              <rect width="1536" height="1024" fill="url(#hero-energy-fade)" />
+            </mask>
           </defs>
-          <path className={`${styles.halo} hero-motion`} d={LINE_D} pathLength={1} />
-          <path className={`${styles.core} hero-motion`} d={LINE_D} pathLength={1} />
-          <circle
-            className={`${styles.spark} hero-motion`}
-            r="5"
-            cx="0"
-            cy="0"
-            style={{ offsetPath: `path('${LINE_D}')` }}
-          />
+          <g mask="url(#hero-energy-mask)">
+            <path
+              className={`${styles.halo} hero-motion`}
+              d={LINE_D}
+              pathLength={1000}
+            />
+            <path
+              className={`${styles.core} hero-motion`}
+              d={LINE_D}
+              pathLength={1000}
+            />
+            <circle
+              className={`${styles.sparkGlow} hero-motion`}
+              r="10"
+              cx="0"
+              cy="0"
+              style={{ offsetPath: `path('${LINE_D}')` }}
+            />
+            <circle
+              className={`${styles.spark} hero-motion`}
+              r="3.2"
+              cx="0"
+              cy="0"
+              style={{ offsetPath: `path('${LINE_D}')` }}
+            />
+          </g>
           <ellipse
             className={`${styles.opening} hero-motion`}
             cx="1256"

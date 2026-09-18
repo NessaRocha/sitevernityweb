@@ -7,7 +7,7 @@
 
 Transformar contato do site em **lead estruturado**, com origem conhecida, notificação confiável e dados portáveis — base para dashboard, CRM e automações futuras, sem CRM pago agora.
 
-Conversão principal do site: envio de formulário qualificado.
+Conversão principal do site: envio de formulário qualificado (especificação futura, ADR-017). **Paralelo (2026-09-14):** conversa comercial via `/agendar/` + Google Calendar Appointment Scheduling (ADR-022). Não substitui o pipeline de formulário; não duplica coleta de dados no Next.js.
 
 ## 2. Fluxo aprovado
 

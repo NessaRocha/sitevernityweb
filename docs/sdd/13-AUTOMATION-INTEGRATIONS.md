@@ -8,7 +8,8 @@
 
 Priorizar APIs oficiais. Sem intermediário sem necessidade documentada.
 
-- Google Calendar: integração oficial; Calendar e Google Cloud **do cliente**.
+- Google Calendar: integração oficial; Calendar e Google Cloud **do cliente** no produto de agenda do cliente.
+- Site institucional Vernity (ADR-022): Appointment Scheduling **da Vernity** via URL pública. Frontend não gerencia disponibilidade. n8n, se usado para WhatsApp depois, **não** entra neste repositório e **não** é exposto no frontend.
 - Meta/WhatsApp: infraestrutura oficial da empresa cliente quando aplicável.
 - Twilio: **não** padrão; só com justificativa.
 - n8n e similares: ferramenta de implementação, **não** requisito de produto.

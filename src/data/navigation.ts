@@ -2,33 +2,34 @@ import { vernityWhatsAppDiagnosticoUrl } from "@/data/site";
 
 export const navigationItems = [
   {
-    href: "#solucoes",
+    href: "/#solucoes",
     label: "Soluções",
     description: "Caminhos de solução por necessidade",
   },
   {
-    href: "#metodo",
+    href: "/#metodo",
     label: "Como trabalhamos",
     description: "Método Vernity",
   },
   {
-    href: "#diagnostico",
+    href: "/#diagnostico",
     label: "Contato",
     description: "Falar com a Vernity",
   },
 ];
 
 export const primaryCta = {
-  href: "#diagnostico",
+  href: "/#diagnostico",
   label: "Solicitar diagnóstico",
 };
 
 export const footerLinks = {
   quickLinks: [
-    { href: "#hero", label: "Início" },
-    { href: "#solucoes", label: "Soluções" },
-    { href: "#metodo", label: "Como trabalhamos" },
-    { href: "#diagnostico", label: "Contato" },
+    { href: "/#hero", label: "Início" },
+    { href: "/#solucoes", label: "Soluções" },
+    { href: "/#metodo", label: "Como trabalhamos" },
+    { href: "/#diagnostico", label: "Contato" },
+    { href: "/agendar/", label: "Agendar conversa" },
   ],
   social: [
     { platform: "Instagram", url: "https://www.instagram.com/vernityweb/", icon: "instagram" },

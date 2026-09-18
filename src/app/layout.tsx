@@ -51,8 +51,22 @@ export default function RootLayout({
   return (
     <html lang="pt-BR">
       <head>
-        <link rel="preload" href="/assets/icons/vernety_logo.webp" as="image" type="image/webp" />
-        <link rel="preload" href="/assets/icons/favicon.ico" as="image" />
+        <link
+          rel="preload"
+          href="/assets/images/hero-motion-960.webp"
+          as="image"
+          type="image/webp"
+          media="(max-width: 1023px)"
+          fetchPriority="high"
+        />
+        <link
+          rel="preload"
+          href="/assets/images/hero-motion.webp"
+          as="image"
+          type="image/webp"
+          media="(min-width: 1024px)"
+          fetchPriority="high"
+        />
         
         <meta name="theme-color" content="#180909" />
         <meta name="msapplication-TileColor" content="#180909" />

@@ -42,7 +42,6 @@ export default function Navigation() {
               width={40}
               height={40}
               className="h-10 w-auto"
-              priority
             />
             <span className="text-white font-semibold text-lg tracking-wide">
               Vernity Web

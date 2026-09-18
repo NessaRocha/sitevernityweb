@@ -15,6 +15,6 @@ Budgets numéricos: [TO BE DEFINED] após baseline em produção. Medição atua
 ## Confirmado (as-is)
 
 `src/lib/config.ts` `performance`: quality 85; formats webp/avif; sizes 640–1536; lazy threshold 0.1 / rootMargin 50px.  
-`layout.tsx`: preload de logo/hero/favicon; `display: "swap"` nas fontes; dns-prefetch/preconnect (inclui `api.leadconnectorhq.com` — third-party; impacto [TO BE ANALYZED]).
+`layout.tsx`: preload do LCP do hero (WebP, `media` mobile/desktop); `display: "swap"` nas fontes. Logo/favicon **não** são preloaded (não são LCP).
 
 Scripts de terceiros (GHL, analytics IDs vazios no config): cada um precisa de custo de performance + privacidade antes de ligar. Não ligar nesta etapa.

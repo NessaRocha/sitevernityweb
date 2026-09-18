@@ -1,5 +1,31 @@
 # 22 — Changelog
 
+## Version 1.5.17
+
+**Date:** 2026-09-14
+
+- Rota `/agendar/`: conversa comercial (30 min, Google Meet) com experiência Vernity ao redor da agenda pública do Google Calendar
+- CTAs: “Agendar conversa” no diagnóstico da Home e no rodapé; hierarquia do header preservada (“Solicitar diagnóstico”); removido o CTA “Enviar e-mail” do diagnóstico
+- Analytics preparado: `schedule_page_view` (se gtag existir), `scheduling_interest`, `schedule_google_open`, `whatsapp_from_schedule_click` — sem `schedule_completed` na abertura
+- Fallback: abrir a URL oficial do Google em nova aba; WhatsApp como canal imediato na página (sem FAB flutuante em `/agendar/`, para não cobrir os CTAs no mobile)
+- Acessibilidade: links externos nomeados, teclado/foco do sistema existente, um H1
+- Documentação: ADR-022; sitemap inclui `/agendar/`
+
+## Version 1.5.16
+
+**Date:** 2026-09-11
+
+- Performance mobile: LCP do hero deixa de ser PNG 1,5 MB via CSS+`next/image` unoptimized; passa a WebP responsivo (≈12 KB mobile / ≈29 KB desktop), preload com `media`, sem download duplicado
+- TBT: parallax do hero só no desktop; `HomeReveal` usa `useEffect` em vez de `useLayoutEffect`
+- Sem alteração de copy, CTAs, rotas ou identidade visual
+
+## Version 1.5.15
+
+**Date:** 2026-09-11
+
+- Hero: luz vermelha discreta na quina da composição (SVG existente, segmento em movimento, pausa, loop lento)
+- Sem alteração de imagem, copy, CTAs, header ou layout
+
 ## Version 1.5.14
 
 **Date:** 2026-09-11

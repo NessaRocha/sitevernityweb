@@ -23,7 +23,16 @@ Usar **somente** eventos aplicáveis.
 
 `click_whatsapp` · `click_phone` · `click_email` · `click_cta` · `start_form` · `submit_form` · `schedule_start` · `schedule_complete` · `appointment_confirmed` · `appointment_cancelled` · `appointment_rescheduled` · `appointment_attended` · `appointment_no_show`
 
-Eventos do site oficial Vernity (empresa): definidos na Etapa 04A — `click_cta`, `solution_interest`, `product_interest`, `click_whatsapp`, `start_form`, `submit_form`, `case_interaction`, `content_to_commercial`, `scheduling_interest`, `contact_conversion`. Detalhe e params: [`24-INFORMATION-ARCHITECTURE.md`](24-INFORMATION-ARCHITECTURE.md) §L. **Não implementados.**
+Eventos do site oficial Vernity (empresa): definidos na Etapa 04A — `click_cta`, `solution_interest`, `product_interest`, `click_whatsapp`, `start_form`, `submit_form`, `case_interaction`, `content_to_commercial`, `scheduling_interest`, `contact_conversion`. Detalhe e params: [`24-INFORMATION-ARCHITECTURE.md`](24-INFORMATION-ARCHITECTURE.md) §L.
+
+**Implementado no HTML (data-event / data-placement), sem GA4 ligado neste repo:**
+
+- `scheduling_interest` — CTA interno para `/agendar/` (diagnóstico, rodapé)
+- `schedule_google_open` — abertura da URL pública do Google Calendar
+- `whatsapp_from_schedule_click` — WhatsApp a partir de `/agendar/`
+- `schedule_page_view` — só se `gtag` já existir na página
+
+**Não disparar** `schedule_complete` / `schedule_completed` só porque a agenda abriu. Confirmação real: Google Calendar (e automação posterior, fora do frontend).
 
 Implementação atual `src/lib/services/analytics.ts` e pixels: [TO BE ANALYZED]. IDs no config podem estar vazios.
 

@@ -223,6 +223,7 @@ Canonical: `https://vernityweb.com.br` (ADR-015). slugs em pt-BR, kebab-case, es
 | URL | Purpose | Search intent | Primary keyword theme | Conversion | Related products | Internal linking |
 | --- | --- | --- | --- | --- | --- | --- |
 | `/` | Aquisição e entendimento | Comercial genérico + marca | Vernity / soluções digitais para o negócio (sem stuffing de cidades) | Diagnóstico / conversa | Diagnóstico; Presence em destaque implícito | Hub para `/solucoes`, `/como-trabalhamos`, `/contato` |
+| `/agendar/` | Conversão (reunião comercial) | Transacional / “reservar conversa” | Não compete com keyword comercial da Home | Google Calendar Appointment Scheduling (ADR-022) | Diagnóstico (conversa inicial) | Distinta de produto `/solucoes/agendamento` (não publicado) |
 | `/solucoes` | Descoberta por necessidade | Comercial “o que vocês fazem” | soluções digitais / presença digital (tema, não keyword stuffing) | Interesse → `/contato` com `need` | Todos, agrupados | Pai temático; desce só para filhas publicadas |
 | `/contato` | Conversão principal | Transacional / “falar com” | contato Vernity / diagnóstico digital | `submit_form` | `diagnostic` + mapeamento §K | Folha; recebe CTAs do site |
 | `/como-trabalhamos` | Confiança e método | Comercial + informacional | como funciona / contas no seu nome | Diagnóstico | Todos | Liga Home ↔ soluções ↔ contato |
@@ -366,7 +367,10 @@ Eventos aplicáveis (nomes; **não implementar agora**):
 | `submit_form` | Envio válido | `page`, `need_id`, `productInterest` |
 | `case_interaction` | Abrir case / CTA do case | `case_id` |
 | `content_to_commercial` | Do artigo para `/solucoes` ou `/contato` | `from_slug` |
-| `scheduling_interest` | Engajamento em agendamento (página ou bloco) | `product_id` (`agenda` / `agenda-plus`) |
+| `scheduling_interest` | Engajamento rumo à conversa agendada da Vernity (`/agendar/`) | `placement` (`home_end`, `footer`). Não usar `product_id` de agenda de cliente. |
+| `schedule_google_open` | Abertura da URL pública do Google Calendar | `placement` (`schedule_page`, `schedule_page_fallback`) |
+| `whatsapp_from_schedule_click` | WhatsApp a partir de `/agendar/` | `placement=schedule_page` |
+| `schedule_page_view` | View de `/agendar/` se gtag existir | `page_path` |
 | `contact_conversion` | Alias de negócio: form **ou** WhatsApp marcado como conversão | `channel` (`form`, `whatsapp`) |
 
 Não disparar os 13 ids como eventos separados. Não usar eventos de agenda de **cliente** (`appointment_attended` etc.) no site da Vernity.

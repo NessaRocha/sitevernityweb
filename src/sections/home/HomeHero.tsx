@@ -1,5 +1,6 @@
 import Container from "@/components/ui/Container";
 import CtaLink from "@/components/ui/CtaLink";
+import HeroLcpPhoto from "@/sections/home/HeroLcpPhoto";
 import HeroMotionVisual from "@/sections/home/HeroMotionVisual";
 import { homepageContent } from "@/views/homepage/data";
 import styles from "./HomeHero.module.css";
@@ -46,7 +47,9 @@ export default function HomeHero() {
               </CtaLink>
             </div>
           </div>
-          <HeroMotionVisual />
+          <HeroMotionVisual>
+            <HeroLcpPhoto />
+          </HeroMotionVisual>
         </div>
       </Container>
     </section>

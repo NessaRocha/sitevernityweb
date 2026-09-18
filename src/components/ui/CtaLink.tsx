@@ -1,15 +1,23 @@
 import { ReactNode } from "react";
 
+type CtaEventName =
+  | "click_cta"
+  | "click_whatsapp"
+  | "scheduling_interest"
+  | "schedule_google_open"
+  | "whatsapp_from_schedule_click";
+
 interface CtaLinkProps {
   href: string;
   children: ReactNode;
   variant?: "primary" | "secondary";
   placement: string;
-  eventName?: "click_cta" | "click_whatsapp";
+  eventName?: CtaEventName;
   needId?: string;
   journeyId?: string;
   className?: string;
   external?: boolean;
+  ariaLabel?: string;
 }
 
 export default function CtaLink({
@@ -22,6 +30,7 @@ export default function CtaLink({
   journeyId,
   className = "",
   external = false,
+  ariaLabel,
 }: CtaLinkProps) {
   const base =
     "inline-flex items-center justify-center min-h-11 px-6 py-3 text-base font-semibold rounded-md vernity-focus transition-colors";
@@ -38,6 +47,7 @@ export default function CtaLink({
       data-placement={placement}
       data-need={needId}
       data-journey={journeyId}
+      aria-label={ariaLabel}
       {...(external
         ? { target: "_blank", rel: "noopener noreferrer" }
         : undefined)}

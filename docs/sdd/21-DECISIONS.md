@@ -334,5 +334,28 @@ Regras que acompanham a decisão:
 
 **Consequences:** Home continua transversal (04B não reescrita nesta etapa). Catálogo ADR-020 intacto. Nenhuma página, keyword ou volume aprovados aqui.
 
-**Status do refino:** ACCEPTED (2026-09-04)
+**Status:** ACCEPTED (2026-09-04)
+
+---
+
+## ADR-022 — Conversa inicial via Google Calendar Appointment Scheduling (site próprio)
+
+**Context:** O site institucional precisa de uma jornada profissional para reservar conversa comercial (30 min, Google Meet), sem duplicar calendário no Next.js e sem expor automação (n8n / WhatsApp) no frontend. ADR-007 descreve scheduling **de cliente** no Core; esta decisão cobre a **agenda comercial da Vernity** no site próprio.
+
+**Decision:**
+
+1. Rota `/agendar/` é página de conversão Vernity (experiência, copy, mensuração). Não é página de produto `/solucoes/agendamento`.
+2. **Fonte de verdade de disponibilidade, formulário, confirmação e Google Meet:** Google Calendar Appointment Scheduling (URL pública já configurada: “Conversa inicial | Vernity Web”).
+3. Frontend **não** gerencia slots, não coleta nome/e-mail/telefone e não implementa calendário próprio.
+4. Integração no site: CTA Vernity que abre a URL oficial em nova aba. Sem iframe, sem widget azul do Google como CTA principal, sem script global no layout.
+5. n8n e WhatsApp de confirmação/lembrete ficam **fora deste repositório**. O site não conhece webhook, OAuth nem secrets.
+6. WhatsApp no site permanece canal de contato imediato; a agenda é intenção de reunião.
+
+**Reason:** Sincronização nativa, Meet incluso, menor manutenção, sem duplicar dados de reserva no frontend.
+
+**Consequences:** Conversão Level 2 da reserva só é confiável depois (Calendar → automação). Não disparar `schedule_completed` só porque a agenda abriu. Sem schema Appointment inventado.
+
+**Status:** ACCEPTED (2026-09-14)
+
+---
 

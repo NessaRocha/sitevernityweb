@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import CtaLink from "@/components/ui/CtaLink";
 import { homepageContent } from "@/views/homepage/data";
+import { SCHEDULE_PATH } from "@/data/scheduling";
 import { siteConfig } from "@/data/site";
 import {
   diagnosticoMessage,
@@ -14,7 +15,7 @@ import {
 
 export default function DiagnosisActions() {
   const { needs } = homepageContent.solutions;
-  const { primaryCta, secondaryCta } = homepageContent.diagnosis;
+  const { primaryCta } = homepageContent.diagnosis;
   const [needId, setNeedId] = useState<NeedInterestId | null>(null);
 
   useEffect(() => {
@@ -53,13 +54,14 @@ export default function DiagnosisActions() {
           {primaryCta.label}
         </CtaLink>
         <CtaLink
-          href={secondaryCta.href}
+          href={SCHEDULE_PATH}
           variant="secondary"
-          placement={secondaryCta.placement}
+          placement="home_end"
+          eventName="scheduling_interest"
           needId={needId ?? undefined}
           className="w-full sm:w-auto min-h-11 px-5 text-sm font-medium text-zinc-300 border-white/15"
         >
-          {secondaryCta.label}
+          Agendar conversa
         </CtaLink>
       </div>
     </div>

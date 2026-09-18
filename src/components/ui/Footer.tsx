@@ -51,7 +51,16 @@ export default function Footer() {
             <ul>
               {footerLinks.quickLinks.map((link) => (
                 <li key={link.href}>
-                  <a href={link.href} className={`${styles.link} vernity-focus`}>
+                  <a
+                    href={link.href}
+                    className={`${styles.link} vernity-focus`}
+                    {...(link.href === "/agendar/"
+                      ? {
+                          "data-event": "scheduling_interest",
+                          "data-placement": "footer",
+                        }
+                      : {})}
+                  >
                     {link.label}
                   </a>
                 </li>

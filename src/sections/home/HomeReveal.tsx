@@ -1,7 +1,7 @@
 "use client";
 
 import {
-  useLayoutEffect,
+  useEffect,
   useRef,
   type ElementType,
   type ReactNode,
@@ -18,7 +18,7 @@ export default function HomeReveal({
 }) {
   const ref = useRef<HTMLElement | null>(null);
 
-  useLayoutEffect(() => {
+  useEffect(() => {
     const el = ref.current;
     if (!el) return;
 
