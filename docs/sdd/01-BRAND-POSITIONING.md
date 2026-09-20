@@ -46,6 +46,4 @@ Catálogo: [`products/PRODUCT-CATALOG.md`](products/PRODUCT-CATALOG.md) (ADR-020
 
 ## Identidade visual
 
-Tokens, paleta, tipografia e logo oficiais para a fase empresa: [TO BE ANALYZED] no CSS/tema atuais; [TO BE DEFINED] se o sistema de marca muda com o reposicionamento.
-
-Não tratar personalização de cliente como “troca de cores”.
+Identidade visual: paleta preta/vermelha, Geist, logo em `/assets/icons/vernity_logo.webp`. Tokens no CSS da Home (Etapa 04B/04C). Personalização de cliente não é só troca de cores.

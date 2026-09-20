@@ -60,11 +60,18 @@
     background 0.28s ease;
 }
 
-.link:hover,
 .link:focus-visible {
   transform: translateY(-1px);
   border-color: rgba(185, 28, 28, 0.55);
   background: #1a1010;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .link:hover {
+    transform: translateY(-1px);
+    border-color: rgba(185, 28, 28, 0.55);
+    background: #1a1010;
+  }
 }
 
 .find .link {
@@ -82,9 +89,10 @@
 
 .meaning {
   color: #d4d4d8;
-  font-size: 0.88rem;
-  line-height: 1.55;
+  font-size: 0.9rem;
+  line-height: 1.6;
   margin: 0;
+  max-width: 36rem;
 }
 
 .stage {

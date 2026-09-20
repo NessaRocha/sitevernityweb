@@ -13,7 +13,7 @@ const cuts = [
 ];
 
 export default function HomeProblems() {
-  const { eyebrow, title, intro, items } = homepageContent.problems;
+  const { eyebrow, title, intro, items, close } = homepageContent.problems;
 
   return (
     <Section
@@ -25,7 +25,7 @@ export default function HomeProblems() {
       layout="split"
       className="bg-[#140a0a]"
     >
-      <ul className="grid gap-x-8 gap-y-5 sm:grid-cols-2">
+      <ul className="grid gap-x-8 gap-y-5 md:grid-cols-2">
         {items.map((item, index) => (
           <HomeReveal
             as="li"
@@ -46,6 +46,11 @@ export default function HomeProblems() {
           </HomeReveal>
         ))}
       </ul>
+      <HomeReveal>
+        <p className="mt-8 text-base md:text-lg text-white font-medium leading-relaxed">
+          {close}
+        </p>
+      </HomeReveal>
     </Section>
   );
 }

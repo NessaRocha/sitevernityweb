@@ -26,28 +26,30 @@ Mínimo necessário. Dados sensíveis: atenção extra (ex.: saúde em projetos 
 
 GA4 / GTM / Meta Pixel IDs no config via env (`NEXT_PUBLIC_*`) — ligar implica cookies e, em muitos casos, consentimento. Não implementar nesta etapa.
 
-## Mapa de dados pessoais (levantado em 2026-09-03)
+## Mapa de dados pessoais (atualizado na Etapa 19, 2026-09-18)
 
 | Fluxo | Dados | Finalidade | Destino | Terceiros | Retenção |
 | --- | --- | --- | --- | --- | --- |
-| Formulário de contato (`SimpleContactForm` → `POST /api/contact`) | nome, e-mail, mensagem | responder contato comercial | função serverless legada | Google Sheets, SendGrid (código legado) | **desconhecida** |
-| Função legada de contato | acrescenta **IP** e timestamp | não declarada ao titular | planilha e e-mail | idem | **desconhecida** |
+| Formulário `/contato/` | nome, negócio, canal, problema, aceite + horário ISO no texto | responder contato comercial | WhatsApp (`wa.me`); **sem** POST ao servidor | Meta | conversa no WhatsApp (fora do site) |
+| Necessidade da Home | id `needInterest` | continuar o assunto no diagnóstico/contato | `sessionStorage` + query `need` | nenhum | sessão do navegador |
+| Função legada `api/contact` / Netlify | nome, e-mail, mensagem, IP | legado; **não** está no fluxo público | planilha / e-mail (código morto) | Google Sheets, SendGrid | **desconhecida**; não usar |
 | Cliques em WhatsApp (`wa.me`) | telefone/conversa no app | contato direto | Meta/WhatsApp | Meta | fora do controle do site |
-| `mailto:` e `tel:` | e-mail/telefone do visitante ao iniciar contato | contato direto | cliente de e-mail/telefone do usuário | nenhum | n/a |
-| Analytics (`analytics.ts`) | pageview/eventos, cookies GA e Pixel | mensuração | GA4 / Meta | Google, Meta | **inativo hoje** (IDs vazios; `initialize()` não é chamado) |
-| Iframe GoHighLevel | dados do formulário do CRM | captura de lead | LeadConnector | GoHighLevel | não usado na home (componente legado; `preconnect` ainda no `layout.tsx`) |
-| `localStorage` (hook `useLocalStorage`) | preferências | UX | navegador do usuário | nenhum | local |
+| `mailto:` | e-mail do visitante ao iniciar contato | contato direto | cliente de e-mail do usuário | nenhum | n/a |
+| Agenda `/agendar/` | o que a pessoa preenche no Google | marcar conversa | Google Calendar | Google | política do Google |
+| Analytics (`analytics.ts`) | pageview/eventos, cookies GA e Pixel | mensuração | GA4 / Meta | Google, Meta | **inativo** (`initialize()` não é chamado) |
+| Iframe GoHighLevel | CRM | captura de lead | LeadConnector | GoHighLevel | componente legado; **não** usado nas páginas públicas |
+| `useLocalStorage` | preferências (tema etc.) | UX | navegador | nenhum | **não** usado nas páginas públicas atuais |
 
-Cookies próprios de tracking: **nenhum ativo hoje**. Por isso **não** foi criado banner de cookies nesta etapa — seria consentimento para algo que não existe.
+Cookies próprios de tracking: **nenhum ativo**. Banner de cookies: **não** (ADR-025).
 
-## Gaps de privacidade (bloqueiam publicação de política)
+## Gaps de privacidade
 
-1. Página pública de política de privacidade: **não existe**.
-2. Consentimento no formulário: **não existe** (nem checkbox, nem link).
-3. Coleta de IP no servidor sem finalidade declarada nem retenção.
-4. Destino dos leads é e-mail e planilha pessoais — ver [`23-LEAD-CAPTURE.md`](23-LEAD-CAPTURE.md).
-5. Base legal, prazo de retenção, encarregado/canal do titular: [TO BE DEFINED] com decisão humana; não inventar texto jurídico.
-6. Se GA4/Pixel forem ligados, reavaliar consentimento **antes** do deploy.
+1. Página pública `/privacidade/`: **publicada** (Etapa 19). Texto descreve o site atual; não substitui parecer jurídico.
+2. Consentimento no formulário: **checkbox + link** (não pré-marcado); aceite e horário vão no texto do WhatsApp — não há persistência `consentPrivacy` em banco (não há banco).
+3. Coleta de IP no servidor do formulário: **não ocorre** no fluxo público (export estático). Hospedagem pode ter logs técnicos (declarado na política).
+4. Destino dos leads públicos: WhatsApp, não planilha. Pipeline 23-LEAD-CAPTURE permanece pendente.
+5. Base legal nomeada, prazo de retenção em sistema próprio, CNPJ, encarregado: **ainda [TO BE DEFINED]**; a política não inventa esses campos.
+6. Se GA4/Pixel forem ligados, reavaliar consentimento e esta página **antes** do deploy.
 
 ## Achados de segurança (2026-09-03)
 

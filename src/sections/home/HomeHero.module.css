@@ -45,7 +45,6 @@
 
 .line {
   display: block;
-  white-space: nowrap;
 }
 
 .accent {
@@ -55,10 +54,14 @@
 
 .support {
   margin: 1.15rem 0 0;
-  max-width: 28rem;
+  max-width: 32rem;
   color: #d4d4d8;
   font-size: 1rem;
   line-height: 1.6;
+}
+
+.support p + p {
+  margin-top: 0.75rem;
 }
 
 .actions {
@@ -356,6 +359,10 @@
 }
 
 @media (min-width: 640px) {
+  .line {
+    white-space: nowrap;
+  }
+
   .actions {
     flex-direction: row;
     align-items: center;
@@ -385,7 +392,7 @@
   }
 
   .support {
-    max-width: 26rem;
+    max-width: 30rem;
     font-size: 1.05rem;
   }
 

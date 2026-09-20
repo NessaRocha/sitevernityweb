@@ -36,6 +36,7 @@
 
 html {
   scroll-padding-top: 4.5rem;
+  overflow-x: clip;
 }
 
 body {
@@ -48,9 +49,25 @@ body {
   padding-block: var(--section-y);
 }
 
-.vernity-focus:focus-visible {
+.vernity-focus:focus-visible,
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible,
+[tabindex]:focus-visible {
   outline: 2px solid #f87171;
   outline-offset: 3px;
+}
+
+#conteudo:focus {
+  outline: none;
+}
+
+#conteudo:focus-visible {
+  outline: 2px solid #f87171;
+  outline-offset: 4px;
 }
 
 details summary::-webkit-details-marker {
@@ -198,11 +215,8 @@ link[rel="apple-touch-icon"] {
   border: 0;
 }
 
-/* Prevenir apenas animações não intencionais - PERMITIR transições CSS */
+/* Bloquear animações acidentais; transições ficam nos componentes */
 *:not(.banner-render-fade):not(.banner-render-zoom):not(.animate-fade-in-up):not(.animate-slide-in-left):not(.animate-slide-in-right):not(.hero-enter):not(.hero-motion):not(.home-motion) {
-  /* Permitir transições CSS normais */
-  transition: all 0.3s ease-out;
-  /* Bloquear apenas animações não intencionais */
   animation-duration: 0s;
   animation-delay: 0s;
 }
@@ -227,38 +241,18 @@ link[rel="apple-touch-icon"] {
   animation-fill-mode: forwards;
 }
 
-/* Permitir transições em elementos interativos */
 button,
 a,
 [role="button"],
-[role="menuitem"],
-[tabindex] {
-  transition: all 0.3s ease-out;
-  transform: translate3d(0, 0, 0);
+[role="menuitem"] {
+  transition:
+    color 0.2s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    opacity 0.2s ease;
 }
 
-/* Permitir transições em cards e elementos com hover */
-.group:hover,
-.hover\:scale-105:hover,
-.hover\:translate-x-1:hover,
-.hover\:bg-black\/80:hover,
-.hover\:shadow-2xl:hover,
-.hover\:border:hover {
-  transition: all 0.3s ease-out;
-}
-
-/* Permitir transições em estados active e focus */
-.active\:scale-105:active,
-.active\:translate-x-1:active,
-.active\:bg-gray-600:active,
-.active\:text-white:active,
-.focus\:scale-105:focus,
-.focus\:bg-gray-600:focus,
-.focus\:text-white:focus {
-  transition: all 0.3s ease-out;
-}
-
-/* Media query para dispositivos touch - forçar hover em mobile */
+/* Media query para dispositivos touch - sem hover “grudado” nem scale em .group */
 @media (hover: none) and (pointer: coarse) {
   .group:hover,
   .hover\:scale-105:hover,
@@ -266,23 +260,7 @@ a,
   .hover\:bg-black\/80:hover,
   .hover\:shadow-2xl:hover,
   .hover\:border:hover {
-    transition: all 0.3s ease-out;
-  }
-  
-  /* Forçar hover em cards de serviços */
-  .group:active,
-  .group:focus {
-    transform: scale(1.05);
-    background-color: rgba(0, 0, 0, 0.8);
-    box-shadow: 0 25px 50px -12px rgba(239, 68, 68, 0.2);
-    border: 1px solid rgba(239, 68, 68, 0.3);
-    border-radius: 0;
-  }
-  
-  /* Forçar hover em ícones */
-  .group:active .group-hover\:scale-125,
-  .group:focus .group-hover\:scale-125 {
-    transform: scale(1.25);
+    transition: none;
   }
 }
 
@@ -386,7 +364,11 @@ a,
   }
 
   .banner-render-fade,
-  .banner-render-zoom {
+  .banner-render-zoom,
+  .hero-enter,
+  .animate-fade-in-up,
+  .animate-slide-in-left,
+  .animate-slide-in-right {
     opacity: 1;
   }
 }

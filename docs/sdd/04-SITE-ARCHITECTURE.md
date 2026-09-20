@@ -4,28 +4,31 @@
 
 ## Estado confirmado (as-is, após Etapa 04B)
 
-App Next.js (App Router). Homepage comercial em `src/app/page.tsx`:
+Homepage comercial em `src/app/page.tsx` (ordem vigente, ADR-023):
 
-1. `#hero` — posicionamento
+1. `#hero` — posicionamento (Hero Motion aprovado)
 2. `#problemas`
-3. `#para-quem`
-4. `#pilares` — Encontrar / Converter / Automatizar / Medir / Evoluir
-5. `#solucoes` — tipos + necessidades
-6. `#mensuracao`
-7. `#prova`
-8. `#metodo`
-9. `#diagnostico`
+3. `#solucoes` — o que a Vernity faz (cinco ofertas em linguagem comum)
+4. `#conjunto` — como as peças podem trabalhar juntas (exemplo, não pacote obrigatório)
+5. `#pilares` — Encontrar / Converter / Automatizar / Medir / Evoluir
+6. `#para-quem`
+7. `#projetos` — prova com cases autorizados (também em `/projetos/`)
+8. `#comecar` — começar pelo problema, sem jargão
+9. `#metodo`
+10. `#o-projeto-e-seu`
+11. `#mensuracao` — visitas, origem, páginas, contato (sem receita)
+12. `#diagnostico`
 
-Navegação MVP por **âncoras na Home**. Rotas `/solucoes`, `/como-trabalhamos`, `/contato` ainda não existem.
+Navegação MVP: âncoras na Home + `/agendar/`, `/projetos/`, `/como-trabalhamos/`, `/sites/`, `/presenca-no-google/`, `/automacao/`, `/integracoes/`, `/mensuracao/`, `/contato/`, `/privacidade/` (ADR-024, ADR-025). Rota `/solucoes` ainda não existe.
 
-Outras rotas: `/agendar/` (conversão comercial — Google Calendar Appointment Scheduling), `/contato/sucesso/`, `/templates/a11yalt/` (fora da navegação comercial).
+Outras rotas: `/agendar/` (conversão comercial — Google Calendar Appointment Scheduling), `/projetos/` (cases autorizados), `/como-trabalhamos/` (método), `/sites/` (sites que trabalham pelo negócio), `/presenca-no-google/` (presença no Google / SEO em linguagem de uso), `/automacao/` (rotina automática, sem vender ferramenta), `/integracoes/` (ferramentas conectadas, sem catálogo de API), `/mensuracao/` (acompanhamento sem tratar visita como venda), `/contato/` (formulário curto → WhatsApp; aceite da política), `/privacidade/` (política honesta do site atual), `/contato/sucesso/`, `/templates/a11yalt/` (fora da navegação comercial).
 
 Outras rotas confirmadas no glob: `src/app/agendar/page.tsx`, `src/app/contato/sucesso/page.tsx`, templates `a11yalt`. Mapa completo de rotas: [TO BE ANALYZED].
 
 SEO: `src/app/seo.config.ts`, `src/views/homepage/seo.ts`, `src/data/site.ts`, JSON-LD em `src/lib/entity-schema.ts`.  
 `layout.tsx`: `lang` corrigido para `pt-BR` na Etapa 03 (conteúdo é PT-BR).
 
-Rotas reais: `/`, `/agendar/`, `/contato/sucesso/`, `/templates/a11yalt/`. O `sitemap.xml` listava `/faq` (rota inexistente) — removido na Etapa 03. `/agendar/` entrou no sitemap (2026-09-14). A permanência pública de `/templates/a11yalt/` (conteúdo legado em inglês sobre ADA) é decisão humana pendente; a URL saiu do sitemap; a rota existe com `noindex`. 404 custom (`src/app/not-found.tsx`) em PT-BR; `/servicos` e city pages continuam inexistentes.
+Rotas reais: `/`, `/agendar/`, `/projetos/`, `/como-trabalhamos/`, `/sites/`, `/presenca-no-google/`, `/automacao/`, `/integracoes/`, `/mensuracao/`, `/contato/`, `/privacidade/`, `/contato/sucesso/`, `/templates/a11yalt/`. O `sitemap.xml` listava `/faq` (rota inexistente) — removido na Etapa 03. `/agendar/` entrou no sitemap (2026-09-14). `/projetos/` e `/como-trabalhamos/` entraram no sitemap (2026-09-17). `/sites/`, `/presenca-no-google/`, `/automacao/`, `/integracoes/`, `/mensuracao/` e `/contato/` entraram no sitemap (2026-09-18). `/privacidade/` entrou no sitemap na Etapa 19. Sem `/termos` (ADR-025). A permanência pública de `/templates/a11yalt/` (conteúdo legado em inglês sobre ADA) é decisão humana pendente; a URL saiu do sitemap; a rota existe com `noindex`. 404 custom (`src/app/not-found.tsx`) em PT-BR; `/servicos` e city pages continuam inexistentes.
 
 Organização pretendida pelas regras legadas: `src/views`, `src/sections`, `src/components/ui`. Caminhos nas regras antigas citam `landingpage/src/...` — [TO BE ANALYZED] se ainda batem com a raiz atual.
 

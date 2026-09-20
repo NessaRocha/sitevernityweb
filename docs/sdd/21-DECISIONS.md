@@ -359,3 +359,89 @@ Regras que acompanham a decisão:
 
 ---
 
+## ADR-023 — Narrativa da Home (refatoração estratégica, Etapa 2)
+
+**Context:** A Home concentrava posicionamento, ICP, pilares e conversão numa ordem em que “para quem” e os pilares vinham antes de explicar o que a Vernity faz. A refatoração estratégica aprovou uma narrativa única, sem publicar ainda as 12 rotas previstas e sem ligar GA4.
+
+**Decision:**
+
+1. Ordem da Home: Hero → problemas → o que a Vernity faz → como as peças se conectam → pilares → para quem → prova (sem cases inventados) → começar sem jargão → como trabalhamos → o projeto é seu → acompanhamento → CTA.
+2. Hero Motion, identidade preto/vermelho e CTAs do Hero **não** mudam nesta etapa (Etapa 3).
+3. Sem páginas novas (`/sites`, `/contato`, etc.). Âncoras `#solucoes`, `#metodo`, `#diagnostico` permanecem.
+4. Prova pública sem números, clientes ou depoimentos inventados.
+5. Acompanhamento em linguagem comum (visitas, origem, páginas, contato). Sem tratar acesso como venda. Sem GA4/Pixel nesta etapa.
+6. URLs da lista de até 12 páginas = etapas seguintes, só com conteúdo suficiente.
+
+**Reason:** O visitante precisa entender o que a empresa faz antes de se ver no ICP ou no método.
+
+**Status:** ACCEPTED (2026-09-17)
+
+---
+
+## ADR-024 — URLs comerciais da refatoração (`/sites` em vez de hub `/solucoes`)
+
+**Context:** A Etapa 04A (ADR-021) especificou um hub `/solucoes` e filhas de produto. A refatoração estratégica aprovada em 2026-09-17 define páginas comerciais enxutas por intenção: `/sites`, `/presenca-no-google`, `/automacao`, `/integracoes`, `/mensuracao`. A Etapa 13 cria a primeira dessas rotas.
+
+**Decision:**
+
+1. Publicar `/sites/` como página comercial de sites (benefício primeiro; sem lista técnica; sem SKU).
+2. Não criar `/solucoes` nesta etapa. O hub da 04A fica suspenso até decisão humana se as cinco páginas comerciais o substituem.
+3. Demais URLs comerciais só nas etapas 14–17, com conteúdo próprio (sem thin content). `/presenca-no-google/` publicada na Etapa 14. `/automacao/` publicada na Etapa 15. `/integracoes/` publicada na Etapa 16. `/mensuracao/` publicada na Etapa 17. `/contato/` publicada na Etapa 18 (formulário → WhatsApp; POST de lead da 23-LEAD-CAPTURE permanece pendente por `output: export`). `/privacidade/` publicada na Etapa 19 (ADR-025).
+
+**Reason:** Intenção distinta por URL, alinhada ao plano aprovado; evita duplicar um índice vazio.
+
+**Status:** ACCEPTED (2026-09-18)
+
+---
+
+## ADR-025 — Política de privacidade pública; sem termos nem banner de cookies nesta etapa
+
+**Context:** A IA (ADR-021) exige `/privacidade` antes de opt-in público. `/termos` só se houver contratação pelo site. Cookies de tracking estão desligados. O formulário de `/contato/` envia pelo WhatsApp (Etapa 18).
+
+**Decision:**
+
+1. Publicar `/privacidade/` descrevendo o fluxo real (WhatsApp, Google Calendar, hospedagem, `needInterest` na sessão). Sem inventar CNPJ, base legal nomeada, DPO ou prazo de arquivo em sistema inexistente.
+2. Não criar `/termos`: contrato não fecha neste site.
+3. Não criar banner nem página só de cookies: não há cookie de medição/publicidade da Vernity.
+4. Checkbox de aceite no formulário, não pré-marcado, com link para a política. Aceite e horário seguem no texto do WhatsApp.
+
+**Reason:** Cumprir transparência sem fingir conformidade jurídica completa nem pedir consentimento para rastreamento que não existe.
+
+**Status:** ACCEPTED (2026-09-18)
+
+---
+
+## ADR-026 — Sem biblioteca `/conteudo` até haver estoque
+
+**Context:** A IA (ADR-021) só autoriza `/conteudo` com ≥4 artigos úteis prontos. A Etapa 23 da refatoração pede conteúdo futuro. Publicar índice vazio ou “em breve” cria thin content.
+
+**Decision:**
+
+1. Não criar rota `/conteudo` nem posts nesta etapa.
+2. Guardar a fila editorial em [`25-CONTENT-BACKLOG.md`](25-CONTENT-BACKLOG.md).
+3. Publicar biblioteca só com pedido explícito + quatro textos prontos, cada um ligado a uma URL comercial já no ar.
+
+**Reason:** SEO e entrega: benefício ao leitor, não quantidade de URLs.
+
+**Status:** SUPERSEDED IN PART (2026-09-18) — a proibição de índice vazio permanece; a biblioteca foi autorizada com 12 artigos em ADR-027.
+
+---
+
+## ADR-027 — Biblioteca `/conteudo` com 12 artigos; `/blog` não é canônico
+
+**Context:** ADR-026 impedia `/conteudo` sem estoque. O plano editorial com 12 artigos completos foi autorizado para implementação local. O plano citava `/blog`; a spec vigente e o pedido de implementação fixam `/conteudo`.
+
+**Decision:**
+
+1. Rota oficial: `/conteudo/` (índice) e `/conteudo/[slug]/` (artigos). Canonical absoluto nesse caminho. Breadcrumb: Conteúdo.
+2. `/blog` e `/blog/[slug]` não são indexáveis; redirecionam em caráter permanente para `/conteudo` equivalente (compatibilidade; o site nunca publicou `/blog`).
+3. Sitemap lista só `/conteudo` e os 12 artigos. Sem `/blog` no sitemap.
+4. Textos públicos vêm do plano editorial, sem substituir artigo por resumo e sem preço fixo.
+5. Deploy, Vercel produção, merge e push para branch protegida **não** fazem parte desta decisão. Publicação externa só com aprovação explícita após revisão no localhost.
+
+**Reason:** Cumprir o estoque mínimo da IA (≥4) com pedido explícito; evitar conteúdo duplicado; preservar a URL já especificada no SDD.
+
+**Status:** ACCEPTED (2026-09-18) — implementação local autorizada; deploy pendente.
+
+---
+

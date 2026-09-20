@@ -7,12 +7,17 @@ export const navigationItems = [
     description: "Caminhos de solução por necessidade",
   },
   {
-    href: "/#metodo",
+    href: "/como-trabalhamos/",
     label: "Como trabalhamos",
     description: "Método Vernity",
   },
   {
-    href: "/#diagnostico",
+    href: "/conteudo/",
+    label: "Conteúdo",
+    description: "Artigos da Vernity Web",
+  },
+  {
+    href: "/contato/",
     label: "Contato",
     description: "Falar com a Vernity",
   },
@@ -20,16 +25,24 @@ export const navigationItems = [
 
 export const primaryCta = {
   href: "/#diagnostico",
-  label: "Solicitar diagnóstico",
+  label: "Quero melhorar meu negócio",
 };
 
 export const footerLinks = {
   quickLinks: [
     { href: "/#hero", label: "Início" },
     { href: "/#solucoes", label: "Soluções" },
-    { href: "/#metodo", label: "Como trabalhamos" },
-    { href: "/#diagnostico", label: "Contato" },
+    { href: "/sites/", label: "Sites" },
+    { href: "/presenca-no-google/", label: "Presença no Google" },
+    { href: "/automacao/", label: "Automação" },
+    { href: "/integracoes/", label: "Ferramentas conectadas" },
+    { href: "/mensuracao/", label: "Acompanhamento" },
+    { href: "/projetos/", label: "Projetos" },
+    { href: "/conteudo/", label: "Conteúdo" },
+    { href: "/como-trabalhamos/", label: "Como trabalhamos" },
+    { href: "/contato/", label: "Contato" },
     { href: "/agendar/", label: "Agendar conversa" },
+    { href: "/privacidade/", label: "Privacidade" },
   ],
   social: [
     { platform: "Instagram", url: "https://www.instagram.com/vernityweb/", icon: "instagram" },

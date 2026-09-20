@@ -18,7 +18,7 @@ BUILD → FUNCTIONAL QA → RESPONSIVE → ACCESSIBILITY → SEO → PERFORMANCE
 
 Falha crítica **impede** release.
 
-Definição de browsers-alvo e viewports: [TO BE DEFINED]. Suíte de testes automatizados existente: [TO BE ANALYZED].
+Definição de browsers-alvo e viewports: Chrome/Safari/Firefox atuais no desktop; Safari iOS e Chrome Android no celular. Viewports de revisão (Etapa 26): **360px, 390px, 430px**, depois tablet, desktop e wide. Suíte de testes automatizados existente: [TO BE ANALYZED].
 
 ## Definition of Done (aplicável)
 

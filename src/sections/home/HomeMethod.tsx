@@ -1,4 +1,5 @@
 import Container from "@/components/ui/Container";
+import CtaLink from "@/components/ui/CtaLink";
 import HomeReveal from "@/sections/home/HomeReveal";
 import styles from "./homeReveal.module.css";
 import method from "./HomeMethod.module.css";
@@ -45,6 +46,11 @@ export default function HomeMethod() {
             ))}
           </ol>
         </HomeReveal>
+        <div className="mt-10">
+          <CtaLink href="/como-trabalhamos/" variant="secondary" placement="home_method">
+            Ver como trabalhamos
+          </CtaLink>
+        </div>
       </Container>
     </section>
   );

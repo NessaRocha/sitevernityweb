@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Container from "@/components/ui/Container";
 import CtaLink from "@/components/ui/CtaLink";
+import SiteMain from "@/components/ui/SiteMain";
 
 export const metadata: Metadata = {
   title: "Página não encontrada",
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
 
 export default function NotFound() {
   return (
+    <SiteMain>
     <div className="flex min-h-[70vh] items-center">
       <Container>
         <div className="mx-auto max-w-lg text-center">
@@ -33,5 +35,6 @@ export default function NotFound() {
         </div>
       </Container>
     </div>
+    </SiteMain>
   );
 }

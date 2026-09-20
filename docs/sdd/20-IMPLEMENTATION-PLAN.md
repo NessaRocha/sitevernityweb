@@ -28,7 +28,27 @@ Levantamento técnico do repositório real, sem alteração funcional.
 ## Fase 4 — Home comercial (04B, 2026-09-03)
 
 - [x] Nova Home (hero aprovado, pilares, soluções por necessidade, método, diagnóstico)
-- [ ] Expansão para `/solucoes`, `/como-trabalhamos`, `/contato`, `/privacidade` — **aguarda revisão humana**
+- [x] `/como-trabalhamos/` e `/projetos/` (refatoração 2026-09-17)
+- [x] `/sites/` (Etapa 13, ADR-024) — hub `/solucoes` da 04A permanece suspenso
+- [x] `/presenca-no-google/` (Etapa 14)
+- [x] `/automacao/` (Etapa 15)
+- [x] `/integracoes/` (Etapa 16)
+- [x] `/mensuracao/` (Etapa 17)
+- [x] `/contato/` (Etapa 18) — envio via WhatsApp até existir endpoint de lead
+- [x] `/privacidade/` (Etapa 19) — política do site atual; sem `/termos`; sem banner de cookies
+- [x] SEO técnico (Etapa 20) — canonical por URL, sitemap/robots, JSON-LD das páginas que faltavam, sem meta keywords
+- [x] Logo `vernity_logo.webp` (Etapa 20A) — grafia da marca no arquivo público
+- [x] Links internos (Etapa 21) — páginas comerciais ligam às irmãs; Home `#mensuracao` → `/mensuracao/`
+- [x] SEO local (Etapa 22) — NAP visível (Torres/RS + telefone); sem city pages; sem geo inventada
+- [x] Conteúdo futuro (Etapa 23) — backlog em `25-CONTENT-BACKLOG.md`; biblioteca `/conteudo/` implementada localmente (ADR-027)
+- [x] Acessibilidade (Etapa 24) — skip para `main`, foco visível, Escape no menu, formulário, reduced-motion; sem claim WCAG
+- [x] Performance (Etapa 25) — preload do Hero só na Home; sem `transition: all` global; observer único no reveal; Geist Mono sem preload
+- [x] Mobile first (Etapa 26) — H1 quebra em 360px; CTAs em largura total no celular; hover só com ponteiro fino; rodapé livre do WhatsApp fixo
+- [x] Documentação interna (Etapa 27) — `docs/business/*` e `docs/legal/*`; não substitui contrato
+- [x] Matriz dos serviços (Etapa 28) — `docs/business/MATRIZ-SERVICOS.md`; não publicada no site
+- [x] Regra para novos projetos (Etapa 29) — `docs/business/NOVO-PROJETO.md`; 13 pontos antes da proposta
+- [x] Revisão de copy (Etapa 30) — jargão e eco no texto público; Hero intacto
+- [x] Validação final (Etapa 31) — lint, typecheck, build estático; Quality Gate documentado; sem deploy automático
 
 ## Fases futuras (não iniciar sem pedido + ADR se conflitar com código)
 

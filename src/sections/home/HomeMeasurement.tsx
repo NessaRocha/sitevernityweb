@@ -1,15 +1,15 @@
 import Container from "@/components/ui/Container";
+import CtaLink from "@/components/ui/CtaLink";
 import HomeReveal from "@/sections/home/HomeReveal";
 import reveal from "./homeReveal.module.css";
 import styles from "./HomeMeasurement.module.css";
 import { homepageContent } from "@/views/homepage/data";
 
 const stages = [
-  { name: "Origem", hint: "Busca, social e acesso direto — de onde a visita começa." },
-  { name: "Visita", hint: "A pessoa chega à presença digital." },
-  { name: "Interesse", hint: "Há movimento na página: leitura e intenção." },
-  { name: "Contato", hint: "O próximo passo visível é acionado." },
-  { name: "Conversão digital", hint: "O contato combinado acontece — sem inferir receita." },
+  { name: "Origem", hint: "Busca, Instagram ou um link direto — de onde a visita começa." },
+  { name: "Visita", hint: "A pessoa chega ao site." },
+  { name: "Páginas e ações", hint: "O que foi lido e onde houve clique." },
+  { name: "Contato", hint: "WhatsApp, agenda ou outro passo combinado." },
 ] as const;
 
 export default function HomeMeasurement() {
@@ -38,9 +38,11 @@ export default function HomeMeasurement() {
             </h2>
             <p className={styles.principle}>{principle}</p>
             {rest ? <p className={styles.rest}>{rest}</p> : null}
-            <p className={styles.note}>
-              Não entregamos só a página. Definimos também como observar se as
-              pessoas chegam e entram em contato.
+            <p className={styles.note}>Não entregamos só a página. Também combinamos o que observar.</p>
+            <p className={styles.more}>
+              <CtaLink href="/mensuracao/" variant="secondary" placement="home_measurement">
+                Como acompanhamos os números
+              </CtaLink>
             </p>
             </div>
           </HomeReveal>
@@ -54,7 +56,7 @@ export default function HomeMeasurement() {
                   <p className={styles.chromeLabel}>Estrutura do que acompanhamos</p>
                   <p className={styles.sources} aria-hidden="true">
                     <span className={styles.source}>Busca</span>
-                    <span className={styles.source}>Social</span>
+                    <span className={styles.source}>Instagram</span>
                     <span className={styles.source}>Direto</span>
                   </p>
                 </div>

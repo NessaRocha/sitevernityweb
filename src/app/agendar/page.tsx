@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import Footer from "@/components/ui/Footer";
+import SiteMain from "@/components/ui/SiteMain";
 import AgendarPage from "@/sections/agendar/AgendarPage";
-import { siteOgImagePath } from "@/lib/entity-schema";
+import { siteOgImagePath, webPageJsonLd } from "@/lib/entity-schema";
 import { siteConfig } from "@/data/site";
 
 const title = "Agendar conversa";
 const description =
-  "Agende uma conversa com a Vernity Web para falar sobre site, SEO, automações, integrações e presença digital do seu negócio.";
+  "Marque uma conversa de 30 minutos com a Vernity Web para falar do que o seu negócio precisa melhorar.";
 const canonical = `${siteConfig.url}/agendar/`;
 
 export const metadata: Metadata = {
@@ -46,10 +47,16 @@ export const metadata: Metadata = {
 export default function AgendarRoute() {
   return (
     <>
-      <main>
+      <SiteMain>
         <AgendarPage />
-      </main>
+      </SiteMain>
       <Footer />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(webPageJsonLd(title, description, canonical)),
+        }}
+      />
     </>
   );
 }

@@ -49,7 +49,7 @@ export default function DiagnosisActions() {
           eventName="click_whatsapp"
           needId={needId ?? undefined}
           external={primaryCta.external}
-          className="w-full sm:w-auto min-h-14 px-10 text-xl"
+          className="w-full sm:w-auto min-h-14 px-6 sm:px-10 text-lg sm:text-xl"
         >
           {primaryCta.label}
         </CtaLink>
@@ -62,6 +62,14 @@ export default function DiagnosisActions() {
           className="w-full sm:w-auto min-h-11 px-5 text-sm font-medium text-zinc-300 border-white/15"
         >
           Agendar conversa
+        </CtaLink>
+        <CtaLink
+          href="/contato/"
+          variant="secondary"
+          placement="home_end"
+          className="w-full sm:w-auto min-h-11 px-5 text-sm font-medium text-zinc-300 border-white/15"
+        >
+          Prefiro o formulário
         </CtaLink>
       </div>
     </div>

@@ -1,5 +1,279 @@
 # 22 — Changelog
 
+## Version 1.6.34
+
+**Date:** 2026-09-19
+
+- Revisão textual e SEO de `/conteudo`: jargão alinhado ao site; titles/descriptions; `dateModified` real; JSON-LD com publisher/logo
+- Sem preço fixo; sem garantia de posição; sem deploy
+
+## Version 1.6.33
+
+**Date:** 2026-09-18
+
+- Biblioteca `/conteudo/` com os 12 artigos do plano editorial (ADR-027)
+- `/blog` redireciona para `/conteudo`; sitemap e nav “Conteúdo”; sem deploy
+
+## Version 1.6.32
+
+**Date:** 2026-09-18
+
+- Hero: H1 de marca mantido; um parágrafo de apoio; CTA secundário “Ver o que a Vernity faz”
+- Home e internas: menos eco; Contato/Acompanhar no lugar de Converter/Medir; visita no lugar de tráfego
+- Página de sucesso do contato alinhada ao envio por WhatsApp
+
+## Version 1.6.31
+
+**Date:** 2026-09-18
+
+- Validação final da refatoração (Etapas 1–30): typecheck, lint e `next build` (export estático)
+- Sem mudança de produto; pendências conhecidas permanecem (lead POST, `/conteudo`, deploy só sob pedido)
+
+## Version 1.6.30
+
+**Date:** 2026-09-18
+
+- Copy pública: menos jargão (SEO/ROI/API/landing/CTA na agenda, projetos, rodapé e meta)
+- Hero, problemas e “o projeto é seu” sem alteração
+- CTA do header alinhado ao Hero (“Quero melhorar meu negócio”)
+
+## Version 1.6.29
+
+**Date:** 2026-09-18
+
+- Ficha obrigatória dos 13 pontos antes de vender: `docs/business/NOVO-PROJETO.md`
+- Sem alteração no site; sem secrets; sem SLA inventado
+
+## Version 1.6.28
+
+**Date:** 2026-09-18
+
+- Matriz interna dos 13 SKUs em `docs/business/MATRIZ-SERVICOS.md` (entrega, exclusões, terceiros, responsabilidades)
+- Sem preço, sem SLA inventado, sem página no site
+
+## Version 1.6.27
+
+**Date:** 2026-09-18
+
+- Documentação operacional em `docs/business/` (serviços, custos, propriedade, entrega, suporte, automações)
+- Requisitos internos de privacidade e termos em `docs/legal/` — sem página nova e sem parecer jurídico
+- Sem alteração de código do site
+
+## Version 1.6.26
+
+**Date:** 2026-09-18
+
+- H1 do Hero quebra em telas estreitas (sem `nowrap` abaixo de 640px)
+- CTAs em largura total no celular; área de toque mínima 44px
+- Hover decorativo só com ponteiro fino; removido scale forçado em `.group` no toque
+- Problemas em uma coluna até tablet; padding do Container e do rodapé respeitam safe-area / WhatsApp fixo
+- `overflow-x: clip` no `html`
+
+## Version 1.6.25
+
+**Date:** 2026-09-18
+
+- Preload da imagem do Hero só na Home (não compete com LCP nas outras URLs)
+- Geist Mono sem preload; `dns-prefetch` do Instagram e `preconnect` do WhatsApp saíram do layout
+- CSS: removido `transition: all` universal e `transform` em todo link
+- HomeReveal usa um IntersectionObserver compartilhado
+- Sem biblioteca nova; Hero Motion preservado
+
+## Version 1.6.24
+
+**Date:** 2026-09-18
+
+- Skip para `main#conteudo`; foco visível global; Escape no menu mobile
+- Formulário de contato com campos obrigatórios, erros associados e aviso de envio
+- Links externos anunciam nova janela; `prefers-reduced-motion` não deixa o Hero em branco
+- Sem claim WCAG; template `a11yalt` intacto
+
+## Version 1.6.23
+
+**Date:** 2026-09-18
+
+- Backlog editorial em `25-CONTENT-BACKLOG.md` (seis temas; nenhum artigo no ar)
+- ADR-026: sem `/conteudo` até haver estoque
+
+## Version 1.6.22
+
+**Date:** 2026-09-18
+
+- NAP visível no rodapé e em `/contato/`: Torres/RS, telefone, e-mail (mesmo dado do schema)
+- JSON-LD Organization: `contactPoint`; sem rua, CEP, horário ou coordenadas inventados
+- Sem páginas de cidade
+
+## Version 1.6.21
+
+**Date:** 2026-09-18
+
+- Links internos: bloco “Também neste site” nas páginas comerciais, projetos, agenda e privacidade
+- Home mensuração aponta para `/mensuracao/`; `/projetos/` ganha CTA de contato
+- Método liga o texto de medir a `/mensuracao/`
+
+## Version 1.6.20
+
+**Date:** 2026-09-18
+
+- Logo público: `/assets/icons/vernity_logo.webp` (grafia Vernity). O arquivo `vernety_logo.webp` saiu.
+- Header, rodapé e JSON-LD Organization usam o mesmo caminho.
+
+## Version 1.6.19
+
+**Date:** 2026-09-18
+
+- `/privacidade/`: texto curto para o visitante (o que pedimos, para que, para onde vai)
+- SEO técnico: canonical da Home com `/`; layout sem canonical global; JSON-LD em `/agendar/`, `/projetos/`, `/como-trabalhamos/`
+- `robots.txt` sem Crawl-delay; bloqueio de `/templates/` e `/contato/sucesso/`
+- Meta keywords removida
+
+## Version 1.6.18
+
+**Date:** 2026-09-18
+
+- Rota `/privacidade/`: o que o site faz com os dados hoje (WhatsApp, agenda Google, sem GA/Pixel)
+- Sem `/termos` e sem banner de cookies (ADR-025)
+- Formulário de `/contato/`: aceite obrigatório, não pré-marcado
+- Sitemap e rodapé
+
+## Version 1.6.17
+
+
+**Date:** 2026-09-18
+
+- Rota `/contato/`: formulário curto (nome, negócio, como falar, problema); sem escolha de stack
+- Envio pelo WhatsApp (site estático; pipeline de lead da 23-LEAD-CAPTURE ainda não implementado)
+- Nav/rodapé Contato e atalho no diagnóstico da Home
+
+## Version 1.6.16
+
+**Date:** 2026-09-18
+
+- Rota `/mensuracao/`: visitas, origem, páginas, cliques e contatos identificáveis; visualização ≠ contato ≠ venda
+- Sem promessa de ROI; sem ligar GA4/Pixel nesta etapa
+- Sitemap, rodapé e link na oferta da Home
+
+## Version 1.6.15
+
+**Date:** 2026-09-18
+
+- Rota `/integracoes/`: por que ferramentas juntas reduzem cópia manual; exemplos de conexão, não catálogo de API
+- Sitemap, rodapé e link na oferta da Home
+
+## Version 1.6.14
+
+**Date:** 2026-09-18
+
+- Rota `/automacao/`: H1 e intro do plano; exemplo de percurso (não pacote); custos externos e WhatsApp da Meta do cliente
+- n8n citado só depois do benefício, como meio — não como produto
+- Sitemap, rodapé e link na oferta de automação da Home
+
+## Version 1.6.13
+
+**Date:** 2026-09-18
+
+- Rota `/presenca-no-google/`: SEO em linguagem de uso; sem garantia de ranking
+- Search Console e perfil da empresa no Google descritos como contas do cliente, quando fizerem sentido
+- Sitemap, rodapé e link na oferta de presença da Home
+
+## Version 1.6.12
+
+**Date:** 2026-09-18
+
+- Rota `/sites/`: por que um site além do Instagram; site estratégico vs. só estar online; recorte em linguagem de uso
+- ADR-024: páginas comerciais da refatoração; hub `/solucoes` da 04A suspenso
+- Sitemap, rodapé e link na oferta de sites da Home
+
+## Version 1.6.11
+
+**Date:** 2026-09-17
+
+- Home `#o-projeto-e-seu`: copy de propriedade e custos externos em parágrafos; fecho “não dependência desnecessária”
+- Sem tom de contrato
+
+## Version 1.6.10
+
+**Date:** 2026-09-17
+
+- Rota `/como-trabalhamos/`: Entender → Definir → Implementar → Testar → Entregar e orientar
+- Home `#metodo` alinhada ao mesmo processo; acompanhamento continua na seção de mensuração
+- Case Cristian Hendler: blog de saúde mental no que foi implementado
+
+## Version 1.6.9
+
+**Date:** 2026-09-17
+
+- Home `#comecar`: copy “Você não precisa saber qual tecnologia precisa.” + exemplos como falas do negócio
+- Seletor de necessidade e ida ao diagnóstico preservados
+
+## Version 1.6.8
+
+**Date:** 2026-09-17
+
+- Cases: Ribeiro (landing Serra Gaúcha, WhatsApp, aparição em busca em menos de uma semana — sem posição); Jéssica (WhatsApp comum + Doctoralia); Cristian (site no ar; agenda Google e WhatsApp em implementação)
+- Sem n8n no texto público; agenda do Google como fonte dos horários no caso Cristian
+
+## Version 1.6.7
+
+**Date:** 2026-09-17
+
+- Rota `/projetos/` com três cases autorizados (Ribeiro Soluções Hidráulicas, Jéssica Chaves Costa, Cristian Hendler)
+- Home `#projetos` aponta para os casos; resultado publicado: “Projeto implementado.” — sem métricas inventadas
+- URL correta: jessicachaves.com.br
+
+## Version 1.6.6
+
+**Date:** 2026-09-17
+
+- Home `#para-quem`: ICP em linguagem de confiança e serviço; exemplos ampliados; sem tom de exclusividade
+- Origem Torres/RS e alcance Brasil preservados
+
+## Version 1.6.5
+
+**Date:** 2026-09-17
+
+- Home `#pilares`: copy dos cinco movimentos (encontrar, converter, automatizar, medir, evoluir) em benefício, sem jargão de produto
+- Visual dos cards preservado; sem métricas inventadas
+
+## Version 1.6.4
+
+**Date:** 2026-09-17
+
+- Home `#conjunto`: fluxo visual das peças (Google/redes → site → contato → WhatsApp → agenda → confirmação → acompanhamento)
+- Percurso apresentado como exemplo, não pacote obrigatório; identidade preto/vermelho mantida
+
+## Version 1.6.3
+
+**Date:** 2026-09-17
+
+- Home: cinco ofertas aprofundadas (site, Google/SEO sem garantia de posição, automação, ferramentas conectadas, origem dos contatos)
+- Tráfego separado de venda; cards e identidade da seção preservados
+
+## Version 1.6.2
+
+**Date:** 2026-09-17
+
+- Home, seção de problemas: situações reais do dia a dia e fecho “É justamente aí que a Vernity entra.”
+- Sem tom de ameaça extra; lista e identidade visual da seção preservadas
+
+## Version 1.6.1
+
+**Date:** 2026-09-17
+
+- Hero: copy em linguagem comum (sites, presença no Google, tarefas repetidas) e CTAs “Quero melhorar meu negócio” / “Ver como a Vernity pode ajudar”
+- H1, Hero Motion, imagem e identidade visual preservados
+
+## Version 1.6.0
+
+**Date:** 2026-09-17
+
+- Home: narrativa reordenada (ADR-023) — o que a Vernity faz e o conjunto vêm antes de “para quem”
+- Ofertas em linguagem comum; SEO só como nome secundário, sem garantia de posição
+- Percurso vertical de exemplo (não pacote obrigatório); prova sem cases inventados
+- Seções “você não precisa saber a tecnologia” e “o projeto é seu”
+- Acompanhamento: visitas, origem, páginas e contato — sem receita e sem ligar GA4
+- Hero Motion, CTAs do Hero e identidade visual preservados
+
 ## Version 1.5.17
 
 **Date:** 2026-09-14

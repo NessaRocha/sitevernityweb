@@ -46,7 +46,7 @@ export default function HomeDiagnosis() {
             <h2
               id="home-diagnosis-heading"
               tabIndex={-1}
-              className={`${styles.title} font-sans font-semibold text-white tracking-tight leading-tight text-[clamp(1.85rem,4vw,3.1rem)] outline-none`}
+              className={`${styles.title} font-sans font-semibold text-white tracking-tight leading-tight text-[clamp(1.85rem,4vw,3.1rem)] vernity-focus`}
             >
               {title}
             </h2>

@@ -19,7 +19,7 @@ export default function Container({
     full: "max-w-full"
   };
   
-  const classes = `mx-auto px-4 ${sizeClasses[size]} ${className}`;
+  const classes = `mx-auto w-full px-[max(1rem,env(safe-area-inset-left))] pr-[max(1rem,env(safe-area-inset-right))] ${sizeClasses[size]} ${className}`;
   
   return (
     <div className={classes}>

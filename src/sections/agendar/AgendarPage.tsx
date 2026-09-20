@@ -1,5 +1,6 @@
 import Container from "@/components/ui/Container";
 import CtaLink from "@/components/ui/CtaLink";
+import RelatedPages from "@/sections/shared/RelatedPages";
 import {
   googleAppointmentUrl,
   schedulePageCopy as copy,
@@ -128,6 +129,7 @@ export default function AgendarPage() {
               </li>
             ))}
           </ul>
+          <RelatedPages path="/agendar/" placement="agendar" />
         </Container>
       </section>
     </div>

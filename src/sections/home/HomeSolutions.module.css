@@ -23,6 +23,12 @@
 :global([data-inview="true"]) .rise:nth-child(3) {
   animation: home-card-rise 0.5s 0.16s cubic-bezier(0.23, 1, 0.32, 1) forwards;
 }
+:global([data-inview="true"]) .rise:nth-child(4) {
+  animation: home-card-rise 0.5s 0.22s cubic-bezier(0.23, 1, 0.32, 1) forwards;
+}
+:global([data-inview="true"]) .rise:nth-child(5) {
+  animation: home-card-rise 0.5s 0.28s cubic-bezier(0.23, 1, 0.32, 1) forwards;
+}
 
 @keyframes home-card-rise {
   to {
@@ -58,6 +64,37 @@
     transform: scaleY(1);
     opacity: 0.85;
   }
+}
+
+.points {
+  margin: 0.85rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.4rem;
+}
+
+.points li {
+  position: relative;
+  padding-left: 0.9rem;
+  color: #c4b8b8;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.more {
+  margin: 1rem 0 0;
+}
+
+.points li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 0.35rem;
+  height: 0.35rem;
+  border-radius: 999px;
+  background: #b91c1c;
 }
 
 @media (min-width: 768px) {

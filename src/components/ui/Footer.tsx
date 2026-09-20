@@ -3,15 +3,17 @@ import Container from "@/components/ui/Container";
 import HomeReveal from "@/sections/home/HomeReveal";
 import {
   siteConfig,
+  siteNap,
   vernityGoogleBusinessUrl,
   vernityWhatsAppDiagnosticoUrl,
 } from "@/data/site";
+import { siteLogoPath } from "@/lib/entity-schema";
 import { footerLinks } from "@/data/navigation";
 import styles from "./Footer.module.css";
 
 export default function Footer() {
   return (
-    <footer className={`text-white py-16 bg-[#180909] ${styles.footer}`}>
+    <footer className={`text-white pt-16 pb-24 lg:pb-16 bg-[#180909] ${styles.footer}`}>
       <HomeReveal className={styles.reveal}>
         <svg
           className={styles.wire}
@@ -27,10 +29,11 @@ export default function Footer() {
           <div className="space-y-4">
             <div className="flex items-center gap-3">
               <Image
-                src="/assets/icons/vernety_logo.webp"
+                src={siteLogoPath}
                 alt=""
                 width={48}
                 height={48}
+                loading="lazy"
                 className="h-12 w-auto"
               />
               <span className="text-white font-semibold text-xl tracking-wide">
@@ -74,6 +77,18 @@ export default function Footer() {
             </h2>
             <ul>
               <li>
+                <address className={styles.nap}>
+                  {siteNap.name}
+                  <br />
+                  {siteNap.locality}
+                </address>
+              </li>
+              <li>
+                <a href={siteNap.phoneTel} className={`${styles.link} vernity-focus`}>
+                  {siteNap.phoneDisplay}
+                </a>
+              </li>
+              <li>
                 <a
                   href="https://www.instagram.com/vernityweb/"
                   className={`${styles.link} vernity-focus`}
@@ -81,6 +96,7 @@ export default function Footer() {
                   target="_blank"
                 >
                   Instagram
+                  <span className="sr-only"> (abre em nova janela)</span>
                 </a>
               </li>
               <li>
@@ -93,6 +109,7 @@ export default function Footer() {
                   data-placement="footer"
                 >
                   WhatsApp
+                  <span className="sr-only"> (abre em nova janela)</span>
                 </a>
               </li>
               <li>
@@ -103,6 +120,7 @@ export default function Footer() {
                   target="_blank"
                 >
                   Avaliações no Google
+                  <span className="sr-only"> (abre em nova janela)</span>
                 </a>
               </li>
               <li>

@@ -26,3 +26,11 @@ Especificação de copy, Home, sitemap e tom comercial: [`24-INFORMATION-ARCHITE
 **Decisão humana:** LinkedIn e GitHub **pessoais** no rodapé; e-mail pessoal; cases Domma Electra e Cristian Hendler (autorização + fatos). Hero: três propostas na §E da IA.
 
 Preços: **não publicar no site** nesta fase (ADR-014). Sem claims de ROI.
+
+## Revisão de copy (Etapa 30)
+
+Público: benefício primeiro; jargão só depois (SEO, n8n, API). Sem ROI/tráfego no texto visível. Jornadas em linguagem de uso (Contato, Acompanhar — não Converter/Medir no título). Hero: H1 de marca; apoio único e CTA secundário concretos (pedido 2026-09-18).
+
+## Conteúdo futuro (Etapa 23)
+
+Fila e regra de publicação: [`25-CONTENT-BACKLOG.md`](25-CONTENT-BACKLOG.md) (ADR-026, ADR-027). Biblioteca em `/conteudo/` com 12 artigos; deploy só após aprovação.

@@ -15,7 +15,6 @@ export const config = {
   seo: {
     defaultTitle: siteConfig.seo.defaultTitle,
     defaultDescription: siteConfig.seo.defaultDescription,
-    defaultKeywords: siteConfig.seo.keywords.join(', '),
     siteName: siteConfig.name,
     siteUrl: siteConfig.url,
     author: siteConfig.author,

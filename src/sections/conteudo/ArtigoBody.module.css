@@ -1,0 +1,58 @@
+.body {
+  max-width: 40rem;
+}
+
+.h2 {
+  margin: 2.25rem 0 0;
+  font-size: clamp(1.25rem, 2.2vw, 1.65rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: #fff;
+  scroll-margin-top: 5.5rem;
+}
+
+.p {
+  margin: 0.85rem 0 0;
+  color: #d4d4d8;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.list {
+  margin: 0.75rem 0 0;
+  padding-left: 1.2rem;
+  color: #d4d4d8;
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+.list li + li {
+  margin-top: 0.35rem;
+}
+
+.tableWrap {
+  margin: 1.25rem 0 0;
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  min-width: 28rem;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.table th,
+.table td {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 0.7rem 0.8rem;
+  text-align: left;
+  vertical-align: top;
+  color: #d4d4d8;
+}
+
+.table th {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.04);
+  font-weight: 600;
+}

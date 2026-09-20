@@ -1,0 +1,44 @@
+.quotes {
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.quote {
+  position: relative;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: #161010;
+  padding: 0.85rem 1rem 0.85rem 1.15rem;
+  color: #f4f0f0;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.quote::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.7rem;
+  bottom: 0.7rem;
+  width: 1px;
+  background: #b91c1c;
+  opacity: 0.7;
+}
+
+@media (min-width: 640px) {
+  .quotes {
+    gap: 0.65rem;
+  }
+
+  .quote {
+    padding: 0.95rem 1.15rem 0.95rem 1.25rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .quote {
+    transition: none;
+  }
+}

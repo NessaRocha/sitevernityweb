@@ -10,22 +10,16 @@ const ogImage = {
 export const homepageSEO = {
   title: "Vernity Web | Tecnologia que trabalha pelo seu negócio",
   description:
-    "A Vernity Web cria presença digital, automações e soluções conectadas para o negócio ser encontrado, gerar oportunidades e reduzir trabalho manual. De Torres/RS, com projetos digitais para todo o Brasil.",
-  keywords: [
-    "Vernity Web",
-    "presença digital",
-    "soluções digitais",
-    "Torres RS",
-  ],
+    "A Vernity Web cria sites, organiza a presença no Google e reduz tarefas repetitivas — para o negócio ser encontrado, receber contato e ter menos trabalho manual. De Torres/RS, com projetos digitais para todo o Brasil.",
 
   openGraph: {
     title: "Vernity Web | Tecnologia que trabalha pelo seu negócio",
     description:
-      "A Vernity Web cria presença digital, automações e soluções conectadas para o negócio ser encontrado, gerar oportunidades e reduzir trabalho manual. De Torres/RS, com projetos digitais para todo o Brasil.",
+      "A Vernity Web cria sites, organiza a presença no Google e reduz tarefas repetitivas — para o negócio ser encontrado, receber contato e ter menos trabalho manual. De Torres/RS, com projetos digitais para todo o Brasil.",
     type: "website" as const,
     locale: "pt_BR",
     siteName: "Vernity Web",
-    url: "https://vernityweb.com.br",
+    url: "https://vernityweb.com.br/",
     images: [ogImage],
   },
 
@@ -33,7 +27,7 @@ export const homepageSEO = {
     card: "summary_large_image" as const,
     title: "Vernity Web | Tecnologia que trabalha pelo seu negócio",
     description:
-      "A Vernity Web cria presença digital, automações e soluções conectadas para o negócio ser encontrado, gerar oportunidades e reduzir trabalho manual. De Torres/RS, com projetos digitais para todo o Brasil.",
+      "A Vernity Web cria sites, organiza a presença no Google e reduz tarefas repetitivas — para o negócio ser encontrado, receber contato e ter menos trabalho manual. De Torres/RS, com projetos digitais para todo o Brasil.",
     images: [siteOgImagePath],
   },
 

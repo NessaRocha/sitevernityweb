@@ -15,6 +15,22 @@ export default function HomeHero() {
       className={styles.hero}
       data-hero-identity="tecnologia-em-movimento"
     >
+      <link
+        rel="preload"
+        href="/assets/images/hero-motion-960.webp"
+        as="image"
+        type="image/webp"
+        media="(max-width: 1023px)"
+        fetchPriority="high"
+      />
+      <link
+        rel="preload"
+        href="/assets/images/hero-motion.webp"
+        as="image"
+        type="image/webp"
+        media="(min-width: 1024px)"
+        fetchPriority="high"
+      />
       <Container>
         <div className={styles.stage}>
           <div className={styles.copy}>
@@ -30,9 +46,11 @@ export default function HomeHero() {
                 pelo <span className={styles.accent}>seu negócio.</span>
               </span>
             </h1>
-            <p className={`${styles.support} ${styles.enter} ${styles.enterSupport} hero-enter`}>
-              {supporting}
-            </p>
+            <div className={`${styles.support} ${styles.enter} ${styles.enterSupport} hero-enter`}>
+              {supporting.map((paragraph) => (
+                <p key={paragraph}>{paragraph}</p>
+              ))}
+            </div>
             <div className={`${styles.actions} ${styles.enter} ${styles.enterActions} hero-enter`}>
               <CtaLink href={primaryCta.href} placement={primaryCta.placement} className="w-full sm:w-auto">
                 {primaryCta.label}

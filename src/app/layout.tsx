@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
   display: "swap",
-  preload: true,
+  preload: false,
 });
 
 export const metadata: Metadata = {
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     default: "Vernity Web",
     template: "%s | Vernity Web"
   },
-  description: "A Vernity Web cria presença digital, automações e soluções conectadas para o negócio ser encontrado, gerar oportunidades e reduzir trabalho manual.",
+  description: "A Vernity Web cria sites, organiza a presença no Google e reduz tarefas repetitivas — para o negócio ser encontrado, receber contato e ter menos trabalho manual.",
   applicationName: "Vernity Web",
   authors: [{ name: "Vernity Web", url: "https://vernityweb.com.br" }],
   creator: "Vernity Web",
@@ -51,30 +51,9 @@ export default function RootLayout({
   return (
     <html lang="pt-BR">
       <head>
-        <link
-          rel="preload"
-          href="/assets/images/hero-motion-960.webp"
-          as="image"
-          type="image/webp"
-          media="(max-width: 1023px)"
-          fetchPriority="high"
-        />
-        <link
-          rel="preload"
-          href="/assets/images/hero-motion.webp"
-          as="image"
-          type="image/webp"
-          media="(min-width: 1024px)"
-          fetchPriority="high"
-        />
-        
         <meta name="theme-color" content="#180909" />
         <meta name="msapplication-TileColor" content="#180909" />
-        
         <link rel="dns-prefetch" href="//wa.me" />
-        <link rel="dns-prefetch" href="//instagram.com" />
-        <link rel="preconnect" href="https://wa.me" crossOrigin="anonymous" />
- 
       </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
@@ -84,9 +63,7 @@ export default function RootLayout({
           Pular para o conteúdo
         </a>
         <Navigation />
-        <div id="conteudo" className="pt-16">
-          {children}
-        </div>
+        <div className="pt-16">{children}</div>
       </body>
     </html>
   );

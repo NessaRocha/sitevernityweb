@@ -13,10 +13,6 @@ export const siteConfig = {
     state: "RS",
     country: "Brasil",
   },
-  coordinates: {
-    latitude: -29.6868,
-    longitude: -50.4319
-  }
 };
 
 export const globalViewport: Viewport = {
@@ -35,14 +31,8 @@ export const globalSEO: Metadata = {
   applicationName: siteConfig.name,
   authors: [{ name: siteConfig.orgName }],
   generator: "Next.js",
-  keywords: ["desenvolvimento web", "sites profissionais", "landing pages", "soluções digitais", "acessibilidade", "performance", "SEO"],
   referrer: "origin-when-cross-origin",
 
-  alternates: {
-    canonical: siteConfig.url,
-  },
-
-  // Robots & Verification
   robots: {
     index: true,
     follow: true,

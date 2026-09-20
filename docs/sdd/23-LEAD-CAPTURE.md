@@ -88,7 +88,7 @@ CAPTCHA: **não** na primeira versão (atrito + terceiro + privacidade). Só se 
 
 ## 6. Consentimento
 
-Checkbox não pré-marcado, com link para a política de privacidade, gravando `consentPrivacy` e o momento do aceite. Sem política publicada, não há base para o texto final — ver gaps em [`09-SECURITY-PRIVACY.md`](09-SECURITY-PRIVACY.md).
+Checkbox não pré-marcado em `/contato/`, com link para `/privacidade/` (Etapa 19). O texto do WhatsApp inclui aceite e horário ISO. Persistência `consentPrivacy` em banco: quando existir endpoint (esta spec §7). Sem política, o checkbox não existia.
 
 ## 7. Persistência
 

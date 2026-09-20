@@ -1,6 +1,6 @@
 .intro {
   font-size: 0.875rem;
-  color: #a1a1aa;
+  color: #d4d4d8;
   margin: 0 0 0.5rem;
   opacity: 0;
 }
@@ -63,15 +63,17 @@
 .need {
   position: relative;
   width: 100%;
-  min-height: 3rem;
+  min-height: 2.75rem;
   display: inline-flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 1rem;
+  gap: 0.65rem 1rem;
   text-align: left;
   border: 1px solid rgba(255, 255, 255, 0.2);
   background: transparent;
   padding: 0.75rem 1rem;
   font-size: 0.875rem;
+  line-height: 1.4;
   color: #f4f4f5;
   transition:
     border-color 0.25s ease,
@@ -105,21 +107,39 @@
   transition: transform 0.28s ease;
 }
 
-.need:hover,
+@media (max-width: 639px) {
+  .need::after {
+    display: none;
+  }
+}
+
 .need:focus-visible {
   border-color: #dc2626;
   background: rgba(255, 255, 255, 0.04);
 }
 
-.need:hover::before,
 .need:focus-visible::before,
 .need[aria-pressed="true"]::before {
   transform: scaleY(1);
 }
 
-.need:hover::after,
 .need:focus-visible::after {
   transform: scaleX(1);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .need:hover {
+    border-color: #dc2626;
+    background: rgba(255, 255, 255, 0.04);
+  }
+
+  .need:hover::before {
+    transform: scaleY(1);
+  }
+
+  .need:hover::after {
+    transform: scaleX(1);
+  }
 }
 
 .needOn {

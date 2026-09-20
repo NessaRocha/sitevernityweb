@@ -23,6 +23,12 @@
 :global([data-inview="true"]) .item:nth-child(5) {
   animation-delay: 0.28s;
 }
+:global([data-inview="true"]) .item:nth-child(6) {
+  animation-delay: 0.34s;
+}
+:global([data-inview="true"]) .item:nth-child(7) {
+  animation-delay: 0.4s;
+}
 
 .cut {
   display: block;

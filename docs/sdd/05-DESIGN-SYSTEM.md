@@ -22,7 +22,7 @@ Tokens da Home comercial (Etapa 04B, evoluem o tema existente):
 - vermelho de hierarquia `red-700` / `red-800` (CTA), `red-400` (rótulos)
 - texto branco / `zinc-300`
 - `--section-y` 4.5rem (mobile) / 6.5rem (desktop)
-- foco visível `.vernity-focus`
+- foco visível global (`:focus-visible`) e `.vernity-focus`
 
 Não redesenhar as demais rotas nesta etapa.
 

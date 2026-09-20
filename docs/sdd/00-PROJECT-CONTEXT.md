@@ -54,6 +54,8 @@ Conflito código × spec aprovada → registrar em [`21-DECISIONS.md`](21-DECISI
 | [22-CHANGELOG.md](22-CHANGELOG.md) | Changelog da fundação |
 | [23-LEAD-CAPTURE.md](23-LEAD-CAPTURE.md) | Arquitetura de captura de leads |
 | [24-INFORMATION-ARCHITECTURE.md](24-INFORMATION-ARCHITECTURE.md) | IA e arquitetura comercial do site (Etapa 04A) |
+| [25-CONTENT-BACKLOG.md](25-CONTENT-BACKLOG.md) | Biblioteca `/conteudo/` (ADR-027); deploy só após aprovação |
+| [../business/](../business/) · [../legal/](../legal/) | Operação interna; matriz; ficha de projeto novo (Etapas 27–29) |
 | [products/PRODUCT-CATALOG.md](products/PRODUCT-CATALOG.md) | Catálogo de produtos e Product Ladder |
 | [products/PRODUCT-SPEC-TEMPLATE.md](products/PRODUCT-SPEC-TEMPLATE.md) | Template reutilizável de Product Spec |
 | [products/entry/](products/entry/) · [products/solutions/](products/solutions/) · [products/recurring/](products/recurring/) | Specs por produto |

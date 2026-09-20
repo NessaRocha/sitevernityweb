@@ -45,7 +45,7 @@ export default function NeedInterestControls() {
     <HomeReveal>
       <div>
         <p id="need-interest-label" className={`${styles.intro} home-motion`}>
-          Por onde começar
+          Diga o que o negócio precisa agora
         </p>
         <p className={`${styles.prompt} home-motion`}>
           Escolha a necessidade. Em seguida, seguimos para o diagnóstico.
@@ -64,7 +64,7 @@ export default function NeedInterestControls() {
                   data-event="product_interest"
                   data-need={need.id}
                   data-product={needInterestToProduct[need.id]}
-                  data-placement="solutions"
+                  data-placement="start"
                   onClick={() => selectNeed(need.id)}
                   className={`${styles.need} vernity-focus ${isSelected ? styles.needOn : ""}`}
                 >

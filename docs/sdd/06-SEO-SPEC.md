@@ -31,14 +31,15 @@ SEO by Design. Beneficia **primeiro** o usuário. Sem keyword stuffing.
 
 ## Etapa 03 — o que foi resolvido
 
-- Canonical oficial `https://vernityweb.com.br` (ADR-015) aplicado em `metadataBase`, `alternates.canonical`, `robots.txt` e `sitemap.xml`.
+- Canonical oficial `https://vernityweb.com.br/` (ADR-015 + `trailingSlash`). Home e sitemap usam a barra final. Páginas internas declaram a própria URL; o layout **não** impõe canonical da Home.
 - `lang="pt-BR"`.
-- Schema.org: removidos certificações, avaliações e produto inexistentes; substituído por dados factuais.
-- Sitemap: removida rota inexistente `/faq`.
+- Schema.org: removidos certificações, avaliações e produto inexistentes; substituído por dados factuais. `WebPage` nas rotas internas indexáveis; grafo da entidade na Home.
+- Sitemap: só rotas públicas reais. `robots.txt` bloqueia `/templates/` e `/contato/sucesso/`. Sem `Crawl-delay`.
+- Links internos: páginas comerciais apontam para irmãs e para contato; Home liga `#mensuracao` a `/mensuracao/` (Etapa 21). Sem stuffing de âncoras.
 
 OG image institucional: `/assets/images/og-image.png` (Open Graph e Twitter). Canonical permanece apex (`https://vernityweb.com.br`, ADR-015). Pendente: host de produção `www` vs apex (não alterar canonical automaticamente), verificação no Search Console (**HUMAN ACTION REQUIRED**). Description da Home alinhada ao alcance Torres/RS + Brasil, sem lista de cidades.
 
-Arquitetura de informação institucional: definida na Etapa 04A; ICP e aquisição SEO refinados na **04A.1** ([`24-INFORMATION-ARCHITECTURE.md`](24-INFORMATION-ARCHITECTURE.md)). Local SEO: NAP Torres/RS (real). `areaServed` no JSON-LD da Home: Torres, Rio Grande do Sul e Brasil — mesmo alcance do copy (“De Torres/RS, com projetos digitais para todo o Brasil”). Sem páginas de cidade artificiais; páginas por profissão só após pesquisa. Clusters futuros: **RESEARCH REQUIRED**.
+Local SEO: NAP Torres/RS (real). `areaServed` no JSON-LD da Home: Torres, Rio Grande do Sul e Brasil — mesmo alcance do copy. Telefone e local visíveis no rodapé e em `/contato/` (Etapa 22). Sem páginas de cidade artificiais; sem geo/rua/CEP no schema enquanto não houver endereço de atendimento público. Páginas por profissão só após pesquisa. Clusters futuros: **RESEARCH REQUIRED**.
 
 ## Projetos de cliente
 

@@ -1,15 +1,17 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import Container from "@/components/ui/Container";
 import { navigationItems, primaryCta } from "@/data/navigation";
+import { siteLogoPath } from "@/lib/entity-schema";
 import styles from "./Navigation.module.css";
 
 export default function Navigation() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const menuButtonRef = useRef<HTMLButtonElement>(null);
 
   const closeMobileMenu = () => setIsMobileMenuOpen(false);
 
@@ -19,6 +21,17 @@ export default function Navigation() {
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
+
+  useEffect(() => {
+    if (!isMobileMenuOpen) return;
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key !== "Escape") return;
+      setIsMobileMenuOpen(false);
+      menuButtonRef.current?.focus();
+    };
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, [isMobileMenuOpen]);
 
   const barClass = [
     styles.bar,
@@ -37,7 +50,7 @@ export default function Navigation() {
             onClick={closeMobileMenu}
           >
             <Image
-              src="/assets/icons/vernety_logo.webp"
+              src={siteLogoPath}
               alt=""
               width={40}
               height={40}
@@ -71,6 +84,7 @@ export default function Navigation() {
           </nav>
 
           <button
+            ref={menuButtonRef}
             type="button"
             className="lg:hidden text-white p-2 min-h-11 min-w-11 rounded-md vernity-focus"
             onClick={() => setIsMobileMenuOpen((open) => !open)}

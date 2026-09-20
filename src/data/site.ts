@@ -8,7 +8,7 @@ export const siteConfig = {
     phone: "+55 (51) 98220-2895",
     phoneSchema: "+55-51-98220-2895",
     phoneTel: "+5551982202895",
-    location: "Torres, Brasil",
+    location: "Torres/RS, Brasil",
     whatsapp: "5551982202895"
   },
   social: {
@@ -20,7 +20,6 @@ export const siteConfig = {
   seo: {
     defaultTitle: "Vernity Web | Tecnologia que trabalha pelo seu negócio",
     defaultDescription: "Presença digital, automações e soluções conectadas para o negócio ser encontrado, gerar oportunidades e reduzir trabalho manual.",
-    keywords: ["Vernity Web", "presença digital", "soluções digitais", "Torres RS"]
   }
 };
 
@@ -50,3 +49,11 @@ export const vernitySameAs = [
   siteConfig.social.instagram,
   vernityGoogleBusinessUrl,
 ] as const;
+
+export const siteNap = {
+  name: siteConfig.name,
+  locality: siteConfig.contact.location,
+  phoneDisplay: siteConfig.contact.phone,
+  phoneTel: `tel:${siteConfig.contact.phoneTel}`,
+  email: siteConfig.contact.email,
+} as const;

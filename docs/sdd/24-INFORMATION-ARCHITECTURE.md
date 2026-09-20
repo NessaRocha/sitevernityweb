@@ -227,7 +227,7 @@ Canonical: `https://vernityweb.com.br` (ADR-015). slugs em pt-BR, kebab-case, es
 | `/solucoes` | Descoberta por necessidade | Comercial “o que vocês fazem” | soluções digitais / presença digital (tema, não keyword stuffing) | Interesse → `/contato` com `need` | Todos, agrupados | Pai temático; desce só para filhas publicadas |
 | `/contato` | Conversão principal | Transacional / “falar com” | contato Vernity / diagnóstico digital | `submit_form` | `diagnostic` + mapeamento §K | Folha; recebe CTAs do site |
 | `/como-trabalhamos` | Confiança e método | Comercial + informacional | como funciona / contas no seu nome | Diagnóstico | Todos | Liga Home ↔ soluções ↔ contato |
-| `/privacidade` | Base LGPD / consentimento | Navegacional / compliance | política de privacidade | — | — | Footer; obrigatória antes do opt-in público |
+| `/privacidade` | Base LGPD / consentimento | Navegacional / compliance | política de privacidade | — | — | Footer; **publicada** na Etapa 19 (ADR-025); opt-in no formulário de `/contato/` |
 
 `/contato` pode usar âncora `#diagnostico`. **Não** duplicar `/diagnostico` e `/contato` no lançamento (canibalização + dois formulários). Diagnóstico é o **modo** do contato, não uma URL extra até haver conteúdo editorial distinto. [TO BE DEFINED] se Diagnóstico pago merecerá landing própria depois.
 
@@ -250,7 +250,7 @@ Canonical: `https://vernityweb.com.br` (ADR-015). slugs em pt-BR, kebab-case, es
 | URL | Condição para existir |
 | --- | --- |
 | `/cases/[slug]` | Autorização + fatos verificáveis |
-| `/conteudo` e `/conteudo/[slug]` | Biblioteca com ≥4 artigos úteis prontos; senão não publicar índice vazio |
+| `/conteudo` e `/conteudo/[slug]` | Biblioteca com ≥4 artigos úteis prontos; senão não publicar índice vazio. Fila: [`25-CONTENT-BACKLOG.md`](25-CONTENT-BACKLOG.md) (ADR-026) |
 | `/solucoes/sob-medida` | Só se Custom gerar demanda de busca real; default: parágrafo no hub + formulário `custom`/`other` |
 | `/termos` | Quando houver contratação pelo site ou exigência jurídica [TO BE DEFINED] |
 
@@ -287,7 +287,7 @@ Resumo operacional (detalhe na tabela §G):
 | Privacidade | Compliance | — | — |
 | Conteúdo | Informacional | Ponte comercial | Thin content |
 
-Internal linking: pilar → cluster (hub soluções → filhas → contato). Conteúdo futuro aponta para o cluster, não só para a Home.
+Internal linking: pilar → páginas publicadas (`/sites`, `/presenca-no-google`, `/automacao`, `/integracoes`, `/mensuracao`) → contato. Sem hub `/solucoes`. Conteúdo futuro aponta para o cluster, não só para a Home.
 
 Local: NAP Torres/RS (autoridade real). Alcance comercial nacional (RS e Brasil remoto) **sem** granja de páginas de cidade. Páginas por profissão: só após pesquisa e conteúdo substancial — §04A.1. Schema `Organization` (+ `LocalBusiness` se NAP estável).
 

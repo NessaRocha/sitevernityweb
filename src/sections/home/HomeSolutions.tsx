@@ -1,12 +1,11 @@
 import Container from "@/components/ui/Container";
-import NeedInterestControls from "@/sections/home/NeedInterestControls";
 import HomeReveal from "@/sections/home/HomeReveal";
 import reveal from "./homeReveal.module.css";
 import styles from "./HomeSolutions.module.css";
 import { homepageContent } from "@/views/homepage/data";
 
 export default function HomeSolutions() {
-  const { id, eyebrow, title, intro, levels } = homepageContent.solutions;
+  const { id, eyebrow, title, intro, offers } = homepageContent.solutions;
 
   return (
     <section
@@ -32,25 +31,42 @@ export default function HomeSolutions() {
 
         <HomeReveal>
           <div className="mt-12 space-y-3">
-            {levels.map((level, index) => (
+            {offers.map((offer, index) => (
               <article
-                key={level.title}
+                key={offer.title}
                 className={`${styles.card} ${styles.rise} home-motion`}
-                style={{ marginLeft: index === 0 ? 0 : `${Math.min(index, 2) * 0.75}rem` }}
               >
                 <p className="text-red-400 font-mono text-xs tracking-widest mb-2">
                   {String(index + 1).padStart(2, "0")}
                 </p>
-                <h3 className="text-white font-semibold text-lg mb-2">{level.title}</h3>
-                <p className="text-zinc-300 text-sm leading-relaxed max-w-2xl">{level.body}</p>
+                <h3 className="text-white font-semibold text-lg mb-2">{offer.title}</h3>
+                <p className="text-zinc-300 text-sm leading-relaxed max-w-2xl">{offer.body}</p>
+                {"note" in offer && offer.note ? (
+                  <p className="mt-3 text-sm text-zinc-400 leading-relaxed max-w-2xl">{offer.note}</p>
+                ) : null}
+                {"points" in offer && offer.points ? (
+                  <ul className={styles.points}>
+                    {offer.points.map((point) => (
+                      <li key={point}>{point}</li>
+                    ))}
+                  </ul>
+                ) : null}
+                {"href" in offer && offer.href && "linkLabel" in offer && offer.linkLabel ? (
+                  <p className={styles.more}>
+                    <a
+                      href={offer.href}
+                      className="vernity-focus inline-flex items-center min-h-11 text-sm font-semibold text-white underline-offset-4 hover:underline"
+                      data-event="click_cta"
+                      data-placement="home_solutions"
+                    >
+                      {offer.linkLabel}
+                    </a>
+                  </p>
+                ) : null}
               </article>
             ))}
           </div>
         </HomeReveal>
-
-        <div className="mt-14">
-          <NeedInterestControls />
-        </div>
       </Container>
     </section>
   );

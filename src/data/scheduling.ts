@@ -9,9 +9,16 @@ export const SCHEDULE_PATH = "/agendar/";
 export const schedulePageCopy = {
   eyebrow: "Conversa inicial",
   title: "Vamos entender o que seu negócio precisa evoluir.",
-  body: "Reserve 30 minutos para conversarmos sobre sua presença digital, seus processos e os pontos que podem ser melhorados com tecnologia.",
+  body: "Reserve 30 minutos para conversarmos sobre sua presença digital, o que hoje toma tempo e o que você gostaria de melhorar.",
   topicsLabel: "A conversa pode envolver:",
-  topics: ["site", "SEO", "automações", "integrações", "atendimento", "mensuração"],
+  topics: [
+    "site",
+    "presença no Google",
+    "rotina automática",
+    "ferramentas conectadas",
+    "atendimento",
+    "de onde vêm os contatos",
+  ],
   facts: [
     { label: "30 minutos" },
     { label: "Google Meet" },
@@ -24,26 +31,26 @@ export const schedulePageCopy = {
   fallbackLead: "Não conseguiu visualizar os horários?",
   fallbackCta: "Abrir agenda em nova aba",
   confirmMicrocopy:
-    "Após o agendamento, você receberá a confirmação da reunião e as informações de acesso.",
+    "Após o agendamento, você recebe a confirmação e o link da videochamada.",
   whatsappLead: "Se preferir conversar primeiro pelo WhatsApp, fale com a Vernity.",
   whatsappCta: "Prefiro falar pelo WhatsApp",
   pillarsHeading: "O que podemos analisar",
   pillars: [
     {
       title: "Encontrar",
-      body: "SEO, busca local e presença no Google.",
+      body: "Aparecer para quem pesquisa o que você oferece.",
     },
     {
-      title: "Converter",
-      body: "Site, páginas, jornada e oportunidades de contato.",
+      title: "Contato",
+      body: "Site claro e um jeito fácil de pedir conversa.",
     },
     {
       title: "Automatizar",
       body: "Agenda, atendimento, lembretes e tarefas repetitivas.",
     },
     {
-      title: "Medir",
-      body: "Origem dos acessos, comportamento e conversões.",
+      title: "Acompanhar",
+      body: "De onde as pessoas chegam e se pedem contato.",
     },
   ],
 } as const;

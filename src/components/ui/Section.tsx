@@ -36,7 +36,7 @@ export default function Section({
       <h2
         id={titleId}
         tabIndex={titleFocusable ? -1 : undefined}
-        className="font-sans text-xl sm:text-2xl md:text-3xl font-semibold text-white tracking-tight leading-tight max-w-xl outline-none"
+        className="font-sans text-xl sm:text-2xl md:text-3xl font-semibold text-white tracking-tight leading-tight max-w-xl vernity-focus"
       >
         {title}
       </h2>

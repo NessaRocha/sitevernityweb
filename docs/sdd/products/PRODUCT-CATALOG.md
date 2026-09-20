@@ -121,6 +121,8 @@ Cada spec considera tempo de implantação, intervenção mensal esperada, supor
 
 Métricas internas ainda sem dado real: `Implementation Hours` [TO BE MEASURED] · `Support Load` [TO BE MEASURED] · `Rework Rate` [TO BE MEASURED] · `Autonomy Rate` [TO BE MEASURED].
 
+Operação: matriz consolidada em [`../../business/MATRIZ-SERVICOS.md`](../../business/MATRIZ-SERVICOS.md) — não substitui esta spec.
+
 ## Product Profitability Gate
 
 Antes de um produto entrar comercialmente no catálogo, avaliar: valor percebido; problema resolvido; replicabilidade; tempo de entrega; custo; custo recorrente; suporte; margem; risco; possibilidade de documentação; autonomia; escalabilidade.

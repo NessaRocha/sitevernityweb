@@ -19,7 +19,7 @@ export default function HeroLcpPhoto() {
         alt=""
         width={1536}
         height={1024}
-        decoding="async"
+        decoding="sync"
         fetchPriority="high"
         className={`${styles.photo} hero-motion`}
       />

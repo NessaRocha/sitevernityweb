@@ -10,7 +10,7 @@ export default function WhatsAppSticky() {
       data-event="click_whatsapp"
       data-placement="sticky"
       className={`${styles.fab} lg:hidden min-h-12 min-w-12 px-4 rounded-full bg-red-700 text-white text-sm font-semibold shadow-lg flex items-center justify-center vernity-focus`}
-      aria-label="Falar no WhatsApp para solicitar diagnóstico"
+      aria-label="Falar no WhatsApp para solicitar diagnóstico. Abre em nova janela"
     >
       WhatsApp
     </a>

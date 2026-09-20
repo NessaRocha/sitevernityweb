@@ -33,7 +33,7 @@ export default function CtaLink({
   ariaLabel,
 }: CtaLinkProps) {
   const base =
-    "inline-flex items-center justify-center min-h-11 px-6 py-3 text-base font-semibold rounded-md vernity-focus transition-colors";
+    "inline-flex items-center justify-center w-full sm:w-auto min-h-11 px-6 py-3 text-center text-base font-semibold rounded-md vernity-focus transition-colors";
   const styles =
     variant === "primary"
       ? "bg-red-700 text-white hover:bg-red-800"
@@ -53,6 +53,7 @@ export default function CtaLink({
         : undefined)}
     >
       {children}
+      {external ? <span className="sr-only"> (abre em nova janela)</span> : null}
     </a>
   );
 }

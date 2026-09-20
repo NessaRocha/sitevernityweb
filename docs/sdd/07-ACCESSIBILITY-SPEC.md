@@ -39,8 +39,18 @@ Auditoria atual (axe, Lighthouse a11y, teclado): [TO BE ANALYZED] — exige exec
 - ARIA indevida no `h1` do banner (`aria-live` e `aria-label` que substituíam o texto real) e `aria-label` que sobrescrevia o parágrafo de descrição.
 - `tabIndex={0}` com handler decorativo nas skills, que criava paradas de teclado sem ação.
 
+## Corrigido na Etapa 24 (refatoração)
+
+- Skip link aponta para `<main id="conteudo">` (focável).
+- Anel de foco visível em links, botões e campos, não só na classe `.vernity-focus`.
+- Menu mobile fecha com Escape e devolve o foco ao botão.
+- Formulário de `/contato/`: `required`/`aria-required`, erros ligados ao campo, aviso único com `role="alert"`.
+- Links que abrem outra janela (WhatsApp, Instagram, Google) anunciam isso.
+- `prefers-reduced-motion` já existia; Hero/banner não ficam invisíveis quando o movimento é reduzido.
+- Template `/templates/a11yalt/` **não** foi reescrito (legado).
+
+Nenhuma conformidade WCAG é declarada. Contraste fino sobre imagem e redesign de paleta continuam para Design System.
+
 ## Adiado para Design System / QA
 
-Contraste sobre imagem, ordem de foco no menu mobile, CTAs do hero ocultos no mobile, formulário claro em seção escura e títulos duplicados na área de contato. Exigem decisão visual e teste em runtime.
-
-Nenhuma conformidade WCAG é declarada.
+Contraste sobre imagem, CTAs do hero ocultos no mobile (se ainda ocorrer) e títulos duplicados em rotas legado. Exigem decisão visual e teste em runtime.

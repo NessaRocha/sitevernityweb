@@ -1,8 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /templates/
+Disallow: /contato/sucesso/
 
-# Sitemap
 Sitemap: https://vernityweb.com.br/sitemap.xml
-
-# Crawl-delay
-Crawl-delay: 1
