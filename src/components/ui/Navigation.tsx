@@ -62,7 +62,7 @@ export default function Navigation() {
           </Link>
 
           <nav aria-label="Principal" className="hidden lg:block">
-            <ul className="flex items-center gap-8">
+            <ul className="flex items-center gap-6 xl:gap-8">
               {navigationItems.map((item) => (
                 <li key={item.href}>
                   <a href={item.href} className={`${styles.navLink} vernity-focus`}>

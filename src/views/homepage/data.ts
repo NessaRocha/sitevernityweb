@@ -193,10 +193,9 @@ export const homepageContent = {
   },
   proof: {
     id: "projetos",
-    eyebrow: "Trabalho real",
-    title: "Projetos construídos para problemas reais.",
-    body: "Três sites no ar, publicados com autorização. Cada conversa parte da situação atual do negócio — o que já existe, o que falta e o próximo passo possível.",
-    note: "Sem números inventados e sem depoimento que não exista. O que ainda está em configuração — como agenda e WhatsApp no consultório — aparece como próximo passo, não como entrega pronta.",
+    eyebrow: "Projetos",
+    title: "Conheça alguns projetos que desenvolvi",
+    body: "Cada negócio tem uma história e uma necessidade. Conheça alguns sites que desenvolvi para apresentar serviços com clareza e facilitar o contato com novos clientes.",
   },
   noTech: {
     id: "comecar",

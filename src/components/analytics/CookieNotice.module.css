@@ -1,0 +1,106 @@
+.notice {
+  position: fixed;
+  z-index: 45;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 0.9rem 1rem calc(0.9rem + env(safe-area-inset-bottom, 0px));
+  background: #180909;
+  color: #f4f4f5;
+  border-top: 1px solid rgba(185, 28, 28, 0.45);
+  box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.35);
+}
+
+@media (max-width: 1023px) {
+  .notice {
+    bottom: 4.75rem;
+  }
+}
+
+@media (max-width: 1023px) and (max-height: 520px) {
+  .notice {
+    bottom: 0;
+  }
+}
+
+.inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem 1.25rem;
+  max-width: 72rem;
+  margin: 0 auto;
+}
+
+.text {
+  margin: 0;
+  flex: 1 1 18rem;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #e4e4e7;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  min-width: 10.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.accept,
+.refuse {
+  border: 1px solid #b91c1c;
+}
+
+.accept {
+  background: #b91c1c;
+  color: #fff;
+}
+
+.refuse {
+  background: transparent;
+  color: #fff;
+}
+
+.accept:hover,
+.accept:focus-visible {
+  background: #991b1b;
+  border-color: #991b1b;
+  color: #fff;
+}
+
+.refuse:hover,
+.refuse:focus-visible {
+  background: rgba(185, 28, 28, 0.18);
+  border-color: #ef4444;
+  color: #fff;
+}
+
+.policy {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0 0.35rem;
+  color: #fca5a5;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.policy:hover,
+.policy:focus-visible {
+  color: #fff;
+}

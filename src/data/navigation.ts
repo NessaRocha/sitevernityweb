@@ -7,6 +7,11 @@ export const navigationItems = [
     description: "Caminhos de solução por necessidade",
   },
   {
+    href: "/#projetos",
+    label: "Projetos",
+    description: "Sites publicados",
+  },
+  {
     href: "/como-trabalhamos/",
     label: "Como trabalhamos",
     description: "Método Vernity",

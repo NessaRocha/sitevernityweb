@@ -24,7 +24,7 @@ Documentar para cada fluxo: dados coletados; finalidade; armazenamento; comparti
 
 Mínimo necessário. Dados sensíveis: atenção extra (ex.: saúde em projetos de clínica — [TO BE DEFINED] por cliente).
 
-GA4 / GTM / Meta Pixel IDs no config via env (`NEXT_PUBLIC_*`) — ligar implica cookies e, em muitos casos, consentimento. Não implementar nesta etapa.
+GA4: `NEXT_PUBLIC_GA_ID` via gtag.js somente após aceite (ADR-030). GTM e Meta Pixel **não** ligados. Base escolhida para estatísticas: consentimento. Checkbox de `/contato/` continua só para o lead.
 
 ## Mapa de dados pessoais (atualizado na Etapa 19, 2026-09-18)
 
@@ -36,20 +36,20 @@ GA4 / GTM / Meta Pixel IDs no config via env (`NEXT_PUBLIC_*`) — ligar implica
 | Cliques em WhatsApp (`wa.me`) | telefone/conversa no app | contato direto | Meta/WhatsApp | Meta | fora do controle do site |
 | `mailto:` | e-mail do visitante ao iniciar contato | contato direto | cliente de e-mail do usuário | nenhum | n/a |
 | Agenda `/agendar/` | o que a pessoa preenche no Google | marcar conversa | Google Calendar | Google | política do Google |
-| Analytics (`analytics.ts`) | pageview/eventos, cookies GA e Pixel | mensuração | GA4 / Meta | Google, Meta | **inativo** (`initialize()` não é chamado) |
+| Analytics (GA4 gtag) | path, title, `origin` de CTA; **sem** campos do formulário; cookies do GA4 | mensuração Level 1 | GA4 da Vernity | Google | política do Google (não inventar prazo aqui) |
 | Iframe GoHighLevel | CRM | captura de lead | LeadConnector | GoHighLevel | componente legado; **não** usado nas páginas públicas |
 | `useLocalStorage` | preferências (tema etc.) | UX | navegador | nenhum | **não** usado nas páginas públicas atuais |
 
-Cookies próprios de tracking: **nenhum ativo**. Banner de cookies: **não** (ADR-025).
+Cookies de medição: cookies do GA4 **só depois do aceite**. Aviso simples + Preferências de cookies no rodapé (ADR-030). Pixel Meta: inativo.
 
 ## Gaps de privacidade
 
-1. Página pública `/privacidade/`: **publicada** (Etapa 19). Texto descreve o site atual; não substitui parecer jurídico.
-2. Consentimento no formulário: **checkbox + link** (não pré-marcado); aceite e horário vão no texto do WhatsApp — não há persistência `consentPrivacy` em banco (não há banco).
+1. Página pública `/privacidade/`: descreve estatísticas opcionais, consentimento, recusa no rodapé e o Google no Analytics. Não substitui parecer jurídico.
+2. Consentimento no formulário: **checkbox + link** (não pré-marcado) só para responder o contato. Estatísticas: aviso próprio (ADR-030).
 3. Coleta de IP no servidor do formulário: **não ocorre** no fluxo público (export estático). Hospedagem pode ter logs técnicos (declarado na política).
 4. Destino dos leads públicos: WhatsApp, não planilha. Pipeline 23-LEAD-CAPTURE permanece pendente.
 5. Base legal nomeada, prazo de retenção em sistema próprio, CNPJ, encarregado: **ainda [TO BE DEFINED]**; a política não inventa esses campos.
-6. Se GA4/Pixel forem ligados, reavaliar consentimento e esta página **antes** do deploy.
+6. Consentimento de estatísticas implementado de forma simples (não é CMP pago). Prazo de retenção no Google, CNPJ e DPO: **[TO BE DEFINED]**. Medição otimizada de cliques de saída no painel GA4: conferir (pode capturar URL de WhatsApp com texto).
 
 ## Achados de segurança (2026-09-03)
 

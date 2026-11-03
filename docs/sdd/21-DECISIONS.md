@@ -445,3 +445,57 @@ Regras que acompanham a decisão:
 
 ---
 
+## ADR-028 — GA4 no site próprio da Vernity; sem segunda tag e sem banner novo
+
+**Context:** O fluxo Web no GA4 já existe (`G-4814XG2NBL` na conta da Vernity). O código tinha `analytics.ts` e `NEXT_PUBLIC_GA_ID`, mas `initialize()` não era chamado. ADR-025 não criou banner porque não havia cookie de medição. Pedido explícito: ligar GA4 neste projeto, sem GTM duplicado, sem Pixel, sem novo banner e sem alterar textos legais neste ajuste.
+
+**Decision:**
+
+1. Carregar só gtag.js a partir de `NEXT_PUBLIC_GA_ID` (build-time no export estático). Não hardcodar o ID. Não ligar GTM nem Meta Pixel.
+2. `page_view` manual com `send_page_view: false`. `whatsapp_click` com `origin` genérico. `generate_lead` só após envio válido do formulário. Sem PII no GA4.
+3. Não criar banner de cookies neste ajuste. O checkbox de `/contato/` não vale como consentimento de estatísticas.
+4. Atualizar `/privacidade/` (finalidade, cookies do Google, retenção) **antes** do próximo deploy. Conta GA4: Vernity, site próprio.
+
+**Reason:** Mensuração Level 1 pedida para o site da empresa, sem segunda tag e sem fingir um CMP que o site não tem.
+
+**Status:** ACCEPTED (2026-10-29) — item 2 (`generate_lead`) e o atraso da política: emendados em ADR-029.
+
+---
+
+## ADR-029 — Intenção de contato, política alinhada ao GA4, sem opt-in
+
+**Context:** O formulário público só abre o WhatsApp; não há backend nem resposta de recebimento. ADR-028 previa `generate_lead` e pedia atualizar `/privacidade/` antes do deploy. O texto público ainda negava cookies de medição.
+
+**Decision:**
+
+1. Evento do formulário válido: `contact_intent` (`origin: contato`). Não usar `generate_lead` até existir confirmação de recebimento.
+2. Não disparar `whatsapp_click` no envio do formulário. `whatsapp_click` fica nos atalhos diretos.
+3. Publicar na política o uso de GA4, a finalidade de medição, cookies de medição e a distinção do formulário. Sem inventar prazo de retenção, anonimização completa ou conformidade jurídica.
+4. Atualizar a política **não** implementa consentimento. Continua sem banner/CMP. O GA4 segue carregando sem opt-in quando `NEXT_PUBLIC_GA_ID` está no build.
+5. Conferir no painel GA4 (humano) se a medição otimizada de mudanças de histórico duplica `page_view`. Sem acesso ao painel nesta implementação.
+
+**Reason:** Semântica honesta de conversão; texto público alinhado ao comportamento; não fingir que privacidade de cookies está resolvida.
+
+**Status:** ACCEPTED (2026-10-29) — o carregamento sem opt-in e a ausência de aviso foram substituídos pelo ADR-030.
+
+---
+
+## ADR-030 — Aviso simples de estatísticas; GA4 só após aceite
+
+**Context:** Pedido explícito de controle proporcional a site institucional. ADR-025/028/029 tinham evitado banner porque a medição ainda não existia ou carregava sem pergunta.
+
+**Decision:**
+
+1. Aviso discreto no rodapé, sem bloquear o site: Aceitar estatísticas, Recusar estatísticas (mesmo peso) e link para `/privacidade/`.
+2. Preferência em `localStorage` (escolha, data, versão). Sem PII. Rodapé: Preferências de cookies.
+3. Sem escolha ou recusa: não carregar gtag, não enviar, descartar fila. Aceite: uma tag, Consent Mode básico, só `analytics_storage` liberado. Publicidade negada. Page view da página atual; sem replay do passado.
+4. Retirada: interrompe envio, grava recusa, apaga cookies `_ga*` deste site, recarrega se a tag já estava na página.
+5. Sem `NEXT_PUBLIC_GA_ID`: não pedir estatísticas. Fechar aviso / navegar / formulário ≠ aceite.
+6. Manter `page_view`, `whatsapp_click`, `contact_intent`. Sem `generate_lead`.
+
+**Reason:** Medir só com autorização, com controle simples e reversível.
+
+**Status:** ACCEPTED (2026-10-29)
+
+---
+

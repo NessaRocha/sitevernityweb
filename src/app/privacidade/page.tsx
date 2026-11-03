@@ -7,7 +7,7 @@ import { siteConfig } from "@/data/site";
 
 const title = "Política de privacidade";
 const description =
-  "Como a Vernity Web trata o que você envia no site: contato, agenda e pedidos sobre os seus dados.";
+  "Como a Vernity Web trata o contato, a agenda e as estatísticas opcionais deste site.";
 const canonical = `${siteConfig.url}/privacidade/`;
 
 const jsonLd = {

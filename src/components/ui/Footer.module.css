@@ -67,6 +67,19 @@
   padding: 0.5rem 0 0.25rem;
 }
 
+.cookies {
+  display: flex;
+  justify-content: center;
+  margin: 0.35rem 0 0;
+}
+
+.cookies button {
+  background: none;
+  border: 0;
+  padding: 0 0.25rem;
+  font: inherit;
+}
+
 .credit {
   margin-top: 3rem;
   padding-top: 2rem;

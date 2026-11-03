@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import Navigation from "@/components/ui/Navigation";
+import Ga4Root from "@/components/analytics/Ga4Root";
 import { globalSEO, globalViewport } from "./seo.config";
 import "./globals.css";
 
@@ -62,6 +63,7 @@ export default function RootLayout({
         <a href="#conteudo" className="skip-link">
           Pular para o conteúdo
         </a>
+        <Ga4Root />
         <Navigation />
         <div className="pt-16">{children}</div>
       </body>

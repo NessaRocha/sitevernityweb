@@ -1,8 +1,19 @@
+export type ProjectPreview = {
+  src: string;
+  alt: string;
+  width: number;
+  height: number;
+};
+
 export type ProjectCase = {
   id: string;
   name: string;
+  cardName: string;
+  category: string;
+  cardDescription: string;
   summary: string;
   href: string;
+  preview: ProjectPreview;
   challenge: string;
   solution: string;
   implemented: string[];
@@ -16,8 +27,18 @@ export const publishedProjects: ProjectCase[] = [
   {
     id: "ribeiro-solucoes-hidraulicas",
     name: "Ribeiro Soluções Hidráulicas",
+    cardName: "Ribeiro Soluções Hidráulicas",
+    category: "Serviços hidráulicos",
+    cardDescription:
+      "Serviços e regiões de atendimento organizados para facilitar a consulta e o pedido de orçamento.",
     summary: "Página de serviço hidráulico na Serra Gaúcha, com contato pelo WhatsApp.",
     href: "https://www.ribeirosolucoeshidraulicas.com.br/",
+    preview: {
+      src: "/assets/images/projects/ribeiro-solucoes-hidraulicas.webp",
+      alt: "Captura da página inicial do site da Ribeiro Soluções Hidráulicas",
+      width: 1280,
+      height: 800,
+    },
     challenge:
       "Uma página clara para um serviço específico na Serra Gaúcha: o visitante entender a oferta e pedir atendimento sem rodeio.",
     solution:
@@ -33,8 +54,18 @@ export const publishedProjects: ProjectCase[] = [
   {
     id: "jessica-chaves",
     name: "Jéssica Chaves Costa",
+    cardName: "Jéssica Chaves",
+    category: "Psicologia",
+    cardDescription:
+      "Apresentação profissional, informações sobre os atendimentos e artigos para esclarecer dúvidas sobre saúde emocional.",
     summary: "Site de consultório com WhatsApp e integração com a agenda do Doctoralia.",
     href: "https://jessicachaves.com.br/",
+    preview: {
+      src: "/assets/images/projects/jessica-chaves.webp",
+      alt: "Captura da página inicial do site de Jéssica Chaves",
+      width: 1280,
+      height: 800,
+    },
     challenge:
       "Presença profissional em que a pessoa entenda a abordagem e consiga marcar ou conversar sem vários caminhos.",
     solution:
@@ -51,8 +82,18 @@ export const publishedProjects: ProjectCase[] = [
   {
     id: "cristian-hendler",
     name: "Cristian Hendler",
+    cardName: "Cristian Hendler",
+    category: "Psicologia",
+    cardDescription:
+      "Apresentação dos atendimentos e orientações para quem busca terapia, com contato direto pelo WhatsApp.",
     summary: "Site de consultório em Torres, com blog de saúde mental; agenda do Google e avisos no WhatsApp em implementação.",
     href: "https://cristianhendler.com.br/",
+    preview: {
+      src: "/assets/images/projects/cristian-hendler.webp",
+      alt: "Captura da página inicial do site de Cristian Hendler",
+      width: 1280,
+      height: 800,
+    },
     challenge:
       "Um espaço digital de confiança para quem busca acompanhamento psicológico, com um jeito simples de marcar horário.",
     solution:
@@ -72,6 +113,20 @@ export const publishedProjects: ProjectCase[] = [
       "Quando a agenda e os avisos estiverem publicados, o texto desta página é atualizado. Sem métrica antecipada.",
   },
 ];
+
+export const homepageProjectIds = [
+  "cristian-hendler",
+  "jessica-chaves",
+  "ribeiro-solucoes-hidraulicas",
+] as const;
+
+export const homepageProjects: ProjectCase[] = homepageProjectIds.map((id) => {
+  const project = publishedProjects.find((item) => item.id === id);
+  if (!project) {
+    throw new Error(`Projeto da Home não encontrado: ${id}`);
+  }
+  return project;
+});
 
 export const projectsPageCopy = {
   eyebrow: "Trabalho real",

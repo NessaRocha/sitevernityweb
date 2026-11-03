@@ -9,6 +9,7 @@ import {
 } from "@/data/site";
 import { siteLogoPath } from "@/lib/entity-schema";
 import { footerLinks } from "@/data/navigation";
+import CookiePreferencesButton from "@/components/analytics/CookiePreferencesButton";
 import styles from "./Footer.module.css";
 
 export default function Footer() {
@@ -138,6 +139,9 @@ export default function Footer() {
         <div className={styles.credit}>
           <p className="text-center text-zinc-400 text-sm">
             © 2026 Vernity Web. Todos os direitos reservados.
+          </p>
+          <p className={styles.cookies}>
+            <CookiePreferencesButton className={`${styles.link} vernity-focus`} />
           </p>
         </div>
         </Container>

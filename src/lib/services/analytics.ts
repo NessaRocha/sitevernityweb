@@ -1,5 +1,3 @@
-import { config } from '@/lib/config';
-
 /**
  * Interface para eventos de analytics
  */
@@ -31,26 +29,8 @@ class GoogleAnalytics {
    */
   initialize(): void {
     if (typeof window === 'undefined' || this.isInitialized) return;
-
-    if (config.analytics.googleAnalyticsId) {
-      // Carrega o script do Google Analytics
-      const script = document.createElement('script');
-      script.async = true;
-      script.src = `https://www.googletagmanager.com/gtag/js?id=${config.analytics.googleAnalyticsId}`;
-      document.head.appendChild(script);
-
-      // Configura o gtag
-      window.dataLayer = window.dataLayer || [];
-      window.gtag = function(...args: unknown[]) {
-        window.dataLayer.push(args);
-      };
-
-      window.gtag('js', new Date());
-      window.gtag('config', config.analytics.googleAnalyticsId, {
-        page_title: document.title,
-        page_location: window.location.href
-      });
-
+    // GA4 is loaded once by Ga4Root. Do not inject a second gtag/js tag.
+    if (typeof window.gtag === 'function') {
       this.isInitialized = true;
     }
   }
@@ -59,39 +39,23 @@ class GoogleAnalytics {
    * Envia evento de página visualizada
    */
   trackPageView(data: PageViewData): void {
-    if (!this.isInitialized || typeof window === 'undefined') return;
-
-    window.gtag('config', config.analytics.googleAnalyticsId, {
-      page_title: data.page_title,
-      page_location: data.page_location,
-      page_referrer: data.page_referrer
-    });
+    void data;
   }
 
   /**
    * Envia evento customizado
    */
   trackEvent(event: AnalyticsEvent): void {
-    if (!this.isInitialized || typeof window === 'undefined') return;
-
-    window.gtag('event', event.action, {
-      event_category: event.category,
-      event_label: event.label,
-      value: event.value,
-      ...event.customParameters
-    });
+    void event;
   }
 
   /**
    * Envia evento de conversão
    */
   trackConversion(conversionId: string, conversionLabel: string, value?: number): void {
-    if (!this.isInitialized || typeof window === 'undefined') return;
-
-    window.gtag('event', 'conversion', {
-      send_to: `${conversionId}/${conversionLabel}`,
-      value: value
-    });
+    void conversionId;
+    void conversionLabel;
+    void value;
   }
 }
 
@@ -105,27 +69,7 @@ class FacebookPixel {
    * Inicializa o Facebook Pixel
    */
   initialize(): void {
-    if (typeof window === 'undefined' || this.isInitialized) return;
-
-    if (config.analytics.facebookPixelId) {
-      // Carrega o script do Facebook Pixel
-      const script = document.createElement('script');
-      script.innerHTML = `
-        !function(f,b,e,v,n,t,s)
-        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-        n.queue=[];t=b.createElement(e);t.async=!0;
-        t.src=v;s=b.getElementsByTagName(e)[0];
-        s.parentNode.insertBefore(t,s)}(window, document,'script',
-        'https://connect.facebook.net/en_US/fbevents.js');
-        fbq('init', '${config.analytics.facebookPixelId}');
-        fbq('track', 'PageView');
-      `;
-      document.head.appendChild(script);
-
-      this.isInitialized = true;
-    }
+    // Pixel is out of scope. Do not inject a second tracking tag.
   }
 
   /**
@@ -164,7 +108,6 @@ export class AnalyticsService {
    */
   initialize(): void {
     this.googleAnalytics.initialize();
-    this.facebookPixel.initialize();
   }
 
   /**

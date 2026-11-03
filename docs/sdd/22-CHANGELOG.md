@@ -1,5 +1,46 @@
 # 22 — Changelog
 
+## Version 1.6.40
+
+**Date:** 2026-11-03
+
+- Home: o traço de luz do Hero também percorre no celular; `prefers-reduced-motion` permanece; sem deploy
+
+## Version 1.6.39
+
+**Date:** 2026-11-01
+
+- Home `#projetos`: padding interno dos cards e botões alinhados na base; descrições atualizadas; capturas novas ainda pendentes
+- Botão flutuante de WhatsApp com o ícone oficial já usado no site; `aria-label="Conversar pelo WhatsApp"`; sem deploy
+
+## Version 1.6.38
+
+**Date:** 2026-11-01
+
+- Home `#projetos`: três cards com captura real, categoria e botão “Conhecer o site” (Cristian Hendler, Jéssica Chaves, Ribeiro Soluções Hidráulicas)
+- Menu principal inclui Projetos (`/#projetos`); sem Mariana; sem métricas inventadas; sem deploy
+
+## Version 1.6.37
+
+**Date:** 2026-10-29
+
+- Aviso de estatísticas e Preferências de cookies; GA4 só após aceite (ADR-030)
+- Sem GTM/Pixel; sem deploy
+
+## Version 1.6.36
+
+**Date:** 2026-10-29
+
+- GA4: fila até o gtag ficar pronto; `page_view` sem query/hash; `contact_intent` no formulário (não `generate_lead`)
+- `/privacidade/` descreve GA4 e cookies de medição; sem banner; sem deploy
+
+## Version 1.6.35
+
+**Date:** 2026-10-29
+
+- GA4 gtag.js via `NEXT_PUBLIC_GA_ID`: page_view, `whatsapp_click`, `generate_lead`
+- Sem GTM, sem Pixel, sem banner de cookies, sem deploy
+
 ## Version 1.6.34
 
 **Date:** 2026-09-19

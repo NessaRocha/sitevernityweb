@@ -2,3 +2,5 @@ vernity-standard-export
 .next-dev
 out
 .git
+.env*
+!.env.example

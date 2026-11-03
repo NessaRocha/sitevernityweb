@@ -19,7 +19,7 @@ Homepage comercial em `src/app/page.tsx` (ordem vigente, ADR-023):
 11. `#mensuracao` — visitas, origem, páginas, contato (sem receita)
 12. `#diagnostico`
 
-Navegação MVP: âncoras na Home + `/agendar/`, `/projetos/`, `/como-trabalhamos/`, `/sites/`, `/presenca-no-google/`, `/automacao/`, `/integracoes/`, `/mensuracao/`, `/contato/`, `/privacidade/` (ADR-024, ADR-025). Rota `/solucoes` ainda não existe.
+Navegação MVP: âncoras na Home (`/#solucoes`, `/#projetos`) + `/agendar/`, `/projetos/`, `/como-trabalhamos/`, `/sites/`, `/presenca-no-google/`, `/automacao/`, `/integracoes/`, `/mensuracao/`, `/contato/`, `/privacidade/` (ADR-024, ADR-025). Rota `/solucoes` ainda não existe.
 
 Outras rotas: `/agendar/` (conversão comercial — Google Calendar Appointment Scheduling), `/projetos/` (cases autorizados), `/como-trabalhamos/` (método), `/sites/` (sites que trabalham pelo negócio), `/presenca-no-google/` (presença no Google / SEO em linguagem de uso), `/automacao/` (rotina automática, sem vender ferramenta), `/integracoes/` (ferramentas conectadas, sem catálogo de API), `/mensuracao/` (acompanhamento sem tratar visita como venda), `/contato/` (formulário curto → WhatsApp; aceite da política), `/privacidade/` (política honesta do site atual), `/contato/sucesso/`, `/templates/a11yalt/` (fora da navegação comercial).
 

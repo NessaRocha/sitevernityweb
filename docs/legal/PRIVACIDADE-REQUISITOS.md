@@ -11,8 +11,8 @@ Página pública: o que o visitante lê hoje. Este arquivo: o que a operação p
 | `/contato/` | Texto vai para WhatsApp (`wa.me`); honeypot; aceite obrigatório | POST para servidor da Vernity; banco; e-mail automático |
 | `/agendar/` | Pessoa preenche no Google | A Vernity não opera a disponibilidade no frontend |
 | Home `needInterest` | Fica na sessão do navegador | Não é ficha no servidor |
-| GA4 / Pixel / GTM | IDs podem existir no config | **Não ligados** no site público |
-| Banner de cookies | — | **Não** (ADR-025): não há cookie de anúncio/medição da Vernity |
+| GA4 | `NEXT_PUBLIC_GA_ID` no build; gtag.js | Sem GTM e sem Pixel |
+| Banner de cookies | Aviso simples de estatísticas (ADR-030) | Sem CMP pago; sem publicidade |
 
 Mapa completo: [`../sdd/09-SECURITY-PRIVACY.md`](../sdd/09-SECURITY-PRIVACY.md).
 
@@ -27,7 +27,7 @@ Mapa completo: [`../sdd/09-SECURITY-PRIVACY.md`](../sdd/09-SECURITY-PRIVACY.md).
 
 ## Antes de ligar medição
 
-Reescrever `/privacidade/` (e a deste cliente), decidir consentimento, registrar finalidade. Sem isso, não publica.
+Consentimento de estatísticas: aviso + rodapé (ADR-030). Base legal adotada no texto: consentimento. CNPJ, DPO e prazo de retenção no Google: ainda não nomeados.
 
 ## Direitos do titular (site Vernity)
 

@@ -6,6 +6,7 @@ import { contatoPageCopy as copy } from "@/data/contato";
 import { siteConfig } from "@/data/site";
 import { homepageContent } from "@/views/homepage/data";
 import { isNeedInterestId, readNeedInterestFromLocation } from "@/lib/needInterest";
+import { sendGenerateLead } from "@/lib/ga4";
 import styles from "./ContatoForm.module.css";
 
 type Field = "name" | "business" | "channel" | "problem";
@@ -44,6 +45,7 @@ export default function ContatoForm() {
   const [values, setValues] = useState(empty);
   const [errors, setErrors] = useState<Partial<Record<Field | "consent", string>>>({});
   const [started, setStarted] = useState(false);
+  const [opening, setOpening] = useState(false);
 
   const markStart = () => {
     if (!started) setStarted(true);
@@ -51,6 +53,7 @@ export default function ContatoForm() {
 
   const onSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
+    if (opening) return;
     if (values.company.trim()) return;
     const nextErrors = validate(values);
     setErrors(nextErrors);
@@ -62,7 +65,10 @@ export default function ContatoForm() {
       return;
     }
     const url = `https://wa.me/${siteConfig.contact.whatsapp}?text=${encodeURIComponent(buildWhatsAppMessage(values))}`;
-    window.open(url, "_blank", "noopener,noreferrer");
+    setOpening(true);
+    const opened = window.open(url, "_blank", "noopener,noreferrer");
+    if (opened) sendGenerateLead();
+    window.setTimeout(() => setOpening(false), 2000);
   };
 
   const fieldMap = copy.fields;
@@ -169,8 +175,9 @@ export default function ContatoForm() {
         <button
           type="submit"
           className={`${styles.submit} vernity-focus`}
-          data-event="click_whatsapp"
+          data-event="contact_intent"
           data-placement="contato"
+          disabled={opening}
         >
           {copy.submit}
         </button>
